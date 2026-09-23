@@ -86,5 +86,13 @@
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/KANJIDIC_french.zip",
     "size_mb": 1,
     "lang": "ja"
+  },
+  {
+    "id": "kanjium-pitch-accents",
+    "title": "Kanjium Pitch Accents",
+    "description": "Japanese pitch accent metadata — Kanjium (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/kanjium_pitch_accents.zip",
+    "size_mb": 1,
+    "lang": "ja"
   }
 ]
