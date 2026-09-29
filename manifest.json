@@ -88,6 +88,14 @@
     "lang": "ja"
   },
   {
+    "id": "kanjidic-vi",
+    "title": "KANJIDIC Vietnamese (Hán–Việt)",
+    "description": "10k kanji with Hán–Việt readings and Vietnamese meanings — KanjiDictVN",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/KANJIDIC_vietnamese.zip",
+    "size_mb": 0.5,
+    "lang": "ja"
+  },
+  {
     "id": "kanjium-pitch-accents",
     "title": "Kanjium Pitch Accents",
     "description": "Japanese pitch accent metadata — Kanjium (CC BY-SA 4.0)",
