@@ -14,6 +14,7 @@ This repository is used as the download source for the add-on's built-in diction
 | `HanViet.Final.zip` | Chinese -> Vietnamese | Han-Viet dictionary package |
 | `en-en-dict.zip` | English -> English | English dictionary with definitions and IPA data |
 | `en-vi-dict.zip` | English -> Vietnamese | English-Vietnamese dictionary |
+| [`medical-en-illustrated.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.0) (in Releases) | English -> English | Illustrated medical dictionary with definitions and pictures |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
 | `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
 | `JMnedict.zip` | Japanese names | JMnedict proper-name dictionary |
@@ -80,6 +81,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 - **English Dictionary (EN->EN)** combines Open English WordNet, MongoDB english-words-definitions, and ipa-dict data.
 - **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc.
+- **Illustrated Medical Dictionary (EN)** uses definitions from MeSH 2027, courtesy of the U.S. National Library of Medicine, and pictures from Wikimedia Commons. Every picture keeps its own free licence; see [LICENSES/medical-en-illustrated.md](LICENSES/medical-en-illustrated.md).
 
 ### Yomitan
 
