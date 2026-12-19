@@ -150,5 +150,101 @@
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/kanjium_pitch_accents.zip",
     "size_mb": 1,
     "lang": "ja"
+  },
+  {
+    "id": "krdict-ko-vi",
+    "title": "Từ điển Hàn – Việt (한국어기초사전)",
+    "description": "56k entries with Vietnamese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/krdict-v1.0/krdict-ko-vi.zip",
+    "size_mb": 13,
+    "lang": "ko"
+  },
+  {
+    "id": "krdict-ko-en",
+    "title": "Korean–English Learners' Dictionary (한국어기초사전)",
+    "description": "56k entries with English meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/krdict-v1.0/krdict-ko-en.zip",
+    "size_mb": 13,
+    "lang": "ko"
+  },
+  {
+    "id": "wiktionary-fr-en",
+    "title": "French–English (Wiktionary)",
+    "description": "French words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-fr-en.zip",
+    "size_mb": 8,
+    "lang": "fr"
+  },
+  {
+    "id": "wiktionary-fr-vi",
+    "title": "Từ điển Pháp – Việt (Wiktionary)",
+    "description": "Short Vietnamese meanings for French words — Vietnamese Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-fr-vi.zip",
+    "size_mb": 4,
+    "lang": "fr"
+  },
+  {
+    "id": "wiktionary-de-en",
+    "title": "German–English (Wiktionary)",
+    "description": "German words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-de-en.zip",
+    "size_mb": 11,
+    "lang": "de"
+  },
+  {
+    "id": "wiktionary-es-en",
+    "title": "Spanish–English (Wiktionary)",
+    "description": "Spanish words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-es-en.zip",
+    "size_mb": 12,
+    "lang": "es"
+  },
+  {
+    "id": "wiktionary-ru-en",
+    "title": "Russian–English (Wiktionary)",
+    "description": "Russian words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-ru-en.zip",
+    "size_mb": 10,
+    "lang": "ru"
+  },
+  {
+    "id": "wiktionary-ru-vi",
+    "title": "Từ điển Nga – Việt (Wiktionary)",
+    "description": "Short Vietnamese meanings for Russian words — Vietnamese Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-ru-vi.zip",
+    "size_mb": 4,
+    "lang": "ru"
+  },
+  {
+    "id": "wiktionary-it-en",
+    "title": "Italian–English (Wiktionary)",
+    "description": "Italian words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-it-en.zip",
+    "size_mb": 9,
+    "lang": "it"
+  },
+  {
+    "id": "wiktionary-pt-en",
+    "title": "Portuguese–English (Wiktionary)",
+    "description": "Portuguese words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-pt-en.zip",
+    "size_mb": 8,
+    "lang": "pt"
+  },
+  {
+    "id": "wiktionary-th-en",
+    "title": "Thai–English (Wiktionary)",
+    "description": "Thai words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-th-en.zip",
+    "size_mb": 2,
+    "lang": "th"
+  },
+  {
+    "id": "wiktionary-id-en",
+    "title": "Indonesian–English (Wiktionary)",
+    "description": "Indonesian words with English meanings — Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-id-en.zip",
+    "size_mb": 3,
+    "lang": "id"
   }
 ]

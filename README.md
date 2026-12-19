@@ -25,6 +25,9 @@ This repository is used as the download source for the add-on's built-in diction
 | `KANJIDIC_french.zip` | Japanese kanji | KANJIDIC kanji readings and French meanings |
 | `KANJIDIC_vietnamese.zip` | Japanese kanji | Hán-Việt readings and Vietnamese meanings from KanjiDictVN |
 | `kanjium_pitch_accents.zip` | Japanese pitch accent | Kanjium pitch accent metadata for Japanese terms |
+| [`krdict-ko-vi.zip`, `krdict-ko-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/krdict-v1.0) (in Releases) | Korean -> Vietnamese, English | Korean learners' dictionary with examples and levels |
+| [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
+| [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
 
 ## How to Use
 
@@ -88,6 +91,11 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Medical Terms English–Traditional Chinese** uses open data from the National Academy for Educational Research, Taiwan; see [LICENSES/medical-en-zhtw.md](LICENSES/medical-en-zhtw.md).
 - **Từ điển y khoa tiếng Việt** uses Vietnamese Wikipedia (CC BY-SA 4.0), Wikidata, MeSH 2027 and Wikimedia Commons; see [LICENSES/medical-vi.md](LICENSES/medical-vi.md).
 - **教育部 dictionaries** are by the Ministry of Education, Taiwan (CC BY-ND 3.0 TW), with the wording unchanged; see [LICENSES/moe-taiwan.md](LICENSES/moe-taiwan.md).
+
+### Korean and Other Languages
+
+- **한국어기초사전 (Korean–Vietnamese, Korean–English)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](LICENSES/krdict.md).
+- **Wiktionary dictionaries** are by Wiktionary contributors, licensed under CC BY-SA 4.0, via Kaikki and wiktionary-to-yomitan; see [LICENSES/wiktionary.md](LICENSES/wiktionary.md).
 
 ### Yomitan
 
