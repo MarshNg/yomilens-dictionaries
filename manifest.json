@@ -32,6 +32,22 @@
     "lang": "en"
   },
   {
+    "id": "medical-en-zhtw",
+    "title": "Medical Terms English–Traditional Chinese (NAER)",
+    "description": "Official Taiwanese names for medical, anatomy and pharmacy terms, searchable both ways — NAER (Open Government Data License)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-en-zhtw.zip",
+    "size_mb": 2,
+    "lang": "en"
+  },
+  {
+    "id": "medical-vi",
+    "title": "Từ điển y khoa tiếng Việt (có hình)",
+    "description": "5,900 medical terms in Vietnamese and English, 5,000 pictures — Wikipedia (CC BY-SA 4.0), MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-vi.zip",
+    "size_mb": 50,
+    "lang": "vi"
+  },
+  {
     "id": "cedict-en",
     "title": "CC-CEDICT Chinese–English",
     "description": "~199,000 entries (CC BY-SA 4.0)",
@@ -53,6 +69,30 @@
     "description": "~199,000 entries (CC BY-SA 4.0)",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/cedict-vi.zip",
     "size_mb": 5,
+    "lang": "zh"
+  },
+  {
+    "id": "moe-concised",
+    "title": "教育部《國語辭典簡編本》",
+    "description": "45k entries, Chinese–Chinese, easier for learners — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-concised.zip",
+    "size_mb": 4,
+    "lang": "zh"
+  },
+  {
+    "id": "moe-revised",
+    "title": "教育部《重編國語辭典修訂本》",
+    "description": "164k entries, Chinese–Chinese, full dictionary — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-revised.zip",
+    "size_mb": 21,
+    "lang": "zh"
+  },
+  {
+    "id": "moe-idioms",
+    "title": "教育部《成語典》",
+    "description": "5,489 idioms with origins and examples — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-idioms.zip",
+    "size_mb": 6,
     "lang": "zh"
   },
   {

@@ -12,9 +12,12 @@ This repository is used as the download source for the add-on's built-in diction
 | `cedict-fr.zip` | Chinese -> French | CFDICT Chinese-French dictionary |
 | `cedict-vi.zip` | Chinese -> Vietnamese | CVDICT Chinese-Vietnamese dictionary |
 | `HanViet.Final.zip` | Chinese -> Vietnamese | Han-Viet dictionary package |
+| [`moe-concised.zip`, `moe-revised.zip`, `moe-idioms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/moe-v1.0) (in Releases) | Chinese -> Chinese | Dictionaries of the Ministry of Education, Taiwan |
 | `en-en-dict.zip` | English -> English | English dictionary with definitions and IPA data |
 | `en-vi-dict.zip` | English -> Vietnamese | English-Vietnamese dictionary |
 | [`medical-en-illustrated.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.0) (in Releases) | English -> English | Illustrated medical dictionary with definitions and pictures |
+| [`medical-en-zhtw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | English <-> Traditional Chinese | Official Taiwanese medical, anatomy and pharmacy terms |
+| [`medical-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | Vietnamese, English -> Vietnamese | Vietnamese medical dictionary with pictures |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
 | `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
 | `JMnedict.zip` | Japanese names | JMnedict proper-name dictionary |
@@ -82,6 +85,9 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **English Dictionary (EN->EN)** combines Open English WordNet, MongoDB english-words-definitions, and ipa-dict data.
 - **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc.
 - **Illustrated Medical Dictionary (EN)** uses definitions from MeSH 2027, courtesy of the U.S. National Library of Medicine, and pictures from Wikimedia Commons. Every picture keeps its own free licence; see [LICENSES/medical-en-illustrated.md](LICENSES/medical-en-illustrated.md).
+- **Medical Terms English–Traditional Chinese** uses open data from the National Academy for Educational Research, Taiwan; see [LICENSES/medical-en-zhtw.md](LICENSES/medical-en-zhtw.md).
+- **Từ điển y khoa tiếng Việt** uses Vietnamese Wikipedia (CC BY-SA 4.0), Wikidata, MeSH 2027 and Wikimedia Commons; see [LICENSES/medical-vi.md](LICENSES/medical-vi.md).
+- **教育部 dictionaries** are by the Ministry of Education, Taiwan (CC BY-ND 3.0 TW), with the wording unchanged; see [LICENSES/moe-taiwan.md](LICENSES/moe-taiwan.md).
 
 ### Yomitan
 
