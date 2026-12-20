@@ -83,16 +83,16 @@
     "id": "tarot-vietnamese",
     "title": "Tarot (Tiếng Việt)",
     "description": "78 tarot cards with pictures, meanings and every picture detail in Vietnamese; search in Vietnamese, English or Chinese — A. E. Waite and other open sources",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.0/tarot-vietnamese.zip",
-    "size_mb": 21,
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.1/tarot-vietnamese.zip",
+    "size_mb": 24,
     "lang": "tarot"
   },
   {
     "id": "tarot-english",
     "title": "Tarot (English)",
     "description": "78 tarot cards with pictures, meanings, every picture detail, symbols and spreads in English — A. E. Waite and other open sources",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.0/tarot-english.zip",
-    "size_mb": 21,
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.1/tarot-english.zip",
+    "size_mb": 24,
     "lang": "tarot"
   },
   {
