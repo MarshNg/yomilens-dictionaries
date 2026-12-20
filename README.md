@@ -134,6 +134,10 @@ YomiLens uses dictionary formats, language logic, and ideas inspired by the Yomi
 
 Special thanks to the [Yomitan project](https://github.com/yomidevs/yomitan) and the [Yomitan contributors](https://github.com/yomidevs/yomitan?tab=readme-ov-file#contributing) for building and maintaining the modern popup dictionary tooling that made this workflow possible.
 
+### AI Assistants
+
+YomiLens is made by [MarshNg](https://github.com/MarshNg) with help from [ChatGPT (Codex)](https://github.com/codex) and [Claude](https://github.com/claude).
+
 ## Related Links
 
 - [Yomitan](https://github.com/yomidevs/yomitan)
