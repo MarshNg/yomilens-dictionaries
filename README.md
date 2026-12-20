@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="YomiLens, popup dictionary for Anki: a black cat with a magnifying glass" width="640">
+  </picture>
+</p>
+
 # YomiLens Dictionaries
 
 Dictionary packages for **YomiLens Popup Dictionary**, an Anki add-on that opens a fast popup lookup while reviewing cards.
