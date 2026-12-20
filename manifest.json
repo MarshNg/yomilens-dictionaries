@@ -29,39 +29,7 @@
     "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.0/medical-en-illustrated.zip",
     "size_mb": 112,
-    "lang": "en"
-  },
-  {
-    "id": "medical-en-zhtw",
-    "title": "Medical Terms English–Traditional Chinese (NAER)",
-    "description": "Official Taiwanese names for medical, anatomy and pharmacy terms, searchable both ways — NAER (Open Government Data License)",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-en-zhtw.zip",
-    "size_mb": 2,
-    "lang": "en"
-  },
-  {
-    "id": "medical-vi",
-    "title": "Từ điển y khoa tiếng Việt (có hình)",
-    "description": "5,900 medical terms in Vietnamese and English, 5,000 pictures — Wikipedia (CC BY-SA 4.0), MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-vi.zip",
-    "size_mb": 50,
-    "lang": "vi"
-  },
-  {
-    "id": "icd10-zhtw-en",
-    "title": "ICD-10-CM 2023 Chinese–English (Taiwan NHI)",
-    "description": "Official Taiwanese names for diseases and injuries, searchable in Traditional Chinese, English or by code — NHI Taiwan (Open Government Data License)",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/icd10-zhtw-en.zip",
-    "size_mb": 4,
-    "lang": "zh"
-  },
-  {
-    "id": "tfda-medicines",
-    "title": "Taiwan Medicines (TFDA 藥品)",
-    "description": "Medicines licensed in Taiwan by Chinese name, English brand or ingredient, explained in Chinese — Taiwan FDA, December 2026 (Open Government Data License). Not medical advice",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/tfda-medicines.zip",
-    "size_mb": 4,
-    "lang": "zh"
+    "lang": "medicine"
   },
   {
     "id": "hpo-symptoms",
@@ -69,7 +37,7 @@
     "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.3/hpo-symptoms.zip",
     "size_mb": 4,
-    "lang": "en"
+    "lang": "medicine"
   },
   {
     "id": "medlineplus-en",
@@ -77,7 +45,39 @@
     "description": "1,000 health topics explained in easy English — courtesy of MedlinePlus from the National Library of Medicine. Not medical advice",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.3/medlineplus-en.zip",
     "size_mb": 1,
-    "lang": "en"
+    "lang": "medicine"
+  },
+  {
+    "id": "medical-vi",
+    "title": "Từ điển y khoa tiếng Việt (có hình)",
+    "description": "5,900 medical terms in Vietnamese and English, 5,000 pictures — Wikipedia (CC BY-SA 4.0), MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-vi.zip",
+    "size_mb": 50,
+    "lang": "medicine"
+  },
+  {
+    "id": "medical-en-zhtw",
+    "title": "Medical Terms English–Traditional Chinese (NAER)",
+    "description": "Official Taiwanese names for medical, anatomy and pharmacy terms, searchable both ways — NAER (Open Government Data License)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-en-zhtw.zip",
+    "size_mb": 2,
+    "lang": "medicine"
+  },
+  {
+    "id": "icd10-zhtw-en",
+    "title": "ICD-10-CM 2023 Chinese–English (Taiwan NHI)",
+    "description": "Official Taiwanese names for diseases and injuries, searchable in Traditional Chinese, English or by code — NHI Taiwan (Open Government Data License)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/icd10-zhtw-en.zip",
+    "size_mb": 4,
+    "lang": "medicine"
+  },
+  {
+    "id": "tfda-medicines",
+    "title": "Taiwan Medicines (TFDA 藥品)",
+    "description": "Medicines licensed in Taiwan by Chinese name, English brand or ingredient, explained in Chinese — Taiwan FDA, December 2026 (Open Government Data License). Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/tfda-medicines.zip",
+    "size_mb": 4,
+    "lang": "medicine"
   },
   {
     "id": "cedict-en",

@@ -15,13 +15,6 @@ This repository is used as the download source for the add-on's built-in diction
 | [`moe-concised.zip`, `moe-revised.zip`, `moe-idioms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/moe-v1.0) (in Releases) | Chinese -> Chinese | Dictionaries of the Ministry of Education, Taiwan |
 | `en-en-dict.zip` | English -> English | English dictionary with definitions and IPA data |
 | `en-vi-dict.zip` | English -> Vietnamese | English-Vietnamese dictionary |
-| [`medical-en-illustrated.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.0) (in Releases) | English -> English | Illustrated medical dictionary with definitions and pictures |
-| [`medical-en-zhtw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | English <-> Traditional Chinese | Official Taiwanese medical, anatomy and pharmacy terms |
-| [`medical-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | Vietnamese, English -> Vietnamese | Vietnamese medical dictionary with pictures |
-| [`icd10-zhtw-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Traditional Chinese <-> English | Official Taiwanese ICD-10-CM disease names |
-| [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
-| [`hpo-symptoms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.3) (in Releases) | English, Simplified Chinese, Japanese -> English | Signs and symptoms with definitions and plain-language names |
-| [`medlineplus-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.3) (in Releases) | English -> English | Health topics explained in easy English |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
 | `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
 | `JMnedict.zip` | Japanese names | JMnedict proper-name dictionary |
@@ -32,6 +25,18 @@ This repository is used as the download source for the add-on's built-in diction
 | [`krdict-ko-vi.zip`, `krdict-ko-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/krdict-v1.0) (in Releases) | Korean -> Vietnamese, English | Korean learners' dictionary with examples and levels |
 | [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
 | [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
+
+### Medicine
+
+| File | Language | Description |
+|---|---|---|
+| [`medical-en-illustrated.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.0) (in Releases) | English -> English | Illustrated medical dictionary with definitions and pictures |
+| [`hpo-symptoms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.3) (in Releases) | English, Simplified Chinese, Japanese -> English | Signs and symptoms with definitions and plain-language names |
+| [`medlineplus-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.3) (in Releases) | English -> English | Health topics explained in easy English |
+| [`medical-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | Vietnamese, English -> Vietnamese | Vietnamese medical dictionary with pictures |
+| [`medical-en-zhtw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | English <-> Traditional Chinese | Official Taiwanese medical, anatomy and pharmacy terms |
+| [`icd10-zhtw-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Traditional Chinese <-> English | Official Taiwanese ICD-10-CM disease names |
+| [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
 
 ## How to Use
 
