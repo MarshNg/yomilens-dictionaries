@@ -11,6 +11,62 @@ Dictionary packages for **YomiLens Popup Dictionary**, an Anki add-on that opens
 
 This repository is used as the download source for the add-on's built-in dictionary manager. The files here are packaged in Yomitan/Yomichan-compatible ZIP format so they can be imported directly into YomiLens.
 
+## Features
+
+Hover a word on your card while holding Shift, or select it and press your trigger key. What the popup shows depends on the dictionaries you install.
+
+### Japanese
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/ja-lookup.png" alt="Popup for 食べる opened from 食べられなかった"><br><b>Finds the dictionary form</b><br>食べられなかった opens 食べる, with pitch accent and whether you already know the word.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/ja-kanji.png" alt="Kanji tab for 薬"><br><b>Kanji tab</b><br>Stroke order, readings, meanings, components, and words that use the kanji.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/ja-examples.png" alt="Example sentences from the user's own cards"><br><b>Sentences from your own cards</b><br>See where you have met the word before, in any conjugated form.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/ja-write.png" alt="Writing tab for 勉強"><br><b>Writing tab</b><br>Open the characters of a word to watch and practise writing them.</td>
+</tr>
+</table>
+
+### Medicine
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/med-femur.png" alt="Illustrated medical entry for femur"><br><b>Illustrated definitions</b><br>Medical terms on your cards are underlined, and many entries have pictures.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/med-symptom.png" alt="Signs and symptoms entry for tachycardia"><br><b>Signs and symptoms</b><br>Plain-language names, Chinese and Japanese terms, and links to related findings.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/med-pneumonia.png" alt="MedlinePlus entry for pneumonia"><br><b>Health topics</b><br>Easy-to-read explanations from MedlinePlus.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/nested.png" alt="A second popup for lungs on top of the pneumonia popup"><br><b>Popups inside popups</b><br>Look up a word inside a definition without losing your place.</td>
+</tr>
+</table>
+
+### Chinese, Korean, and Tarot
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/zh-word.png" alt="Popup for 学习 with HSK and TOCFL levels"><br><b>Chinese</b><br>Tone colours, HSK, TOCFL and TBCL levels, word frequency, and underlined idioms.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/ko-word.png" alt="Popup for 배우다 opened from 배우고"><br><b>Korean</b><br>Conjugated forms open the dictionary form.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/tarot.png" alt="Tarot entry for The Hermit"><br><b>Tarot</b><br>Card pictures with meanings.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/set-dictionaries.png" alt="Dictionaries page in Settings"><br><b>Download dictionaries in Settings</b><br>Install the dictionaries in this repository with one click.</td>
+</tr>
+</table>
+
+### Themes
+
+<img src="assets/screenshots/features/themes.png" alt="Six of the popup themes, light and dark">
+
 ## Available Dictionaries
 
 | File | Language | Description |
