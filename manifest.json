@@ -48,6 +48,22 @@
     "lang": "vi"
   },
   {
+    "id": "icd10-zhtw-en",
+    "title": "ICD-10-CM 2023 Chinese–English (Taiwan NHI)",
+    "description": "Official Taiwanese names for diseases and injuries, searchable in Traditional Chinese, English or by code — NHI Taiwan (Open Government Data License)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/icd10-zhtw-en.zip",
+    "size_mb": 4,
+    "lang": "zh"
+  },
+  {
+    "id": "tfda-medicines",
+    "title": "Taiwan Medicines (TFDA 藥品)",
+    "description": "Medicines licensed in Taiwan by Chinese name, English brand or ingredient, explained in Chinese — Taiwan FDA, December 2026 (Open Government Data License). Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/tfda-medicines.zip",
+    "size_mb": 4,
+    "lang": "zh"
+  },
+  {
     "id": "cedict-en",
     "title": "CC-CEDICT Chinese–English",
     "description": "~199,000 entries (CC BY-SA 4.0)",
