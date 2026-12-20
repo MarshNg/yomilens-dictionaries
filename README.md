@@ -38,6 +38,13 @@ This repository is used as the download source for the add-on's built-in diction
 | [`icd10-zhtw-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Traditional Chinese <-> English | Official Taiwanese ICD-10-CM disease names |
 | [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
 
+### Tarot
+
+| File | Language | Description |
+|---|---|---|
+| [`tarot-vietnamese.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/tarot-v1.0) (in Releases) | Vietnamese, English, Chinese -> Vietnamese | 78 cards with pictures, meanings, picture details, symbols and spreads |
+| [`tarot-english.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/tarot-v1.0) (in Releases) | English -> English | The same in English, with the original words of Waite and Book T on each card |
+
 ## How to Use
 
 ### From YomiLens
@@ -109,6 +116,10 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 - **한국어기초사전 (Korean–Vietnamese, Korean–English)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](LICENSES/krdict.md).
 - **Wiktionary dictionaries** are by Wiktionary contributors, licensed under CC BY-SA 4.0, via Kaikki and wiktionary-to-yomitan; see [LICENSES/wiktionary.md](LICENSES/wiktionary.md).
+
+### Tarot
+
+- **Tarot (Vietnamese, English)** uses public-domain pictures and books (Rider-Waite-Smith 1909, Marseille, Sola Busca; A. E. Waite, Book T, Papus) and the MIT-licensed Tarotoo dataset; see [LICENSES/tarot.md](LICENSES/tarot.md).
 
 ### Yomitan
 
