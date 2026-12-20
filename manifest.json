@@ -64,6 +64,22 @@
     "lang": "zh"
   },
   {
+    "id": "hpo-symptoms",
+    "title": "Signs and Symptoms (HPO)",
+    "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.3/hpo-symptoms.zip",
+    "size_mb": 4,
+    "lang": "en"
+  },
+  {
+    "id": "medlineplus-en",
+    "title": "MedlinePlus Health Topics (EN)",
+    "description": "1,000 health topics explained in easy English — courtesy of MedlinePlus from the National Library of Medicine. Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.3/medlineplus-en.zip",
+    "size_mb": 1,
+    "lang": "en"
+  },
+  {
     "id": "cedict-en",
     "title": "CC-CEDICT Chinese–English",
     "description": "~199,000 entries (CC BY-SA 4.0)",

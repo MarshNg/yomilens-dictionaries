@@ -20,6 +20,8 @@ This repository is used as the download source for the add-on's built-in diction
 | [`medical-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | Vietnamese, English -> Vietnamese | Vietnamese medical dictionary with pictures |
 | [`icd10-zhtw-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Traditional Chinese <-> English | Official Taiwanese ICD-10-CM disease names |
 | [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
+| [`hpo-symptoms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.3) (in Releases) | English, Simplified Chinese, Japanese -> English | Signs and symptoms with definitions and plain-language names |
+| [`medlineplus-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.3) (in Releases) | English -> English | Health topics explained in easy English |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
 | `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
 | `JMnedict.zip` | Japanese names | JMnedict proper-name dictionary |
@@ -94,6 +96,8 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Từ điển y khoa tiếng Việt** uses Vietnamese Wikipedia (CC BY-SA 4.0), Wikidata, MeSH 2027 and Wikimedia Commons; see [LICENSES/medical-vi.md](LICENSES/medical-vi.md).
 - **ICD-10-CM 2023 Chinese–English** uses open data from the National Health Insurance Administration, Taiwan; see [LICENSES/icd10-zhtw-en.md](LICENSES/icd10-zhtw-en.md).
 - **Taiwan Medicines** uses open data from the Taiwan Food and Drug Administration; see [LICENSES/tfda-medicines.md](LICENSES/tfda-medicines.md).
+- **Signs and Symptoms (HPO)**: this product is using the Human Phenotype Ontology (version 2026-12-09), http://www.human-phenotype-ontology.org ; see [LICENSES/hpo-symptoms.md](LICENSES/hpo-symptoms.md).
+- **MedlinePlus Health Topics** are courtesy of MedlinePlus from the National Library of Medicine; see [LICENSES/medlineplus-en.md](LICENSES/medlineplus-en.md).
 - **教育部 dictionaries** are by the Ministry of Education, Taiwan (CC BY-ND 3.0 TW), with the wording unchanged; see [LICENSES/moe-taiwan.md](LICENSES/moe-taiwan.md).
 
 ### Korean and Other Languages
