@@ -58,7 +58,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 - **English (WordNet)** uses Open English WordNet (CC BY 4.0) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](LICENSES/english.md).
 - **English Dictionary (EN->EN)** uses MongoDB english-words-definitions (Apache 2.0; the definitions were written by an AI model) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](LICENSES/english.md).
-- **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc.
+- **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc (GPL v2); see [LICENSES/en-vi.md](LICENSES/en-vi.md).
 - **English–Chinese (Wiktionary)** uses Chinese translations from Wiktionary, and **English–Chinese (WordNet)** uses Chinese Open Wordnet and WordNet 3.0. Both have pinyin from CC-CEDICT; see [LICENSES/english-chinese.md](LICENSES/english-chinese.md).
 - **Illustrated Medical Dictionary (EN)** uses definitions from MeSH 2027, courtesy of the U.S. National Library of Medicine, and pictures from Wikimedia Commons. Every picture keeps its own free licence; see [LICENSES/medical-en-illustrated.md](LICENSES/medical-en-illustrated.md).
 - **Medical Terms English–Traditional Chinese** uses open data from the National Academy for Educational Research, Taiwan; see [LICENSES/medical-en-zhtw.md](LICENSES/medical-en-zhtw.md).
