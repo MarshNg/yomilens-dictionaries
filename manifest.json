@@ -15,7 +15,8 @@
     "size_mb": 12,
     "lang": "en",
     "from": "en",
-    "to": "en"
+    "to": "en",
+    "updated": "2026-12-22T17:55:54Z"
   },
   {
     "id": "en-en-dict",
@@ -23,7 +24,8 @@
     "description": "466k words, including rare ones, with IPA. Short definitions written by AI — MongoDB english-words-definitions (Apache 2.0)",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.3/english-dictionary.zip",
     "size_mb": 25,
-    "lang": "en"
+    "lang": "en",
+    "updated": "2026-12-22T17:56:01Z"
   },
   {
     "id": "en-vi-dict",
@@ -31,7 +33,8 @@
     "description": "103k words with IPA, examples and 9,700 idioms — Free Vietnamese Dictionary Project, Hồ Ngọc Đức (GPL v2)",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/en-vi-v1.0/english-vietnamese.zip",
     "size_mb": 6,
-    "lang": "en"
+    "lang": "en",
+    "updated": "2026-12-22T18:10:04Z"
   },
   {
     "id": "en-zh-dict",
@@ -41,7 +44,8 @@
     "size_mb": 4,
     "lang": "en",
     "from": "en",
-    "to": "zh"
+    "to": "zh",
+    "updated": "2026-12-22T17:56:55Z"
   },
   {
     "id": "en-zh-wordnet",
@@ -51,7 +55,8 @@
     "size_mb": 5,
     "lang": "en",
     "from": "en",
-    "to": "zh"
+    "to": "zh",
+    "updated": "2026-12-22T17:56:55Z"
   },
   {
     "id": "medical-en-illustrated",
@@ -115,7 +120,8 @@
     "description": "78 tarot cards with pictures, meanings and every picture detail in Vietnamese; search in Vietnamese, English or Chinese — A. E. Waite and other open sources",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.2/tarot-vietnamese.zip",
     "size_mb": 24,
-    "lang": "tarot"
+    "lang": "tarot",
+    "updated": "2026-12-20T16:50:27Z"
   },
   {
     "id": "tarot-english",
@@ -123,7 +129,8 @@
     "description": "78 tarot cards with pictures, meanings, every picture detail, symbols and spreads in English — A. E. Waite and other open sources",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.2/tarot-english.zip",
     "size_mb": 24,
-    "lang": "tarot"
+    "lang": "tarot",
+    "updated": "2026-12-20T16:50:27Z"
   },
   {
     "id": "cedict-en",
@@ -179,7 +186,8 @@
     "description": "432k entries — JMdict (CC BY-SA 4.0)",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/jitendex.zip",
     "size_mb": 39,
-    "lang": "ja"
+    "lang": "ja",
+    "updated": "2026-12-20T12:19:39Z"
   },
   {
     "id": "jmdict-english",
