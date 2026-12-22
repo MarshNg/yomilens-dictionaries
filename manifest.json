@@ -24,6 +24,16 @@
     "lang": "en"
   },
   {
+    "id": "en-zh-dict",
+    "title": "English–Chinese (Wiktionary + WordNet)",
+    "description": "96k English words with Traditional and Simplified Chinese meanings and pinyin — Wiktionary, Chinese Open Wordnet, CC-CEDICT (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/en-zh-v1.0/english-chinese.zip",
+    "size_mb": 8,
+    "lang": "en",
+    "from": "en",
+    "to": "zh"
+  },
+  {
     "id": "medical-en-illustrated",
     "title": "Illustrated Medical Dictionary (EN)",
     "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
