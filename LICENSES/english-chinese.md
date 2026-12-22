@@ -1,17 +1,17 @@
-# English–Chinese dictionary
+# English–Chinese dictionaries
 
-File: `english-chinese.zip`
+Files: `english-chinese-wiktionary.zip`, `english-chinese-wordnet.zip`
 
 Sources:
 
-- Chinese translations from the [English Wiktionary](https://en.wiktionary.org/), by Wiktionary contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), extracted by [Kaikki / wiktextract](https://kaikki.org/) and converted by [wiktionary-to-yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) (release 2026-12-13).
-- [Chinese Open Wordnet](https://github.com/omwn/omw-data/tree/main/wns/cow) by Francis Bond and Shan Wang (licence below).
-- English definitions from [WordNet 3.0](https://wordnet.princeton.edu/), Princeton University (licence below).
-- Pinyin and some Traditional spellings from [CC-CEDICT](https://cc-cedict.org/), CC BY-SA 4.0.
+- `english-chinese-wiktionary.zip`: Chinese translations from the [English Wiktionary](https://en.wiktionary.org/), by Wiktionary contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), extracted by [Kaikki / wiktextract](https://kaikki.org/) and converted by [wiktionary-to-yomitan](https://github.com/yomidevs/wiktionary-to-yomitan) (release 2026-12-13).
+- `english-chinese-wordnet.zip`: [Chinese Open Wordnet](https://github.com/omwn/omw-data/tree/main/wns/cow) by Francis Bond and Shan Wang (licence below).
+- `english-chinese-wordnet.zip`: English definitions from [WordNet 3.0](https://wordnet.princeton.edu/), Princeton University (licence below).
+- Both: pinyin and some Traditional spellings from [CC-CEDICT](https://cc-cedict.org/), CC BY-SA 4.0.
 
-Licence of this file: CC BY-SA 4.0. The WordNet and Chinese Open Wordnet notices below also apply.
+Licence of these files: CC BY-SA 4.0. The notices below also apply to the WordNet file.
 
-Changes: the sources were merged by word and part of speech, Traditional and Simplified spellings were paired, pinyin was added, words from other Chinese languages were left out where they could be recognised, and long lists were shortened.
+Changes: Traditional and Simplified spellings were paired, pinyin was added, words from other Chinese languages were left out where they could be recognised, and long lists were shortened.
 
 ## Chinese Open Wordnet
 

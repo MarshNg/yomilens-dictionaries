@@ -8,11 +8,21 @@
     "lang": "zh"
   },
   {
+    "id": "en-wordnet",
+    "title": "English (WordNet)",
+    "description": "152k words with meanings, example sentences, synonyms and IPA — Open English WordNet (CC BY 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.0/english-wordnet.zip",
+    "size_mb": 9,
+    "lang": "en",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "en-en-dict",
     "title": "English Dictionary (EN→EN)",
-    "description": "543k headwords, 1M senses — WordNet + IPA (CC BY 4.0)",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/en-en-dict.zip",
-    "size_mb": 32,
+    "description": "466k words, including rare ones, with IPA. Definitions written by AI — MongoDB english-words-definitions (Apache 2.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.0/english-dictionary.zip",
+    "size_mb": 25,
     "lang": "en"
   },
   {
@@ -25,10 +35,20 @@
   },
   {
     "id": "en-zh-dict",
-    "title": "English–Chinese (Wiktionary + WordNet)",
-    "description": "96k English words with Traditional and Simplified Chinese meanings and pinyin — Wiktionary, Chinese Open Wordnet, CC-CEDICT (CC BY-SA 4.0)",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/en-zh-v1.0/english-chinese.zip",
-    "size_mb": 8,
+    "title": "English–Chinese (Wiktionary)",
+    "description": "50k words with Traditional and Simplified Chinese meanings and pinyin — Wiktionary, CC-CEDICT (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.0/english-chinese-wiktionary.zip",
+    "size_mb": 4,
+    "lang": "en",
+    "from": "en",
+    "to": "zh"
+  },
+  {
+    "id": "en-zh-wordnet",
+    "title": "English–Chinese (WordNet)",
+    "description": "62k words, with Traditional and Simplified Chinese for each WordNet meaning, and pinyin — Chinese Open Wordnet, CC-CEDICT (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.0/english-chinese-wordnet.zip",
+    "size_mb": 5,
     "lang": "en",
     "from": "en",
     "to": "zh"
