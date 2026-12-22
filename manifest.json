@@ -11,8 +11,8 @@
     "id": "en-wordnet",
     "title": "English (WordNet)",
     "description": "152k words with meanings, example sentences, synonyms and IPA — Open English WordNet (CC BY 4.0)",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.0/english-wordnet.zip",
-    "size_mb": 9,
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.1/english-wordnet.zip",
+    "size_mb": 12,
     "lang": "en",
     "from": "en",
     "to": "en"
@@ -20,8 +20,8 @@
   {
     "id": "en-en-dict",
     "title": "English Dictionary (EN→EN)",
-    "description": "466k words, including rare ones, with IPA. Definitions written by AI — MongoDB english-words-definitions (Apache 2.0)",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.0/english-dictionary.zip",
+    "description": "466k words, including rare ones, with IPA. Short definitions written by AI — MongoDB english-words-definitions (Apache 2.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.1/english-dictionary.zip",
     "size_mb": 25,
     "lang": "en"
   },
