@@ -40,6 +40,7 @@ These packages are built from open dictionary projects and community-maintained 
 - **CC-CEDICT Chinese-English**: CC-CEDICT / MDBG contributors, licensed under CC BY-SA 4.0.
 - **CFDICT Chinese-French**: CFDICT / Chine Informations, licensed under CC BY-SA 3.0.
 - **CVDICT Chinese-Vietnamese**: CVDICT / Phong Phan, licensed under CC BY-SA 4.0.
+- 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.
 
 ### Japanese Dictionaries
