@@ -362,5 +362,35 @@
     "lang": "vi",
     "from": "vi",
     "to": "vi"
+  },
+  {
+    "id": "fvdp-vi-vi",
+    "title": "Từ điển tiếng Việt (Hồ Ngọc Đức)",
+    "description": "30k Vietnamese words, people and places explained in Vietnamese, with examples — Free Vietnamese Dictionary Project (GPL v2+)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/vietnamese-v1.0/vietnamese-fvdp.zip",
+    "size_mb": 2,
+    "lang": "vi",
+    "from": "vi",
+    "to": "vi"
+  },
+  {
+    "id": "fvdp-vi-en",
+    "title": "Vietnamese–English Dictionary (Hồ Ngọc Đức)",
+    "description": "23k words with English meanings, word class and examples — Free Vietnamese Dictionary Project (GPL v2+)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/vietnamese-v1.0/vietnamese-english-fvdp.zip",
+    "size_mb": 1,
+    "lang": "vi",
+    "from": "vi",
+    "to": "en"
+  },
+  {
+    "id": "vnedict-vi-en",
+    "title": "VNEDICT Vietnamese–English",
+    "description": "54k words and phrases with short English meanings — VNEDICT by Paul Denisowski (CC BY 3.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/vietnamese-v1.0/vnedict-vi-en.zip",
+    "size_mb": 1,
+    "lang": "vi",
+    "from": "vi",
+    "to": "en"
   }
 ]
