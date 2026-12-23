@@ -214,6 +214,46 @@
     "updated": "2026-12-23T11:28:25Z"
   },
   {
+    "id": "ja-zh-wordnet-cn",
+    "title": "日中辞典 · 简体 (WordNet)",
+    "description": "69k words with Simplified Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/ja-zh-wordnet-cn.zip",
+    "size_mb": 3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "zh"
+  },
+  {
+    "id": "ja-zh-wordnet-tw",
+    "title": "日中辞典 · 繁體 (WordNet)",
+    "description": "69k words with Traditional Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/ja-zh-wordnet-tw.zip",
+    "size_mb": 3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "zh"
+  },
+  {
+    "id": "wiktionary-ja-zh-cn",
+    "title": "日中辞典 · 简体 (Wiktionary)",
+    "description": "14k words with Simplified Chinese meanings, some with examples; many basic words are missing — Chinese Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/wiktionary-ja-zh-cn.zip",
+    "size_mb": 1,
+    "lang": "ja",
+    "from": "ja",
+    "to": "zh"
+  },
+  {
+    "id": "wiktionary-ja-zh-tw",
+    "title": "日中辞典 · 繁體 (Wiktionary)",
+    "description": "14k words with Traditional Chinese meanings, some with examples; many basic words are missing — Chinese Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/wiktionary-ja-zh-tw.zip",
+    "size_mb": 1,
+    "lang": "ja",
+    "from": "ja",
+    "to": "zh"
+  },
+  {
     "id": "jmnedict",
     "title": "JMnedict Japanese Names",
     "description": "~700k proper names — EDRDG (CC BY-SA 4.0)",
@@ -280,6 +320,26 @@
     "lang": "ko",
     "from": "ko",
     "to": "fr"
+  },
+  {
+    "id": "krdict-ko-zh-cn",
+    "title": "韩中词典 · 简体 (한국어기초사전)",
+    "description": "56k entries with Simplified Chinese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/krdict-ko-zh-cn.zip",
+    "size_mb": 13,
+    "lang": "ko",
+    "from": "ko",
+    "to": "zh"
+  },
+  {
+    "id": "krdict-ko-zh-tw",
+    "title": "韓中詞典 · 繁體 (한국어기초사전)",
+    "description": "56k entries with Traditional Chinese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/krdict-ko-zh-tw.zip",
+    "size_mb": 13,
+    "lang": "ko",
+    "from": "ko",
+    "to": "zh"
   },
   {
     "id": "wiktionary-fr-en",
