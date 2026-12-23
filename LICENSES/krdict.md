@@ -1,6 +1,6 @@
 # Korean Learners' Dictionary (한국어기초사전)
 
-Files: `krdict-ko-vi.zip`, `krdict-ko-en.zip`
+Files: `krdict-ko-vi.zip`, `krdict-ko-en.zip`, `krdict-ko-fr.zip`
 
 Source: 한국어기초사전, 국립국어원 (National Institute of Korean Language), https://krdict.korean.go.kr/ , data of 2026-12-19.
 

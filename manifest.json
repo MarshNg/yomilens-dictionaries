@@ -149,6 +149,16 @@
     "lang": "zh"
   },
   {
+    "id": "wiktionary-zh-fr",
+    "title": "Chinois–français (Wiktionnaire)",
+    "description": "13k words with French meanings, word class, etymology and pinyin — French Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/more-v1.0/wiktionary-zh-fr.zip",
+    "size_mb": 1,
+    "lang": "zh",
+    "from": "zh",
+    "to": "fr"
+  },
+  {
     "id": "cedict-vi",
     "title": "CVDICT Chinese–Vietnamese",
     "description": "~199,000 entries (CC BY-SA 4.0)",
@@ -254,6 +264,16 @@
     "lang": "ko"
   },
   {
+    "id": "krdict-ko-fr",
+    "title": "Dictionnaire coréen–français (한국어기초사전)",
+    "description": "56k entries with French meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/more-v1.0/krdict-ko-fr.zip",
+    "size_mb": 14,
+    "lang": "ko",
+    "from": "ko",
+    "to": "fr"
+  },
+  {
     "id": "wiktionary-fr-en",
     "title": "French–English (Wiktionary)",
     "description": "French words with English meanings — Wiktionary (CC BY-SA 4.0)",
@@ -332,5 +352,15 @@
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/wiktionary-v1.0/wiktionary-id-en.zip",
     "size_mb": 3,
     "lang": "id"
+  },
+  {
+    "id": "wiktionary-vi-vi",
+    "title": "Từ điển tiếng Việt (Wiktionary)",
+    "description": "41k Vietnamese words explained in Vietnamese, with examples, synonyms and origins — Vietnamese Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/more-v1.0/wiktionary-vi-vi.zip",
+    "size_mb": 3,
+    "lang": "vi",
+    "from": "vi",
+    "to": "vi"
   }
 ]
