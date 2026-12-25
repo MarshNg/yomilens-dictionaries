@@ -69,6 +69,16 @@
     "updated": "2026-12-25T14:38:00Z"
   },
   {
+    "id": "anatomy-3d",
+    "title": "3D Anatomy (EN)",
+    "description": "1,400 bones, muscles, vessels, brain parts and organs, each with a 3D picture — BodyParts3D, © DBCLS (CC BY 4.0). Definitions for about a third. Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.7/anatomy-3d.zip",
+    "size_mb": 29,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "hpo-symptoms",
     "title": "Signs and Symptoms (HPO)",
     "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",

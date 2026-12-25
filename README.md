@@ -71,6 +71,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Taiwan Medicines** uses open data from the Taiwan Food and Drug Administration; see [LICENSES/tfda-medicines.md](LICENSES/tfda-medicines.md).
 - **Signs and Symptoms (HPO)**: this product is using the Human Phenotype Ontology (version 2026-12-09), http://www.human-phenotype-ontology.org ; see [LICENSES/hpo-symptoms.md](LICENSES/hpo-symptoms.md).
 - **MedlinePlus Health Topics** are courtesy of MedlinePlus from the National Library of Medicine; see [LICENSES/medlineplus-en.md](LICENSES/medlineplus-en.md).
+- **3D Anatomy (EN)**: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International, with definitions from the NCI Thesaurus™ and MeSH; see [LICENSES/anatomy-3d.md](LICENSES/anatomy-3d.md).
 - **Biomedical Terms (EN, data from NCI)** is based on the NCI Thesaurus™ of the National Cancer Institute (CC BY 4.0); see [LICENSES/ncit-en.md](LICENSES/ncit-en.md).
 - **教育部 dictionaries** are by the Ministry of Education, Taiwan (CC BY-ND 3.0 TW), with the wording unchanged; see [LICENSES/moe-taiwan.md](LICENSES/moe-taiwan.md).
 
