@@ -71,12 +71,14 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Taiwan Medicines** uses open data from the Taiwan Food and Drug Administration; see [LICENSES/tfda-medicines.md](LICENSES/tfda-medicines.md).
 - **Signs and Symptoms (HPO)**: this product is using the Human Phenotype Ontology (version 2026-12-09), http://www.human-phenotype-ontology.org ; see [LICENSES/hpo-symptoms.md](LICENSES/hpo-symptoms.md).
 - **MedlinePlus Health Topics** are courtesy of MedlinePlus from the National Library of Medicine; see [LICENSES/medlineplus-en.md](LICENSES/medlineplus-en.md).
+- **Biomedical Terms (EN, data from NCI)** is based on the NCI Thesaurus™ of the National Cancer Institute (CC BY 4.0); see [LICENSES/ncit-en.md](LICENSES/ncit-en.md).
 - **教育部 dictionaries** are by the Ministry of Education, Taiwan (CC BY-ND 3.0 TW), with the wording unchanged; see [LICENSES/moe-taiwan.md](LICENSES/moe-taiwan.md).
 
 ### Korean and Other Languages
 
 - **한국어기초사전 (Korean–Vietnamese, Korean–English, Korean–French, Korean–Chinese)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](LICENSES/krdict.md).
 - **Wiktionary dictionaries** are by Wiktionary contributors, licensed under CC BY-SA 4.0, via Kaikki and wiktionary-to-yomitan; see [LICENSES/wiktionary.md](LICENSES/wiktionary.md).
+- **German–English (Ding / BEOLINGUS)** uses the Ding word list by Frank Richter, TU Chemnitz (GPL v2 or later); see [LICENSES/ding-de-en.md](LICENSES/ding-de-en.md).
 
 ### Tarot
 

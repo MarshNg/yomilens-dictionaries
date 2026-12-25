@@ -85,6 +85,16 @@
     "lang": "medicine"
   },
   {
+    "id": "ncit-en",
+    "title": "Biomedical Terms (EN, data from NCI)",
+    "description": "103k medical terms with English definitions: cancers, drugs, tests, genes and more — based on the NCI Thesaurus™ (CC BY 4.0). Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.6/ncit-en.zip",
+    "size_mb": 16,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "medical-vi",
     "title": "Từ điển y khoa tiếng Việt (có hình)",
     "description": "5,900 medical terms in Vietnamese and English, 5,000 pictures — Wikipedia (CC BY-SA 4.0), MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
@@ -369,6 +379,16 @@
     "size_mb": 11,
     "lang": "de",
     "updated": "2026-12-23T11:28:25Z"
+  },
+  {
+    "id": "ding-de-en",
+    "title": "German–English (Ding / BEOLINGUS)",
+    "description": "250k German words and phrases with gender, plurals, verb forms and examples — Frank Richter, TU Chemnitz (GPL 2+)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.6/ding-de-en.zip",
+    "size_mb": 23,
+    "lang": "de",
+    "from": "de",
+    "to": "en"
   },
   {
     "id": "wiktionary-es-en",
