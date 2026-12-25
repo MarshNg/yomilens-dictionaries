@@ -87,9 +87,10 @@
     "id": "medical-vi",
     "title": "Từ điển y khoa tiếng Việt (có hình)",
     "description": "5,900 medical terms in Vietnamese and English, 5,000 pictures — Wikipedia (CC BY-SA 4.0), MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-vi.zip",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.4/medical-vi.zip",
     "size_mb": 50,
-    "lang": "medicine"
+    "lang": "medicine",
+    "updated": "2026-12-25T07:52:47Z"
   },
   {
     "id": "medical-en-zhtw",
