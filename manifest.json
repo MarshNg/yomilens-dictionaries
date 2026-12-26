@@ -538,21 +538,21 @@
     "title": "Ancient Greek–English (Liddell & Scott)",
     "description": "34k full entries, 66k short definitions and 122k inflected forms — Perseus, Logeion (CC BY-SA 3.0 US)",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/ancient-greek-english.zip",
-    "size_mb": 6,
+    "size_mb": 7,
     "lang": "grc",
     "from": "grc",
     "to": "en",
-    "updated": "2026-12-26T09:30:00Z"
+    "updated": "2026-12-26T14:06:00Z"
   },
   {
     "id": "steingass-fa-en",
     "title": "Persian–English (Steingass 1892)",
     "description": "70k entries for classical Persian with transliteration; many modern words are missing — public domain",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/persian-english.zip",
-    "size_mb": 4,
+    "size_mb": 5,
     "lang": "fa",
     "from": "fa",
     "to": "en",
-    "updated": "2026-12-26T09:30:00Z"
+    "updated": "2026-12-26T14:06:00Z"
   }
 ]

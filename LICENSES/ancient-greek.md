@@ -10,6 +10,6 @@ Sources:
 
 An old notice inside the Perseus file asks for non-commercial use only. The licence stated with the copy used here is CC BY-SA. Please ask Perseus before using this dictionary commercially.
 
-Changes (2026-12-26): converted to the Yomitan format; Greek text changed from Beta Code to Unicode; short definitions put at the top; about 66,600 words that have only a short definition added; about 122,000 inflected forms added. The wording of the entries is unchanged. The links from inflected forms to their dictionary form were made automatically, so some may be wrong.
+Changes (2026-12-26): converted to the Yomitan format; Greek text changed from Beta Code to Unicode; short definitions put at the top; about 66,600 words that have only a short definition added; about 122,000 inflected forms added. The wording of the entries is unchanged. Later the same day the entries were laid out again (`source/restyle.py`): separate lines for meanings, examples and Latin notes, gender labels, and repeated headwords and separating punctuation dropped. The links from inflected forms to their dictionary form were made automatically, so some may be wrong.
 
 This dictionary is shared under CC BY-SA 3.0 US. The build scripts are inside the file under `source/`.
