@@ -89,6 +89,16 @@
     "to": "en"
   },
   {
+    "id": "skin-1909-en",
+    "title": "Skin Diseases 1909 (EN)",
+    "description": "203 skin diseases and rash words from a 1909 book, with 80 black and white pictures of real skin diseases, also found by many everyday names. Historical, treatments left out. Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.9/skin-1909-en.zip",
+    "size_mb": 7,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "hpo-symptoms",
     "title": "Signs and Symptoms (HPO)",
     "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
