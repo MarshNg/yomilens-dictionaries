@@ -72,6 +72,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Signs and Symptoms (HPO)**: this product is using the Human Phenotype Ontology (version 2026-12-09), http://www.human-phenotype-ontology.org ; see [LICENSES/hpo-symptoms.md](LICENSES/hpo-symptoms.md).
 - **MedlinePlus Health Topics** are courtesy of MedlinePlus from the National Library of Medicine; see [LICENSES/medlineplus-en.md](LICENSES/medlineplus-en.md).
 - **3D Anatomy (EN)**: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International, with definitions from the NCI Thesaurus™ and MeSH; see [LICENSES/anatomy-3d.md](LICENSES/anatomy-3d.md).
+- **Gray's Anatomy 1918 (EN)**: Henry Gray, *Anatomy of the Human Body*, 20th edition, 1918 (public domain in the United States), with modern names from the NCI Thesaurus™; see [LICENSES/gray-1918-en.md](LICENSES/gray-1918-en.md).
 - **Biomedical Terms (EN, data from NCI)** is based on the NCI Thesaurus™ of the National Cancer Institute (CC BY 4.0); see [LICENSES/ncit-en.md](LICENSES/ncit-en.md).
 - **教育部 dictionaries** are by the Ministry of Education, Taiwan (CC BY-ND 3.0 TW), with the wording unchanged; see [LICENSES/moe-taiwan.md](LICENSES/moe-taiwan.md).
 

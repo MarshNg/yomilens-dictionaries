@@ -79,6 +79,16 @@
     "to": "en"
   },
   {
+    "id": "gray-1918-en",
+    "title": "Gray's Anatomy 1918 (EN)",
+    "description": "About 2,270 body structures explained in the words and engravings of the 1918 book, also found by many of today's names. Historical: some names and facts have changed. Not medical advice",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.8/gray-1918-en.zip",
+    "size_mb": 49,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "hpo-symptoms",
     "title": "Signs and Symptoms (HPO)",
     "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
