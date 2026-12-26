@@ -394,6 +394,28 @@
     "to": "zh"
   },
   {
+    "id": "krdict-ko-ja",
+    "title": "韓日辞典 (한국어기초사전)",
+    "description": "56k entries with Japanese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-ja.zip",
+    "size_mb": 14,
+    "lang": "ko",
+    "from": "ko",
+    "to": "ja",
+    "updated": "2026-12-26T21:05:00Z"
+  },
+  {
+    "id": "stdict-ko-ko",
+    "title": "표준국어대사전 (국립국어원)",
+    "description": "436k entries explained in Korean, with Hanja, related words, proverbs and word origins; takes about 430 MB once installed — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/stdict-ko-ko.zip",
+    "size_mb": 40,
+    "lang": "ko",
+    "from": "ko",
+    "to": "ko",
+    "updated": "2026-12-26T21:05:00Z"
+  },
+  {
     "id": "wiktionary-fr-en",
     "title": "French–English (Wiktionary)",
     "description": "French words with English meanings — Wiktionary (CC BY-SA 4.0)",
