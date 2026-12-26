@@ -99,6 +99,16 @@
     "to": "en"
   },
   {
+    "id": "cdc-infection-pictures-en",
+    "title": "CDC Infection Pictures (EN)",
+    "description": "691 bacteria, viruses, parasites and infections with 1,067 pictures. Some show real illness. Not medical advice — CDC Public Health Image Library (public domain), definitions from MeSH 2027, NLM",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.10/cdc-infection-pictures-en.zip",
+    "size_mb": 39,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "hpo-symptoms",
     "title": "Signs and Symptoms (HPO)",
     "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
