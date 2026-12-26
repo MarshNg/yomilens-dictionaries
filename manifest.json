@@ -3,10 +3,10 @@
     "id": "hanviet-final",
     "title": "HanViet Final (Hán–Việt)",
     "description": "Comprehensive Chinese–Vietnamese dictionary",
-    "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/HanViet.Final.zip",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/HanViet.Final.zip",
     "size_mb": 1,
     "lang": "zh",
-    "updated": "2026-12-23T11:28:25Z"
+    "updated": "2026-12-26T16:36:41Z"
   },
   {
     "id": "en-wordnet",
