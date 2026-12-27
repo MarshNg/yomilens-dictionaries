@@ -224,6 +224,17 @@
     "updated": "2026-12-23T11:28:25Z"
   },
   {
+    "id": "cc-canto-yue-en",
+    "title": "Cantonese–English (CC-Canto)",
+    "description": "About 33,000 Cantonese entries with Jyutping and English meanings, plus Jyutping for the words of CC-CEDICT — Pleco Software (CC BY-SA 3.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/cantonese-english.zip",
+    "size_mb": 4,
+    "lang": "zh",
+    "from": "zh",
+    "to": "en",
+    "updated": "2026-12-27T08:00:41Z"
+  },
+  {
     "id": "moe-concised",
     "title": "教育部《國語辭典簡編本》",
     "description": "45k entries, Chinese–Chinese, easier for learners — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
@@ -471,6 +482,17 @@
     "updated": "2026-12-23T11:28:25Z"
   },
   {
+    "id": "openrussian-ru-en",
+    "title": "Russian–English (OpenRussian)",
+    "description": "46k entries with stress marks, verb pairs, declension and conjugation tables — OpenRussian.org (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/russian-english-openrussian.zip",
+    "size_mb": 7,
+    "lang": "ru",
+    "from": "ru",
+    "to": "en",
+    "updated": "2026-12-27T08:00:41Z"
+  },
+  {
     "id": "wiktionary-ru-vi",
     "title": "Từ điển Nga – Việt (Wiktionary)",
     "description": "Short Vietnamese meanings for Russian words — Vietnamese Wiktionary (CC BY-SA 4.0)",
@@ -565,6 +587,17 @@
     "from": "grc",
     "to": "en",
     "updated": "2026-12-26T14:06:00Z"
+  },
+  {
+    "id": "lewis-short-la-en",
+    "title": "Latin–English (Lewis & Short)",
+    "description": "51,600 entries with examples from Latin authors, short definitions and inflected forms — Perseus Digital Library (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/latin-english.zip",
+    "size_mb": 17,
+    "lang": "latin",
+    "from": "latin",
+    "to": "en",
+    "updated": "2026-12-27T08:00:41Z"
   },
   {
     "id": "steingass-fa-en",
