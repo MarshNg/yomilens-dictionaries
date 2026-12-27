@@ -449,6 +449,94 @@
     "updated": "2026-12-26T21:05:00Z"
   },
   {
+    "id": "krdict-ko-ru",
+    "title": "Корейско-русский словарь (한국어기초사전)",
+    "description": "56k entries with Russian meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-ru.zip",
+    "size_mb": 14,
+    "lang": "ko",
+    "from": "ko",
+    "to": "ru",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "krdict-ko-es",
+    "title": "Diccionario coreano–español (한국어기초사전)",
+    "description": "56k entries with Spanish meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-es.zip",
+    "size_mb": 14,
+    "lang": "ko",
+    "from": "ko",
+    "to": "es",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "krdict-ko-ar",
+    "title": "قاموس كوري–عربي (한국어기초사전)",
+    "description": "56k entries with Arabic meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-ar.zip",
+    "size_mb": 14,
+    "lang": "ko",
+    "from": "ko",
+    "to": "arabic",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "krdict-ko-th",
+    "title": "พจนานุกรมเกาหลี–ไทย (한국어기초사전)",
+    "description": "56k entries with Thai meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-th.zip",
+    "size_mb": 15,
+    "lang": "ko",
+    "from": "ko",
+    "to": "th",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "krdict-ko-id",
+    "title": "Kamus Korea–Indonesia (한국어기초사전)",
+    "description": "56k entries with Indonesian meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-id.zip",
+    "size_mb": 13,
+    "lang": "ko",
+    "from": "ko",
+    "to": "id",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "krdict-ko-mn",
+    "title": "Солонгос–монгол толь (한국어기초사전)",
+    "description": "56k entries with Mongolian meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/krdict-ko-mn.zip",
+    "size_mb": 14,
+    "lang": "ko",
+    "from": "ko",
+    "to": "mongolian",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "opendict-north-korean",
+    "title": "북한어 사전 (우리말샘)",
+    "description": "66k North Korean words and sayings explained in Korean, with the South Korean word and its English meaning where known — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/north-korean.zip",
+    "size_mb": 5,
+    "lang": "ko",
+    "from": "ko",
+    "to": "ko",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "opendict-old-korean",
+    "title": "옛말 사전 (우리말샘)",
+    "description": "12k Old Korean words explained in Korean, with the present-day word and examples from old texts — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/old-korean.zip",
+    "size_mb": 3,
+    "lang": "ko",
+    "from": "ko",
+    "to": "ko",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
     "id": "wiktionary-fr-en",
     "title": "French–English (Wiktionary)",
     "description": "French words with English meanings — Wiktionary (CC BY-SA 4.0)",
@@ -476,6 +564,17 @@
     "from": "fr",
     "to": "zh",
     "updated": "2026-12-27T08:29:40Z"
+  },
+  {
+    "id": "nikl-fr-ja",
+    "title": "Français – japonais (NIKL)",
+    "description": "53k French words and phrases with Japanese equivalents and explanations in French — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/french-japanese.zip",
+    "size_mb": 6,
+    "lang": "fr",
+    "from": "fr",
+    "to": "ja",
+    "updated": "2026-12-27T08:47:15Z"
   },
   {
     "id": "wiktionary-de-en",
@@ -642,6 +741,28 @@
     "from": "vi",
     "to": "zh",
     "updated": "2026-12-27T08:29:40Z"
+  },
+  {
+    "id": "nikl-vi-es",
+    "title": "Từ điển Việt – Tây Ban Nha (NIKL)",
+    "description": "69k Vietnamese words and phrases with Spanish equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/vietnamese-spanish.zip",
+    "size_mb": 4,
+    "lang": "vi",
+    "from": "vi",
+    "to": "es",
+    "updated": "2026-12-27T08:47:15Z"
+  },
+  {
+    "id": "nikl-vi-th",
+    "title": "Từ điển Việt – Thái (NIKL)",
+    "description": "71k Vietnamese words and phrases with Thai equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/vietnamese-thai.zip",
+    "size_mb": 6,
+    "lang": "vi",
+    "from": "vi",
+    "to": "th",
+    "updated": "2026-12-27T08:47:15Z"
   },
   {
     "id": "liddell-scott-grc-en",

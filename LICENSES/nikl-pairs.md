@@ -1,10 +1,10 @@
-# Vietnamese–Korean, Vietnamese–Japanese, Japanese–Vietnamese, Vietnamese–Chinese, French–Chinese
+# Vietnamese–Korean, Vietnamese–Japanese, Japanese–Vietnamese, Vietnamese–Chinese, Vietnamese–Spanish, Vietnamese–Thai, French–Chinese, French–Japanese
 
-Files: `vietnamese-korean.zip`, `vietnamese-japanese.zip`, `japanese-vietnamese.zip`, `vietnamese-chinese.zip`, `french-chinese.zip` (in this repository)
+Files: `vietnamese-korean.zip`, `vietnamese-japanese.zip`, `japanese-vietnamese.zip`, `vietnamese-chinese.zip`, `vietnamese-spanish.zip`, `vietnamese-thai.zip`, `french-chinese.zip`, `french-japanese.zip` (in this repository)
 
 Sources:
 
-- All five: 한국어기초사전, 국립국어원 (National Institute of Korean Language, NIKL), https://krdict.korean.go.kr/ , data of 2026-06-19 from [spellcheck-ko/korean-dict-nikl](https://github.com/spellcheck-ko/korean-dict-nikl). [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/).
+- All of them: 한국어기초사전, 국립국어원 (National Institute of Korean Language, NIKL), https://krdict.korean.go.kr/ , data of 2026-06-19 from [spellcheck-ko/korean-dict-nikl](https://github.com/spellcheck-ko/korean-dict-nikl). [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/).
 - `vietnamese-chinese.zip`: also [CVDICT](https://github.com/ph0ngp/CVDICT) by Phong Phan, translated from [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict), largely with an AI model. CC BY-SA 4.0.
 - `french-chinese.zip`: also [CFDICT](https://chine.in/mandarin/dictionnaire/CFDICT/), Chine Informations. CC BY-SA 3.0. Its Traditional characters and some pinyin come from CC-CEDICT, through CVDICT.
 
