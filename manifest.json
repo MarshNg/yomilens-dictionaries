@@ -60,6 +60,17 @@
     "updated": "2026-12-22T17:56:55Z"
   },
   {
+    "id": "wikdict-en-es",
+    "title": "English–Spanish (WikDict)",
+    "description": "84k English words and phrases with Spanish translations for each meaning — WikDict, from Wiktionary (CC BY-SA 4.0)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/english-spanish.zip",
+    "size_mb": 4,
+    "lang": "en",
+    "from": "en",
+    "to": "es",
+    "updated": "2026-12-27T08:29:40Z"
+  },
+  {
     "id": "medical-en-illustrated",
     "title": "Illustrated Medical Dictionary (EN)",
     "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
@@ -357,6 +368,17 @@
     "lang": "ja"
   },
   {
+    "id": "nikl-ja-vi",
+    "title": "Từ điển Nhật – Việt (NIKL)",
+    "description": "60k Japanese words and phrases with Vietnamese equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/japanese-vietnamese.zip",
+    "size_mb": 4,
+    "lang": "ja",
+    "from": "ja",
+    "to": "vi",
+    "updated": "2026-12-27T08:29:40Z"
+  },
+  {
     "id": "krdict-ko-vi",
     "title": "Từ điển Hàn – Việt (한국어기초사전)",
     "description": "56k entries with Vietnamese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
@@ -443,6 +465,17 @@
     "size_mb": 4,
     "lang": "fr",
     "updated": "2026-12-23T11:28:25Z"
+  },
+  {
+    "id": "nikl-cfdict-fr-zh",
+    "title": "Français – chinois (NIKL + CFDICT)",
+    "description": "84k French words and phrases with Chinese (Traditional, Simplified, pinyin) — National Institute of Korean Language, CFDICT (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/french-chinese.zip",
+    "size_mb": 8,
+    "lang": "fr",
+    "from": "fr",
+    "to": "zh",
+    "updated": "2026-12-27T08:29:40Z"
   },
   {
     "id": "wiktionary-de-en",
@@ -576,6 +609,39 @@
     "lang": "vi",
     "from": "vi",
     "to": "en"
+  },
+  {
+    "id": "nikl-vi-ko",
+    "title": "Từ điển Việt – Hàn (한국어기초사전)",
+    "description": "71k Vietnamese words and phrases with Korean equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/vietnamese-korean.zip",
+    "size_mb": 5,
+    "lang": "vi",
+    "from": "vi",
+    "to": "ko",
+    "updated": "2026-12-27T08:29:40Z"
+  },
+  {
+    "id": "nikl-vi-ja",
+    "title": "Từ điển Việt – Nhật (NIKL)",
+    "description": "69k Vietnamese words and phrases with Japanese equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/vietnamese-japanese.zip",
+    "size_mb": 5,
+    "lang": "vi",
+    "from": "vi",
+    "to": "ja",
+    "updated": "2026-12-27T08:29:40Z"
+  },
+  {
+    "id": "nikl-cvdict-vi-zh",
+    "title": "Từ điển Việt – Trung (NIKL + CVDICT)",
+    "description": "134k Vietnamese words and phrases with Chinese (Traditional, Simplified, pinyin) — National Institute of Korean Language, CVDICT (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/vietnamese-chinese.zip",
+    "size_mb": 9,
+    "lang": "vi",
+    "from": "vi",
+    "to": "zh",
+    "updated": "2026-12-27T08:29:40Z"
   },
   {
     "id": "liddell-scott-grc-en",

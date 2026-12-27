@@ -88,6 +88,8 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Ancient Greek–English (Liddell & Scott)** uses the Intermediate Greek-English Lexicon (1889) and short definitions from the Perseus Digital Library and Logeion (CC BY-SA 3.0 US), with word forms analysed by Morpheus; see [LICENSES/ancient-greek.md](LICENSES/ancient-greek.md).
 - **Latin–English (Lewis & Short)** uses *A Latin Dictionary* (1879) from the Perseus Digital Library (CC BY-SA 4.0) and short definitions from Logeion, with word forms analysed by Morpheus; see [LICENSES/latin.md](LICENSES/latin.md).
 - **Russian–English (OpenRussian)** uses data from OpenRussian.org (CC BY-SA 4.0); see [LICENSES/openrussian.md](LICENSES/openrussian.md).
+- **Vietnamese–Korean, Vietnamese–Japanese, Japanese–Vietnamese, Vietnamese–Chinese and French–Chinese** are built from the translations in the 한국어기초사전 of the National Institute of Korean Language (CC BY-SA 2.0 KR), with CVDICT and CFDICT for the Chinese ones; see [LICENSES/nikl-pairs.md](LICENSES/nikl-pairs.md).
+- **English–Spanish (WikDict)** uses WikDict by Karl Bartel, from Wiktionary via DBnary (CC BY-SA 4.0); see [LICENSES/wikdict-en-es.md](LICENSES/wikdict-en-es.md).
 - **Persian–English (Steingass 1892)** uses F. Steingass, *A Comprehensive Persian-English Dictionary* (public domain), with text prepared by T. S. Beers (MIT); see [LICENSES/persian.md](LICENSES/persian.md).
 
 ### Tarot
