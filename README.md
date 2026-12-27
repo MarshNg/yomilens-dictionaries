@@ -81,7 +81,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 ### Korean and Other Languages
 
-- **한국어기초사전 (Korean–Vietnamese, Korean–English, Korean–French, Korean–Chinese, Korean–Japanese)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](LICENSES/krdict.md).
+- **한국어기초사전 (Korean–Vietnamese, Korean–English, Korean–French, Korean–Chinese, Korean–Japanese, Korean–Russian, Korean–Spanish, Korean–Arabic, Korean–Thai, Korean–Indonesian, Korean–Mongolian)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](LICENSES/krdict.md).
 - **표준국어대사전 (Korean explained in Korean)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/stdict.md](LICENSES/stdict.md).
 - **Wiktionary dictionaries** are by Wiktionary contributors, licensed under CC BY-SA 4.0, via Kaikki and wiktionary-to-yomitan; see [LICENSES/wiktionary.md](LICENSES/wiktionary.md).
 - **German–English (Ding / BEOLINGUS)** uses the Ding word list by Frank Richter, TU Chemnitz (GPL v2 or later); see [LICENSES/ding-de-en.md](LICENSES/ding-de-en.md).
