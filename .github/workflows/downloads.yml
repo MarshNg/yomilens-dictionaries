@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: "17 3 * * *"
   push:
-    branches: [main, claude/download-stats]
+    branches: [main]
     paths: ["manifest.json", "*.zip", ".github/workflows/downloads.yml", ".github/scripts/downloads.py"]
   workflow_dispatch:
 
