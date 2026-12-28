@@ -90,8 +90,8 @@ date,id,total
 2026-12-27,wiktionary-zh-fr,5
 2026-12-28,anatomy-3d,10
 2026-12-28,cdc-infection-pictures-en,7
-2026-12-28,cedict-en,19
-2026-12-28,cedict-fr,6
+2026-12-28,cedict-en,21
+2026-12-28,cedict-fr,8
 2026-12-28,cedict-vi,13
 2026-12-28,en-en-dict,22
 2026-12-28,en-vi-dict,15
@@ -99,7 +99,8 @@ date,id,total
 2026-12-28,hpo-symptoms,16
 2026-12-28,icd10-zhtw-en,15
 2026-12-28,jmdict-english,33
-2026-12-28,krdict-ko-zh-cn,15
+2026-12-28,kanjidic-fr,2
+2026-12-28,krdict-ko-zh-cn,17
 2026-12-28,medical-en-illustrated,50
 2026-12-28,medical-en-zhtw,9
 2026-12-28,medical-vi,14
@@ -107,3 +108,4 @@ date,id,total
 2026-12-28,ncit-en,8
 2026-12-28,skin-1909-en,9
 2026-12-28,wiktionary-de-en,13
+2026-12-28,wiktionary-zh-fr,6

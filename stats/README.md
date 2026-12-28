@@ -6,20 +6,20 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **652** | **–** | **–** |
+| **All dictionaries** | **661** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 78 | – | – |
 | Illustrated Medical Dictionary (EN) | 50 | – | – |
 | JMdict Japanese–English | 33 | – | – |
 | English (WordNet) | 22 | – | – |
 | English Dictionary (EN→EN) | 22 | – | – |
-| CC-CEDICT Chinese–English | 19 | – | – |
+| CC-CEDICT Chinese–English | 21 | – | – |
 | English–Chinese (Wiktionary) | 19 | – | – |
+| 韩中词典 · 简体 (한국어기초사전) | 17 | – | – |
 | English–Chinese (WordNet) | 16 | – | – |
 | MedlinePlus Health Topics (EN) | 16 | – | – |
 | Signs and Symptoms (HPO) | 16 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 15 | – | – |
 | ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 15 | – | – |
-| 韩中词典 · 简体 (한국어기초사전) | 15 | – | – |
 | Từ điển y khoa tiếng Việt (có hình) | 14 | – | – |
 | CVDICT Chinese–Vietnamese | 13 | – | – |
 | German–English (Wiktionary) | 13 | – | – |
@@ -34,6 +34,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Medical Terms English–Traditional Chinese (NAER) | 9 | – | – |
 | Skin Diseases 1909 (EN) | 9 | – | – |
 | Biomedical Terms (EN, data from NCI) | 8 | – | – |
+| CFDICT Chinese–French | 8 | – | – |
 | Indonesian–English (Wiktionary) | 8 | – | – |
 | Italian–English (Wiktionary) | 8 | – | – |
 | Russian–English (Wiktionary) | 8 | – | – |
@@ -48,17 +49,17 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 教育部《成語典》 | 7 | – | – |
 | 教育部《重編國語辭典修訂本》 | 7 | – | – |
 | 日中辞典 · 简体 (Wiktionary) | 7 | – | – |
-| CFDICT Chinese–French | 6 | – | – |
+| Chinois–français (Wiktionnaire) | 6 | – | – |
 | Từ điển tiếng Việt (Hồ Ngọc Đức) | 6 | – | – |
 | 日中辞典 · 繁體 (Wiktionary) | 6 | – | – |
 | 日中辞典 · 繁體 (WordNet) | 6 | – | – |
-| Chinois–français (Wiktionnaire) | 5 | – | – |
 | Dictionnaire coréen–français (한국어기초사전) | 5 | – | – |
 | German–English (Ding / BEOLINGUS) | 5 | – | – |
 | Vietnamese–English Dictionary (Hồ Ngọc Đức) | 5 | – | – |
 | VNEDICT Vietnamese–English | 5 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 4 | – | – |
 | 韓中詞典 · 繁體 (한국어기초사전) | 3 | – | – |
+| KANJIDIC French | 2 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 0 | – | – |
 | Cantonese–English (CC-Canto) | 0 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 0 | – | – |
@@ -69,7 +70,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | JMnedict Japanese Names | 0 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 0 | – | – |
 | KANJIDIC English | 0 | – | – |
-| KANJIDIC French | 0 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 0 | – | – |
 | Kanjium Pitch Accents | 0 | – | – |
 | Latin–English (Lewis & Short) | 0 | – | – |
