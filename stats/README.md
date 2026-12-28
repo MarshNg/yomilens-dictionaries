@@ -1,63 +1,63 @@
 # Dictionary downloads
 
-Updated 2026-12-27 (UTC). This page is made by a daily job; do not edit it.
+Updated 2026-12-28 (UTC). This page is made by a daily job; do not edit it.
 
 Totals add up all versions of a dictionary. They include people downloading an update again, and tests. Downloads of files straight from the repository are not counted by GitHub, so dictionaries that used to be there are counted only from 2026-12-28.
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **581** | **–** | **–** |
+| **All dictionaries** | **652** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 78 | – | – |
-| Illustrated Medical Dictionary (EN) | 45 | – | – |
+| Illustrated Medical Dictionary (EN) | 50 | – | – |
+| JMdict Japanese–English | 33 | – | – |
 | English (WordNet) | 22 | – | – |
-| English Dictionary (EN→EN) | 19 | – | – |
+| English Dictionary (EN→EN) | 22 | – | – |
+| CC-CEDICT Chinese–English | 19 | – | – |
 | English–Chinese (Wiktionary) | 19 | – | – |
-| JMdict Japanese–English | 19 | – | – |
 | English–Chinese (WordNet) | 16 | – | – |
-| English–Vietnamese Dictionary (EN→VI) | 13 | – | – |
-| ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 13 | – | – |
+| MedlinePlus Health Topics (EN) | 16 | – | – |
+| Signs and Symptoms (HPO) | 16 | – | – |
+| English–Vietnamese Dictionary (EN→VI) | 15 | – | – |
+| ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 15 | – | – |
+| 韩中词典 · 简体 (한국어기초사전) | 15 | – | – |
+| Từ điển y khoa tiếng Việt (có hình) | 14 | – | – |
+| CVDICT Chinese–Vietnamese | 13 | – | – |
+| German–English (Wiktionary) | 13 | – | – |
+| Gray's Anatomy 1918 (EN) | 13 | – | – |
 | Korean–English Learners' Dictionary (한국어기초사전) | 13 | – | – |
-| Signs and Symptoms (HPO) | 13 | – | – |
-| Từ điển y khoa tiếng Việt (có hình) | 13 | – | – |
-| CC-CEDICT Chinese–English | 12 | – | – |
-| German–English (Wiktionary) | 12 | – | – |
-| MedlinePlus Health Topics (EN) | 12 | – | – |
 | Tarot (English) | 12 | – | – |
 | Taiwan Medicines (TFDA 藥品) | 11 | – | – |
 | Từ điển Hàn – Việt (한국어기초사전) | 11 | – | – |
+| 3D Anatomy (EN) | 10 | – | – |
 | Tarot (Tiếng Việt) | 10 | – | – |
-| 韩中词典 · 简体 (한국어기초사전) | 10 | – | – |
 | French–English (Wiktionary) | 9 | – | – |
-| Gray's Anatomy 1918 (EN) | 9 | – | – |
-| CVDICT Chinese–Vietnamese | 8 | – | – |
+| Medical Terms English–Traditional Chinese (NAER) | 9 | – | – |
+| Skin Diseases 1909 (EN) | 9 | – | – |
+| Biomedical Terms (EN, data from NCI) | 8 | – | – |
 | Indonesian–English (Wiktionary) | 8 | – | – |
 | Italian–English (Wiktionary) | 8 | – | – |
-| Medical Terms English–Traditional Chinese (NAER) | 8 | – | – |
 | Russian–English (Wiktionary) | 8 | – | – |
 | Spanish–English (Wiktionary) | 8 | – | – |
 | Thai–English (Wiktionary) | 8 | – | – |
 | 教育部《國語辭典簡編本》 | 8 | – | – |
 | 日中辞典 · 简体 (WordNet) | 8 | – | – |
-| 3D Anatomy (EN) | 7 | – | – |
+| CDC Infection Pictures (EN) | 7 | – | – |
 | Portuguese–English (Wiktionary) | 7 | – | – |
 | Từ điển Nga – Việt (Wiktionary) | 7 | – | – |
 | Từ điển Pháp – Việt (Wiktionary) | 7 | – | – |
 | 教育部《成語典》 | 7 | – | – |
 | 教育部《重編國語辭典修訂本》 | 7 | – | – |
 | 日中辞典 · 简体 (Wiktionary) | 7 | – | – |
-| Skin Diseases 1909 (EN) | 6 | – | – |
+| CFDICT Chinese–French | 6 | – | – |
 | Từ điển tiếng Việt (Hồ Ngọc Đức) | 6 | – | – |
 | 日中辞典 · 繁體 (Wiktionary) | 6 | – | – |
 | 日中辞典 · 繁體 (WordNet) | 6 | – | – |
-| Biomedical Terms (EN, data from NCI) | 5 | – | – |
-| CFDICT Chinese–French | 5 | – | – |
 | Chinois–français (Wiktionnaire) | 5 | – | – |
 | Dictionnaire coréen–français (한국어기초사전) | 5 | – | – |
 | German–English (Ding / BEOLINGUS) | 5 | – | – |
 | Vietnamese–English Dictionary (Hồ Ngọc Đức) | 5 | – | – |
 | VNEDICT Vietnamese–English | 5 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 4 | – | – |
-| CDC Infection Pictures (EN) | 3 | – | – |
 | 韓中詞典 · 繁體 (한국어기초사전) | 3 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 0 | – | – |
 | Cantonese–English (CC-Canto) | 0 | – | – |
