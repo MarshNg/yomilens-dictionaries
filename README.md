@@ -15,8 +15,9 @@ Screenshots, the list of dictionaries, and instructions are now in the **[main Y
 
 ## Files
 
-- Smaller dictionaries are ZIP files in this repository.
-- Larger ones are in [Releases](https://github.com/MarshNg/yomilens-dictionaries/releases).
+- The dictionaries in the download list are in [Releases](https://github.com/MarshNg/yomilens-dictionaries/releases), where GitHub counts downloads.
+- To add or update one, put its ZIP file in the root of this repository and link to it in `manifest.json`. A job then copies it to Releases and changes the link. Please keep the ZIP files in the root: older links use them.
+- [Download counts](stats/README.md) are updated daily and add up all versions of a dictionary.
 
 All are Yomitan/Yomichan ZIP files. To install them, use **Tools -> YomiLens Settings -> Dictionaries**, as described in [How to Use](https://github.com/MarshNg/Yomilens#how-to-use).
 

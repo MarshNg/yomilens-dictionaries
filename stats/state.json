@@ -1,0 +1,1189 @@
+{
+ "dictionaries": {
+  "anatomy-3d": {
+   "files": [
+    "anatomy-3d.zip"
+   ],
+   "title": "3D Anatomy (EN)"
+  },
+  "cc-canto-yue-en": {
+   "files": [
+    "cantonese-english.zip"
+   ],
+   "title": "Cantonese–English (CC-Canto)"
+  },
+  "cdc-infection-pictures-en": {
+   "files": [
+    "cdc-infection-pictures-en.zip"
+   ],
+   "title": "CDC Infection Pictures (EN)"
+  },
+  "cedict-en": {
+   "files": [
+    "cedict-en.zip"
+   ],
+   "title": "CC-CEDICT Chinese–English"
+  },
+  "cedict-fr": {
+   "files": [
+    "cedict-fr.zip"
+   ],
+   "title": "CFDICT Chinese–French"
+  },
+  "cedict-vi": {
+   "files": [
+    "cedict-vi.zip"
+   ],
+   "title": "CVDICT Chinese–Vietnamese"
+  },
+  "ding-de-en": {
+   "files": [
+    "ding-de-en.zip"
+   ],
+   "title": "German–English (Ding / BEOLINGUS)"
+  },
+  "ecdict-en-zh-cn": {
+   "files": [
+    "english-chinese-ecdict-cn.zip"
+   ],
+   "title": "英汉词典 · 简体 (ECDICT)"
+  },
+  "ecdict-en-zh-tw": {
+   "files": [
+    "english-chinese-ecdict-tw.zip"
+   ],
+   "title": "英漢詞典 · 繁體 (ECDICT)"
+  },
+  "ejdict-en-ja": {
+   "files": [
+    "english-japanese.zip"
+   ],
+   "title": "英和辞典 (EJDict)"
+  },
+  "en-en-dict": {
+   "files": [
+    "en-en-dict.zip",
+    "english-dictionary.zip"
+   ],
+   "title": "English Dictionary (EN→EN)"
+  },
+  "en-vi-dict": {
+   "files": [
+    "en-vi-dict.zip",
+    "english-vietnamese.zip"
+   ],
+   "title": "English–Vietnamese Dictionary (EN→VI)"
+  },
+  "en-wordnet": {
+   "files": [
+    "english-wordnet.zip"
+   ],
+   "title": "English (WordNet)"
+  },
+  "en-zh-dict": {
+   "files": [
+    "english-chinese.zip",
+    "english-chinese-wiktionary.zip"
+   ],
+   "title": "English–Chinese (Wiktionary)"
+  },
+  "en-zh-wordnet": {
+   "files": [
+    "english-chinese-wordnet.zip"
+   ],
+   "title": "English–Chinese (WordNet)"
+  },
+  "fvdp-vi-en": {
+   "files": [
+    "vietnamese-english-fvdp.zip"
+   ],
+   "title": "Vietnamese–English Dictionary (Hồ Ngọc Đức)"
+  },
+  "fvdp-vi-vi": {
+   "files": [
+    "vietnamese-fvdp.zip"
+   ],
+   "title": "Từ điển tiếng Việt (Hồ Ngọc Đức)"
+  },
+  "gray-1918-en": {
+   "files": [
+    "gray-1918-en.zip"
+   ],
+   "title": "Gray's Anatomy 1918 (EN)"
+  },
+  "hanviet-final": {
+   "files": [
+    "HanViet.Final.zip"
+   ],
+   "title": "HanViet Final (Hán–Việt)"
+  },
+  "hpo-symptoms": {
+   "files": [
+    "hpo-symptoms.zip"
+   ],
+   "title": "Signs and Symptoms (HPO)"
+  },
+  "icd10-zhtw-en": {
+   "files": [
+    "icd10-zhtw-en.zip"
+   ],
+   "title": "ICD-10-CM 2023 Chinese–English (Taiwan NHI)"
+  },
+  "ja-zh-wordnet-cn": {
+   "files": [
+    "ja-zh-wordnet-cn.zip"
+   ],
+   "title": "日中辞典 · 简体 (WordNet)"
+  },
+  "ja-zh-wordnet-tw": {
+   "files": [
+    "ja-zh-wordnet-tw.zip"
+   ],
+   "title": "日中辞典 · 繁體 (WordNet)"
+  },
+  "jitendex": {
+   "files": [
+    "jitendex.zip"
+   ],
+   "title": "Jitendex Japanese–English"
+  },
+  "jmdict-english": {
+   "files": [
+    "JMdict_english.zip"
+   ],
+   "title": "JMdict Japanese–English"
+  },
+  "jmnedict": {
+   "files": [
+    "JMnedict.zip"
+   ],
+   "title": "JMnedict Japanese Names"
+  },
+  "kanjidic-en": {
+   "files": [
+    "KANJIDIC_english.zip"
+   ],
+   "title": "KANJIDIC English"
+  },
+  "kanjidic-fr": {
+   "files": [
+    "KANJIDIC_french.zip"
+   ],
+   "title": "KANJIDIC French"
+  },
+  "kanjidic-vi": {
+   "files": [
+    "KANJIDIC_vietnamese.zip"
+   ],
+   "title": "KANJIDIC Vietnamese (Hán–Việt)"
+  },
+  "kanjium-pitch-accents": {
+   "files": [
+    "kanjium_pitch_accents.zip"
+   ],
+   "title": "Kanjium Pitch Accents"
+  },
+  "krdict-ko-ar": {
+   "files": [
+    "krdict-ko-ar.zip"
+   ],
+   "title": "قاموس كوري–عربي (한국어기초사전)"
+  },
+  "krdict-ko-en": {
+   "files": [
+    "krdict-ko-en.zip"
+   ],
+   "title": "Korean–English Learners' Dictionary (한국어기초사전)"
+  },
+  "krdict-ko-es": {
+   "files": [
+    "krdict-ko-es.zip"
+   ],
+   "title": "Diccionario coreano–español (한국어기초사전)"
+  },
+  "krdict-ko-fr": {
+   "files": [
+    "krdict-ko-fr.zip"
+   ],
+   "title": "Dictionnaire coréen–français (한국어기초사전)"
+  },
+  "krdict-ko-id": {
+   "files": [
+    "krdict-ko-id.zip"
+   ],
+   "title": "Kamus Korea–Indonesia (한국어기초사전)"
+  },
+  "krdict-ko-ja": {
+   "files": [
+    "krdict-ko-ja.zip"
+   ],
+   "title": "韓日辞典 (한국어기초사전)"
+  },
+  "krdict-ko-mn": {
+   "files": [
+    "krdict-ko-mn.zip"
+   ],
+   "title": "Солонгос–монгол толь (한국어기초사전)"
+  },
+  "krdict-ko-ru": {
+   "files": [
+    "krdict-ko-ru.zip"
+   ],
+   "title": "Корейско-русский словарь (한국어기초사전)"
+  },
+  "krdict-ko-th": {
+   "files": [
+    "krdict-ko-th.zip"
+   ],
+   "title": "พจนานุกรมเกาหลี–ไทย (한국어기초사전)"
+  },
+  "krdict-ko-vi": {
+   "files": [
+    "krdict-ko-vi.zip"
+   ],
+   "title": "Từ điển Hàn – Việt (한국어기초사전)"
+  },
+  "krdict-ko-zh-cn": {
+   "files": [
+    "krdict-ko-zh-cn.zip"
+   ],
+   "title": "韩中词典 · 简体 (한국어기초사전)"
+  },
+  "krdict-ko-zh-tw": {
+   "files": [
+    "krdict-ko-zh-tw.zip"
+   ],
+   "title": "韓中詞典 · 繁體 (한국어기초사전)"
+  },
+  "lewis-short-la-en": {
+   "files": [
+    "latin-english.zip"
+   ],
+   "title": "Latin–English (Lewis & Short)"
+  },
+  "liddell-scott-grc-en": {
+   "files": [
+    "ancient-greek-english.zip"
+   ],
+   "title": "Ancient Greek–English (Liddell & Scott)"
+  },
+  "medical-en-illustrated": {
+   "files": [
+    "medical-en-illustrated.zip"
+   ],
+   "title": "Illustrated Medical Dictionary (EN)"
+  },
+  "medical-en-zhtw": {
+   "files": [
+    "medical-en-zhtw.zip"
+   ],
+   "title": "Medical Terms English–Traditional Chinese (NAER)"
+  },
+  "medical-vi": {
+   "files": [
+    "medical-vi.zip"
+   ],
+   "title": "Từ điển y khoa tiếng Việt (có hình)"
+  },
+  "medlineplus-en": {
+   "files": [
+    "medlineplus-en.zip"
+   ],
+   "title": "MedlinePlus Health Topics (EN)"
+  },
+  "moe-concised": {
+   "files": [
+    "moe-concised.zip"
+   ],
+   "title": "教育部《國語辭典簡編本》"
+  },
+  "moe-idioms": {
+   "files": [
+    "moe-idioms.zip"
+   ],
+   "title": "教育部《成語典》"
+  },
+  "moe-revised": {
+   "files": [
+    "moe-revised.zip"
+   ],
+   "title": "教育部《重編國語辭典修訂本》"
+  },
+  "ncit-en": {
+   "files": [
+    "ncit-en.zip"
+   ],
+   "title": "Biomedical Terms (EN, data from NCI)"
+  },
+  "nikl-cfdict-fr-zh": {
+   "files": [
+    "french-chinese.zip"
+   ],
+   "title": "Français – chinois (NIKL + CFDICT)"
+  },
+  "nikl-cvdict-vi-zh": {
+   "files": [
+    "vietnamese-chinese.zip"
+   ],
+   "title": "Từ điển Việt – Trung (NIKL + CVDICT)"
+  },
+  "nikl-en-ko": {
+   "files": [
+    "english-korean.zip"
+   ],
+   "title": "영한사전 (국립국어원)"
+  },
+  "nikl-fr-ja": {
+   "files": [
+    "french-japanese.zip"
+   ],
+   "title": "Français – japonais (NIKL)"
+  },
+  "nikl-ja-ko": {
+   "files": [
+    "japanese-korean.zip"
+   ],
+   "title": "일한사전 (국립국어원)"
+  },
+  "nikl-ja-vi": {
+   "files": [
+    "japanese-vietnamese.zip"
+   ],
+   "title": "Từ điển Nhật – Việt (NIKL)"
+  },
+  "nikl-vi-es": {
+   "files": [
+    "vietnamese-spanish.zip"
+   ],
+   "title": "Từ điển Việt – Tây Ban Nha (NIKL)"
+  },
+  "nikl-vi-ja": {
+   "files": [
+    "vietnamese-japanese.zip"
+   ],
+   "title": "Từ điển Việt – Nhật (NIKL)"
+  },
+  "nikl-vi-ko": {
+   "files": [
+    "vietnamese-korean.zip"
+   ],
+   "title": "Từ điển Việt – Hàn (한국어기초사전)"
+  },
+  "nikl-vi-th": {
+   "files": [
+    "vietnamese-thai.zip"
+   ],
+   "title": "Từ điển Việt – Thái (NIKL)"
+  },
+  "nikl-zh-ja": {
+   "files": [
+    "chinese-japanese.zip"
+   ],
+   "title": "中日辞典 (NIKL)"
+  },
+  "nikl-zh-ko": {
+   "files": [
+    "chinese-korean.zip"
+   ],
+   "title": "중한사전 (국립국어원)"
+  },
+  "opendict-north-korean": {
+   "files": [
+    "north-korean.zip"
+   ],
+   "title": "북한어 사전 (우리말샘)"
+  },
+  "opendict-old-korean": {
+   "files": [
+    "old-korean.zip"
+   ],
+   "title": "옛말 사전 (우리말샘)"
+  },
+  "openrussian-ru-en": {
+   "files": [
+    "russian-english-openrussian.zip"
+   ],
+   "title": "Russian–English (OpenRussian)"
+  },
+  "skin-1909-en": {
+   "files": [
+    "skin-1909-en.zip"
+   ],
+   "title": "Skin Diseases 1909 (EN)"
+  },
+  "stdict-ko-ko": {
+   "files": [
+    "stdict-ko-ko.zip"
+   ],
+   "title": "표준국어대사전 (국립국어원)"
+  },
+  "steingass-fa-en": {
+   "files": [
+    "persian-english.zip"
+   ],
+   "title": "Persian–English (Steingass 1892)"
+  },
+  "tarot-english": {
+   "files": [
+    "tarot-english.zip"
+   ],
+   "title": "Tarot (English)"
+  },
+  "tarot-vietnamese": {
+   "files": [
+    "tarot-vietnamese.zip"
+   ],
+   "title": "Tarot (Tiếng Việt)"
+  },
+  "tfda-medicines": {
+   "files": [
+    "tfda-medicines.zip"
+   ],
+   "title": "Taiwan Medicines (TFDA 藥品)"
+  },
+  "vnedict-vi-en": {
+   "files": [
+    "vnedict-vi-en.zip"
+   ],
+   "title": "VNEDICT Vietnamese–English"
+  },
+  "wikdict-en-es": {
+   "files": [
+    "english-spanish.zip"
+   ],
+   "title": "English–Spanish (WikDict)"
+  },
+  "wiktionary-de-en": {
+   "files": [
+    "wiktionary-de-en.zip"
+   ],
+   "title": "German–English (Wiktionary)"
+  },
+  "wiktionary-es-en": {
+   "files": [
+    "wiktionary-es-en.zip"
+   ],
+   "title": "Spanish–English (Wiktionary)"
+  },
+  "wiktionary-fr-en": {
+   "files": [
+    "wiktionary-fr-en.zip"
+   ],
+   "title": "French–English (Wiktionary)"
+  },
+  "wiktionary-fr-vi": {
+   "files": [
+    "wiktionary-fr-vi.zip"
+   ],
+   "title": "Từ điển Pháp – Việt (Wiktionary)"
+  },
+  "wiktionary-id-en": {
+   "files": [
+    "wiktionary-id-en.zip"
+   ],
+   "title": "Indonesian–English (Wiktionary)"
+  },
+  "wiktionary-it-en": {
+   "files": [
+    "wiktionary-it-en.zip"
+   ],
+   "title": "Italian–English (Wiktionary)"
+  },
+  "wiktionary-ja-zh-cn": {
+   "files": [
+    "wiktionary-ja-zh-cn.zip"
+   ],
+   "title": "日中辞典 · 简体 (Wiktionary)"
+  },
+  "wiktionary-ja-zh-tw": {
+   "files": [
+    "wiktionary-ja-zh-tw.zip"
+   ],
+   "title": "日中辞典 · 繁體 (Wiktionary)"
+  },
+  "wiktionary-pt-en": {
+   "files": [
+    "wiktionary-pt-en.zip"
+   ],
+   "title": "Portuguese–English (Wiktionary)"
+  },
+  "wiktionary-ru-en": {
+   "files": [
+    "wiktionary-ru-en.zip"
+   ],
+   "title": "Russian–English (Wiktionary)"
+  },
+  "wiktionary-ru-vi": {
+   "files": [
+    "wiktionary-ru-vi.zip"
+   ],
+   "title": "Từ điển Nga – Việt (Wiktionary)"
+  },
+  "wiktionary-th-en": {
+   "files": [
+    "wiktionary-th-en.zip"
+   ],
+   "title": "Thai–English (Wiktionary)"
+  },
+  "wiktionary-vi-vi": {
+   "files": [
+    "wiktionary-vi-vi.zip"
+   ],
+   "title": "Từ điển tiếng Việt (Wiktionary)"
+  },
+  "wiktionary-zh-fr": {
+   "files": [
+    "wiktionary-zh-fr.zip"
+   ],
+   "title": "Chinois–français (Wiktionnaire)"
+  }
+ },
+ "files": {
+  "452982321": {
+   "downloads": 71,
+   "name": "HanViet.Final.zip",
+   "release": "v1.0"
+  },
+  "905961287": {
+   "downloads": 32,
+   "name": "medical-en-illustrated.zip",
+   "release": "medical-v1.0"
+  },
+  "906718721": {
+   "downloads": 9,
+   "name": "medical-en-zhtw.zip",
+   "release": "medical-v1.1"
+  },
+  "906718723": {
+   "downloads": 7,
+   "name": "moe-idioms.zip",
+   "release": "moe-v1.0"
+  },
+  "906718724": {
+   "downloads": 8,
+   "name": "medical-vi.zip",
+   "release": "medical-v1.1"
+  },
+  "906718726": {
+   "downloads": 8,
+   "name": "moe-concised.zip",
+   "release": "moe-v1.0"
+  },
+  "906718731": {
+   "downloads": 7,
+   "name": "moe-revised.zip",
+   "release": "moe-v1.0"
+  },
+  "906910715": {
+   "downloads": 5,
+   "name": "krdict-ko-vi.zip",
+   "release": "krdict-v1.0"
+  },
+  "906910716": {
+   "downloads": 5,
+   "name": "wiktionary-fr-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906910718": {
+   "downloads": 4,
+   "name": "wiktionary-id-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906910719": {
+   "downloads": 5,
+   "name": "krdict-ko-en.zip",
+   "release": "krdict-v1.0"
+  },
+  "906910720": {
+   "downloads": 4,
+   "name": "wiktionary-es-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906910721": {
+   "downloads": 3,
+   "name": "wiktionary-fr-vi.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906910722": {
+   "downloads": 4,
+   "name": "wiktionary-de-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906911416": {
+   "downloads": 3,
+   "name": "wiktionary-it-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906911429": {
+   "downloads": 3,
+   "name": "wiktionary-pt-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906912187": {
+   "downloads": 3,
+   "name": "wiktionary-ru-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906912263": {
+   "downloads": 3,
+   "name": "wiktionary-ru-vi.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "906912621": {
+   "downloads": 3,
+   "name": "wiktionary-th-en.zip",
+   "release": "wiktionary-v1.0"
+  },
+  "909439240": {
+   "downloads": 5,
+   "name": "tfda-medicines.zip",
+   "release": "medical-v1.2"
+  },
+  "909439241": {
+   "downloads": 15,
+   "name": "icd10-zhtw-en.zip",
+   "release": "medical-v1.2"
+  },
+  "909441431": {
+   "downloads": 16,
+   "name": "hpo-symptoms.zip",
+   "release": "medical-v1.3"
+  },
+  "909441433": {
+   "downloads": 16,
+   "name": "medlineplus-en.zip",
+   "release": "medical-v1.3"
+  },
+  "909753991": {
+   "downloads": 2,
+   "name": "tarot-vietnamese.zip",
+   "release": "tarot-v1.0"
+  },
+  "909753994": {
+   "downloads": 2,
+   "name": "tarot-english.zip",
+   "release": "tarot-v1.0"
+  },
+  "911585121": {
+   "downloads": 2,
+   "name": "tarot-vietnamese.zip",
+   "release": "tarot-v1.1"
+  },
+  "911585122": {
+   "downloads": 2,
+   "name": "tarot-english.zip",
+   "release": "tarot-v1.1"
+  },
+  "911612325": {
+   "downloads": 8,
+   "name": "tarot-english.zip",
+   "release": "tarot-v1.2"
+  },
+  "911612327": {
+   "downloads": 6,
+   "name": "tarot-vietnamese.zip",
+   "release": "tarot-v1.2"
+  },
+  "922930084": {
+   "downloads": 2,
+   "name": "english-chinese.zip",
+   "release": "en-zh-v1.0"
+  },
+  "922974760": {
+   "downloads": 3,
+   "name": "english-chinese-wiktionary.zip",
+   "release": "english-v1.0"
+  },
+  "922974762": {
+   "downloads": 3,
+   "name": "english-chinese-wordnet.zip",
+   "release": "english-v1.0"
+  },
+  "922974769": {
+   "downloads": 3,
+   "name": "english-wordnet.zip",
+   "release": "english-v1.0"
+  },
+  "922974776": {
+   "downloads": 3,
+   "name": "english-dictionary.zip",
+   "release": "english-v1.0"
+  },
+  "923033185": {
+   "downloads": 2,
+   "name": "english-dictionary.zip",
+   "release": "english-v1.1"
+  },
+  "923033186": {
+   "downloads": 2,
+   "name": "english-wordnet.zip",
+   "release": "english-v1.1"
+  },
+  "923055243": {
+   "downloads": 2,
+   "name": "english-chinese-wiktionary.zip",
+   "release": "en-zh-v1.2"
+  },
+  "923055244": {
+   "downloads": 2,
+   "name": "english-chinese-wordnet.zip",
+   "release": "en-zh-v1.2"
+  },
+  "923078332": {
+   "downloads": 17,
+   "name": "english-wordnet.zip",
+   "release": "english-v1.3"
+  },
+  "923078334": {
+   "downloads": 17,
+   "name": "english-dictionary.zip",
+   "release": "english-v1.3"
+  },
+  "923084225": {
+   "downloads": 12,
+   "name": "english-chinese-wiktionary.zip",
+   "release": "english-v1.3"
+  },
+  "923084227": {
+   "downloads": 11,
+   "name": "english-chinese-wordnet.zip",
+   "release": "english-v1.3"
+  },
+  "923146177": {
+   "downloads": 15,
+   "name": "english-vietnamese.zip",
+   "release": "en-vi-v1.0"
+  },
+  "925354174": {
+   "downloads": 5,
+   "name": "wiktionary-zh-fr.zip",
+   "release": "more-v1.0"
+  },
+  "925354177": {
+   "downloads": 4,
+   "name": "wiktionary-vi-vi.zip",
+   "release": "more-v1.0"
+  },
+  "925354178": {
+   "downloads": 5,
+   "name": "krdict-ko-fr.zip",
+   "release": "more-v1.0"
+  },
+  "925388710": {
+   "downloads": 5,
+   "name": "vnedict-vi-en.zip",
+   "release": "vietnamese-v1.0"
+  },
+  "925388711": {
+   "downloads": 6,
+   "name": "vietnamese-fvdp.zip",
+   "release": "vietnamese-v1.0"
+  },
+  "925388713": {
+   "downloads": 5,
+   "name": "vietnamese-english-fvdp.zip",
+   "release": "vietnamese-v1.0"
+  },
+  "927619433": {
+   "downloads": 13,
+   "name": "cedict-vi.zip",
+   "release": "layout-v1.0"
+  },
+  "927619434": {
+   "downloads": 6,
+   "name": "cedict-fr.zip",
+   "release": "layout-v1.0"
+  },
+  "927619435": {
+   "downloads": 33,
+   "name": "JMdict_english.zip",
+   "release": "layout-v1.0"
+  },
+  "927619436": {
+   "downloads": 7,
+   "name": "HanViet.Final.zip",
+   "release": "layout-v1.0"
+  },
+  "927619439": {
+   "downloads": 19,
+   "name": "cedict-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927619565": {
+   "downloads": 8,
+   "name": "krdict-ko-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927619624": {
+   "downloads": 6,
+   "name": "krdict-ko-vi.zip",
+   "release": "layout-v1.0"
+  },
+  "927619708": {
+   "downloads": 6,
+   "name": "tfda-medicines.zip",
+   "release": "layout-v1.0"
+  },
+  "927619746": {
+   "downloads": 9,
+   "name": "wiktionary-de-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927619969": {
+   "downloads": 4,
+   "name": "wiktionary-es-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620064": {
+   "downloads": 4,
+   "name": "wiktionary-fr-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620106": {
+   "downloads": 4,
+   "name": "wiktionary-fr-vi.zip",
+   "release": "layout-v1.0"
+  },
+  "927620142": {
+   "downloads": 4,
+   "name": "wiktionary-id-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620342": {
+   "downloads": 5,
+   "name": "wiktionary-it-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620373": {
+   "downloads": 4,
+   "name": "wiktionary-pt-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620429": {
+   "downloads": 5,
+   "name": "wiktionary-ru-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620430": {
+   "downloads": 5,
+   "name": "wiktionary-th-en.zip",
+   "release": "layout-v1.0"
+  },
+  "927620431": {
+   "downloads": 4,
+   "name": "wiktionary-ru-vi.zip",
+   "release": "layout-v1.0"
+  },
+  "928537999": {
+   "downloads": 6,
+   "name": "ja-zh-wordnet-tw.zip",
+   "release": "cjk-v1.0"
+  },
+  "928538000": {
+   "downloads": 3,
+   "name": "krdict-ko-zh-tw.zip",
+   "release": "cjk-v1.0"
+  },
+  "928538008": {
+   "downloads": 7,
+   "name": "wiktionary-ja-zh-cn.zip",
+   "release": "cjk-v1.0"
+  },
+  "928538012": {
+   "downloads": 8,
+   "name": "ja-zh-wordnet-cn.zip",
+   "release": "cjk-v1.0"
+  },
+  "928538019": {
+   "downloads": 15,
+   "name": "krdict-ko-zh-cn.zip",
+   "release": "cjk-v1.0"
+  },
+  "928538260": {
+   "downloads": 6,
+   "name": "wiktionary-ja-zh-tw.zip",
+   "release": "cjk-v1.0"
+  },
+  "939289571": {
+   "downloads": 2,
+   "name": "medical-vi.zip",
+   "release": "medical-v1.4"
+  },
+  "941079706": {
+   "downloads": 18,
+   "name": "medical-en-illustrated.zip",
+   "release": "medical-v1.5"
+  },
+  "941079710": {
+   "downloads": 4,
+   "name": "medical-vi.zip",
+   "release": "medical-v1.5"
+  },
+  "942723053": {
+   "downloads": 5,
+   "name": "ding-de-en.zip",
+   "release": "new-v1.6"
+  },
+  "942723061": {
+   "downloads": 8,
+   "name": "ncit-en.zip",
+   "release": "new-v1.6"
+  },
+  "942859008": {
+   "downloads": 10,
+   "name": "anatomy-3d.zip",
+   "release": "new-v1.7"
+  },
+  "943901460": {
+   "downloads": 13,
+   "name": "gray-1918-en.zip",
+   "release": "new-v1.8"
+  },
+  "945066767": {
+   "downloads": 9,
+   "name": "skin-1909-en.zip",
+   "release": "new-v1.9"
+  },
+  "946466957": {
+   "downloads": 7,
+   "name": "cdc-infection-pictures-en.zip",
+   "release": "new-v1.10"
+  },
+  "958724480": {
+   "downloads": 0,
+   "name": "KANJIDIC_vietnamese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724496": {
+   "downloads": 0,
+   "name": "KANJIDIC_french.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724499": {
+   "downloads": 0,
+   "name": "HanViet.Final.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724504": {
+   "downloads": 0,
+   "name": "JMnedict.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724505": {
+   "downloads": 0,
+   "name": "KANJIDIC_english.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724587": {
+   "downloads": 0,
+   "name": "cantonese-english.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724588": {
+   "downloads": 0,
+   "name": "ancient-greek-english.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724592": {
+   "downloads": 0,
+   "name": "chinese-japanese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724601": {
+   "downloads": 0,
+   "name": "chinese-korean.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724637": {
+   "downloads": 0,
+   "name": "english-chinese-ecdict-cn.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724672": {
+   "downloads": 0,
+   "name": "english-chinese-ecdict-tw.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724807": {
+   "downloads": 0,
+   "name": "english-japanese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724831": {
+   "downloads": 0,
+   "name": "english-korean.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724841": {
+   "downloads": 0,
+   "name": "english-spanish.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724889": {
+   "downloads": 0,
+   "name": "french-chinese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724895": {
+   "downloads": 0,
+   "name": "french-japanese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958724905": {
+   "downloads": 0,
+   "name": "japanese-korean.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725005": {
+   "downloads": 0,
+   "name": "japanese-vietnamese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725014": {
+   "downloads": 0,
+   "name": "jitendex.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725025": {
+   "downloads": 0,
+   "name": "kanjium_pitch_accents.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725053": {
+   "downloads": 0,
+   "name": "krdict-ko-ar.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725112": {
+   "downloads": 0,
+   "name": "krdict-ko-es.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725187": {
+   "downloads": 0,
+   "name": "krdict-ko-id.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725303": {
+   "downloads": 0,
+   "name": "krdict-ko-ja.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725379": {
+   "downloads": 0,
+   "name": "krdict-ko-mn.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725575": {
+   "downloads": 0,
+   "name": "krdict-ko-ru.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725699": {
+   "downloads": 0,
+   "name": "krdict-ko-th.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725792": {
+   "downloads": 0,
+   "name": "latin-english.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725860": {
+   "downloads": 0,
+   "name": "north-korean.zip",
+   "release": "files-20261228-134242"
+  },
+  "958725945": {
+   "downloads": 0,
+   "name": "old-korean.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726030": {
+   "downloads": 0,
+   "name": "persian-english.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726064": {
+   "downloads": 0,
+   "name": "russian-english-openrussian.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726116": {
+   "downloads": 0,
+   "name": "stdict-ko-ko.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726138": {
+   "downloads": 0,
+   "name": "vietnamese-chinese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726306": {
+   "downloads": 0,
+   "name": "vietnamese-japanese.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726373": {
+   "downloads": 0,
+   "name": "vietnamese-korean.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726377": {
+   "downloads": 0,
+   "name": "vietnamese-spanish.zip",
+   "release": "files-20261228-134242"
+  },
+  "958726483": {
+   "downloads": 0,
+   "name": "vietnamese-thai.zip",
+   "release": "files-20261228-134242"
+  }
+ },
+ "root": {
+  "HanViet.Final.zip": "4da8ac1c254b66dbbb7a3737871ed6cc483514ea",
+  "JMdict_english.zip": "d0abf0969c0eea06d62cf87334ddb762075a6201",
+  "JMnedict.zip": "712a681d8b55a77d06c608301d2da396d7fb0166",
+  "KANJIDIC_english.zip": "3e95967963fdb8d2a7bed81a65bfba73b1256b88",
+  "KANJIDIC_french.zip": "d2d7b2461999122c4fe1e406275d979390ccb4b8",
+  "KANJIDIC_vietnamese.zip": "3fedf25a0184cb8833eb97cef1f6b7efe7505325",
+  "ancient-greek-english.zip": "05cdbcf0777ef71b09bb762b5dd446162f3eee19",
+  "cantonese-english.zip": "fe228333d9e27b4ca8985faa38c5d52043055738",
+  "cedict-en.zip": "3be8d60a6a517143cf0ed9b6d62cba6622a2e74b",
+  "cedict-fr.zip": "82f31165206ef9b3f5545242f568e6c1c19b3b37",
+  "cedict-vi.zip": "480918032f107d1940605925a70fdc96fd378e63",
+  "chinese-japanese.zip": "806b8d2b4bbfeb2f0bb3322ede34964793b6dbc9",
+  "chinese-korean.zip": "ca32b07c9bcd5bea25a32408340413291248c6a3",
+  "en-en-dict.zip": "b472a246f322a45b76e07039ecbdedd500932aa6",
+  "en-vi-dict.zip": "38de38825763edccf1b1ae3e95d0b77a4171a971",
+  "english-chinese-ecdict-cn.zip": "300243e3ae0276252d13736697ae1eb402544c15",
+  "english-chinese-ecdict-tw.zip": "6108b5ea8d64400aed7dff6d96f690b27168a9c7",
+  "english-japanese.zip": "c731436d59b11dbd81461ebaaaa2d2de1cd11238",
+  "english-korean.zip": "8785811f93d3c871edce3d85442aaba77aadae18",
+  "english-spanish.zip": "c7d565804345717127987f9532ddad861070a516",
+  "french-chinese.zip": "16d2e5c145003cade29365b8b31018b85d0c8e60",
+  "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
+  "japanese-korean.zip": "6bf9892d1d21dd82821500781313c1a0ae216868",
+  "japanese-vietnamese.zip": "73e7c949e04974efdac835292f0e19cf31ac875e",
+  "jitendex.zip": "b2b28f053d34f6851d5002137469eb6730d2d6d0",
+  "kanjium_pitch_accents.zip": "5609dccbe269319c2bd95562c407dc24cc5ae6ea",
+  "krdict-ko-ar.zip": "1047a99c0474149b275267997e884d0b130ccae6",
+  "krdict-ko-es.zip": "8be3fd273c2b94d2a5befd4f179b9dfc9bfa6260",
+  "krdict-ko-id.zip": "61bd5502b75b06d341c66e94d7f1648e6db61df3",
+  "krdict-ko-ja.zip": "3d882bad1e2a048d1ee0b0814ad160d9a9c4e25e",
+  "krdict-ko-mn.zip": "fd491c6a2b6c2a1c163450ee12d11db511125505",
+  "krdict-ko-ru.zip": "0bbcf1531d7d16c000b8dcf58e7c80121c0d52ae",
+  "krdict-ko-th.zip": "587e49274392a7b3416f9225cd955ec7252c143f",
+  "latin-english.zip": "1c1ed9e8fe717305850cf99ca11761f7f045b188",
+  "north-korean.zip": "106d438df03c46aa9a9af66b03f4b900b0bab032",
+  "old-korean.zip": "15eec439058a428254c3a571022b935a0a9e3b03",
+  "persian-english.zip": "ab06a087c94a58d257fa288d281647f150d689ce",
+  "russian-english-openrussian.zip": "4b6288703d0a6599354ea950960bf050d60e1eb3",
+  "stdict-ko-ko.zip": "1c551ad3ccfb26416c8c3c2ab4f15d5ebc42cdd5",
+  "vietnamese-chinese.zip": "8d92df342986cc4000db2c618a59dd3bd4ffd943",
+  "vietnamese-japanese.zip": "2381cc641f514d848840b664ef69c4ce4b06d88a",
+  "vietnamese-korean.zip": "a46933a5060f9f2a7d80736b9ce6ec8a4f000e18",
+  "vietnamese-spanish.zip": "2515a4c612ff5bfcdcc0c824a3cf074290082c94",
+  "vietnamese-thai.zip": "a8ebc2ab8afb79dfb97efe8b53f344ec2e51bfaa"
+ }
+}
