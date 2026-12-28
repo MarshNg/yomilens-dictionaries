@@ -71,6 +71,28 @@
     "updated": "2026-12-27T08:29:40Z"
   },
   {
+    "id": "ejdict-en-ja",
+    "title": "英和辞典 (EJDict)",
+    "description": "47k English words with Japanese meanings, pronunciation and part of speech — ejdict-hand (public domain)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/english-japanese.zip",
+    "size_mb": 3,
+    "lang": "en",
+    "from": "en",
+    "to": "ja",
+    "updated": "2026-12-28T09:33:05Z"
+  },
+  {
+    "id": "nikl-en-ko",
+    "title": "영한사전 (국립국어원)",
+    "description": "224k English words and terms with Korean equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/english-korean.zip",
+    "size_mb": 20,
+    "lang": "en",
+    "from": "en",
+    "to": "ko",
+    "updated": "2026-12-28T09:33:05Z"
+  },
+  {
     "id": "medical-en-illustrated",
     "title": "Illustrated Medical Dictionary (EN)",
     "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
@@ -246,6 +268,28 @@
     "updated": "2026-12-27T08:00:41Z"
   },
   {
+    "id": "nikl-zh-ko",
+    "title": "중한사전 (국립국어원)",
+    "description": "Chinese words, Simplified and Traditional, with pinyin, Korean equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/chinese-korean.zip",
+    "size_mb": 5,
+    "lang": "zh",
+    "from": "zh",
+    "to": "ko",
+    "updated": "2026-12-28T09:33:05Z"
+  },
+  {
+    "id": "nikl-zh-ja",
+    "title": "中日辞典 (NIKL)",
+    "description": "Chinese words, Simplified and Traditional, with pinyin, Japanese equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/chinese-japanese.zip",
+    "size_mb": 5,
+    "lang": "zh",
+    "from": "zh",
+    "to": "ja",
+    "updated": "2026-12-28T09:33:05Z"
+  },
+  {
     "id": "moe-concised",
     "title": "教育部《國語辭典簡編本》",
     "description": "45k entries, Chinese–Chinese, easier for learners — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
@@ -370,13 +414,24 @@
   {
     "id": "nikl-ja-vi",
     "title": "Từ điển Nhật – Việt (NIKL)",
-    "description": "60k Japanese words and phrases with Vietnamese equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+    "description": "59k Japanese words and phrases with Vietnamese equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
     "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/japanese-vietnamese.zip",
-    "size_mb": 4,
+    "size_mb": 5,
     "lang": "ja",
     "from": "ja",
     "to": "vi",
-    "updated": "2026-12-27T08:29:40Z"
+    "updated": "2026-12-28T09:33:05Z"
+  },
+  {
+    "id": "nikl-ja-ko",
+    "title": "일한사전 (국립국어원)",
+    "description": "58k Japanese words and phrases with Korean equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/japanese-korean.zip",
+    "size_mb": 4,
+    "lang": "ja",
+    "from": "ja",
+    "to": "ko",
+    "updated": "2026-12-28T09:33:05Z"
   },
   {
     "id": "krdict-ko-vi",

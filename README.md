@@ -89,7 +89,8 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **Latin–English (Lewis & Short)** uses *A Latin Dictionary* (1879) from the Perseus Digital Library (CC BY-SA 4.0) and short definitions from Logeion, with word forms analysed by Morpheus; see [LICENSES/latin.md](LICENSES/latin.md).
 - **Russian–English (OpenRussian)** uses data from OpenRussian.org (CC BY-SA 4.0); see [LICENSES/openrussian.md](LICENSES/openrussian.md).
 - **North Korean and Old Korean (우리말샘)** use the open dictionary of the National Institute of Korean Language (CC BY-SA 2.0 KR); see [LICENSES/opendict.md](LICENSES/opendict.md).
-- **Vietnamese–Korean, –Japanese, –Chinese, –Spanish and –Thai, Japanese–Vietnamese, French–Chinese and French–Japanese** are built from the translations in the 한국어기초사전 of the National Institute of Korean Language (CC BY-SA 2.0 KR), with CVDICT and CFDICT for the Chinese ones; see [LICENSES/nikl-pairs.md](LICENSES/nikl-pairs.md).
+- **Vietnamese–Korean, –Japanese, –Chinese, –Spanish and –Thai, Japanese–Vietnamese, French–Chinese, French–Japanese, English–Korean, Japanese–Korean, Chinese–Korean and Chinese–Japanese** are built from the translations in the 한국어기초사전 of the National Institute of Korean Language (CC BY-SA 2.0 KR), with CVDICT and CFDICT for the Chinese ones and 우리말샘 for English–Korean; see [LICENSES/nikl-pairs.md](LICENSES/nikl-pairs.md).
+- **English–Japanese (EJDict)** uses ejdict-hand by kujirahand and contributors (public domain, CC0); see [LICENSES/ejdict.md](LICENSES/ejdict.md).
 - **English–Spanish (WikDict)** uses WikDict by Karl Bartel, from Wiktionary via DBnary (CC BY-SA 4.0); see [LICENSES/wikdict-en-es.md](LICENSES/wikdict-en-es.md).
 - **Persian–English (Steingass 1892)** uses F. Steingass, *A Comprehensive Persian-English Dictionary* (public domain), with text prepared by T. S. Beers (MIT); see [LICENSES/persian.md](LICENSES/persian.md).
 
