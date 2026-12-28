@@ -60,6 +60,28 @@
     "updated": "2026-12-22T17:56:55Z"
   },
   {
+    "id": "ecdict-en-zh-cn",
+    "title": "英汉词典 · 简体 (ECDICT)",
+    "description": "728k English words and technical terms with Simplified Chinese meanings, pronunciation and exam labels (CET, TOEFL, IELTS, GRE) — ECDICT (MIT)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/english-chinese-ecdict-cn.zip",
+    "size_mb": 19,
+    "lang": "en",
+    "from": "en",
+    "to": "zh",
+    "updated": "2026-12-28T09:48:28Z"
+  },
+  {
+    "id": "ecdict-en-zh-tw",
+    "title": "英漢詞典 · 繁體 (ECDICT)",
+    "description": "728k English words and technical terms with Traditional Chinese meanings, pronunciation and exam labels (CET, TOEFL, IELTS, GRE) — ECDICT (MIT)",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/english-chinese-ecdict-tw.zip",
+    "size_mb": 19,
+    "lang": "en",
+    "from": "en",
+    "to": "zh",
+    "updated": "2026-12-28T09:48:28Z"
+  },
+  {
     "id": "wikdict-en-es",
     "title": "English–Spanish (WikDict)",
     "description": "84k English words and phrases with Spanish translations for each meaning — WikDict, from Wiktionary (CC BY-SA 4.0)",
