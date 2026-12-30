@@ -224,6 +224,26 @@
     "updated": "2026-12-23T11:28:25Z"
   },
   {
+    "id": "medicinal-plants-en",
+    "title": "Medicinal Plants, Illustrated (EN)",
+    "description": "270 medicinal plants with 283 colour plates from Köhler (1887), names in Latin, English, Chinese and Vietnamese, old uses, and quotes from Culpeper (1653) and 本草綱目 (1596). Historical. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/medicinal-plants-en.zip",
+    "size_mb": 18,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "medicinal-plants-vi",
+    "title": "Cây thuốc có hình (Tiếng Việt)",
+    "description": "270 cây thuốc với 283 tranh màu của Köhler (1887), tên Latin, Anh, Trung, Việt, công dụng xưa, trích Culpeper (1653) và Bản thảo cương mục (1596). Chuyện xưa, không phải lời khuyên y khoa",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/medicinal-plants-vi.zip",
+    "size_mb": 18,
+    "lang": "medicine",
+    "from": "vi",
+    "to": "vi"
+  },
+  {
     "id": "tarot-vietnamese",
     "title": "Tarot (Tiếng Việt)",
     "description": "78 tarot cards with pictures, meanings and every picture detail in Vietnamese; search in Vietnamese, English or Chinese — A. E. Waite and other open sources",
