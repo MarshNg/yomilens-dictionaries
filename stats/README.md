@@ -1,41 +1,42 @@
 # Dictionary downloads
 
-Updated 2026-12-29 (UTC). This page is made by a daily job; do not edit it.
+Updated 2026-12-30 (UTC). This page is made by a daily job; do not edit it.
 
 Totals add up all versions of a dictionary. They include people downloading an update again, and tests. Downloads of files straight from the repository are not counted by GitHub, so dictionaries that used to be there are counted only from 2026-12-28.
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **765** | **–** | **–** |
-| HanViet Final (Hán–Việt) | 78 | – | – |
-| Illustrated Medical Dictionary (EN) | 53 | – | – |
-| JMdict Japanese–English | 43 | – | – |
-| CC-CEDICT Chinese–English | 26 | – | – |
-| English (WordNet) | 26 | – | – |
-| English Dictionary (EN→EN) | 26 | – | – |
+| **All dictionaries** | **803** | **–** | **–** |
+| HanViet Final (Hán–Việt) | 79 | – | – |
+| Illustrated Medical Dictionary (EN) | 56 | – | – |
+| JMdict Japanese–English | 45 | – | – |
+| CC-CEDICT Chinese–English | 29 | – | – |
+| English (WordNet) | 29 | – | – |
+| English Dictionary (EN→EN) | 29 | – | – |
 | English–Chinese (Wiktionary) | 20 | – | – |
+| Jitendex Japanese–English | 19 | – | – |
+| English–Vietnamese Dictionary (EN→VI) | 18 | – | – |
+| MedlinePlus Health Topics (EN) | 18 | – | – |
+| Signs and Symptoms (HPO) | 18 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 18 | – | – |
 | English–Chinese (WordNet) | 17 | – | – |
-| English–Vietnamese Dictionary (EN→VI) | 17 | – | – |
-| MedlinePlus Health Topics (EN) | 17 | – | – |
-| Signs and Symptoms (HPO) | 17 | – | – |
+| Korean–English Learners' Dictionary (한국어기초사전) | 17 | – | – |
+| CVDICT Chinese–Vietnamese | 16 | – | – |
+| Gray's Anatomy 1918 (EN) | 16 | – | – |
 | ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 16 | – | – |
-| Korean–English Learners' Dictionary (한국어기초사전) | 16 | – | – |
 | Từ điển y khoa tiếng Việt (có hình) | 16 | – | – |
-| CVDICT Chinese–Vietnamese | 15 | – | – |
 | German–English (Wiktionary) | 15 | – | – |
-| Gray's Anatomy 1918 (EN) | 14 | – | – |
-| Jitendex Japanese–English | 13 | – | – |
+| 3D Anatomy (EN) | 13 | – | – |
 | Tarot (English) | 13 | – | – |
-| 3D Anatomy (EN) | 12 | – | – |
+| Từ điển Hàn – Việt (한국어기초사전) | 13 | – | – |
+| Skin Diseases 1909 (EN) | 12 | – | – |
 | Taiwan Medicines (TFDA 藥品) | 12 | – | – |
-| Từ điển Hàn – Việt (한국어기초사전) | 12 | – | – |
+| CDC Infection Pictures (EN) | 11 | – | – |
 | Tarot (Tiếng Việt) | 11 | – | – |
 | French–English (Wiktionary) | 10 | – | – |
 | Medical Terms English–Traditional Chinese (NAER) | 10 | – | – |
-| Skin Diseases 1909 (EN) | 10 | – | – |
+| 日中辞典 · 简体 (WordNet) | 10 | – | – |
 | Biomedical Terms (EN, data from NCI) | 9 | – | – |
-| CDC Infection Pictures (EN) | 9 | – | – |
 | CFDICT Chinese–French | 9 | – | – |
 | Indonesian–English (Wiktionary) | 9 | – | – |
 | Italian–English (Wiktionary) | 9 | – | – |
@@ -44,7 +45,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Thai–English (Wiktionary) | 9 | – | – |
 | 教育部《國語辭典簡編本》 | 9 | – | – |
 | 教育部《成語典》 | 9 | – | – |
-| 日中辞典 · 简体 (WordNet) | 9 | – | – |
 | Portuguese–English (Wiktionary) | 8 | – | – |
 | Từ điển Nga – Việt (Wiktionary) | 8 | – | – |
 | Từ điển Pháp – Việt (Wiktionary) | 8 | – | – |
@@ -58,15 +58,16 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Dictionnaire coréen–français (한국어기초사전) | 6 | – | – |
 | Vietnamese–English Dictionary (Hồ Ngọc Đức) | 6 | – | – |
 | VNEDICT Vietnamese–English | 6 | – | – |
+| KANJIDIC English | 5 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 5 | – | – |
-| KANJIDIC English | 4 | – | – |
-| 韓中詞典 · 繁體 (한국어기초사전) | 4 | – | – |
+| 韓中詞典 · 繁體 (한국어기초사전) | 5 | – | – |
+| Kanjium Pitch Accents | 3 | – | – |
 | JMnedict Japanese Names | 2 | – | – |
 | KANJIDIC French | 2 | – | – |
-| Kanjium Pitch Accents | 2 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 1 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 0 | – | – |
 | Cantonese–English (CC-Canto) | 0 | – | – |
+| Cây thuốc có hình (Tiếng Việt) | 0 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 0 | – | – |
 | English–Spanish (WikDict) | 0 | – | – |
 | Français – chinois (NIKL + CFDICT) | 0 | – | – |
@@ -74,6 +75,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Kamus Korea–Indonesia (한국어기초사전) | 0 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 0 | – | – |
 | Latin–English (Lewis & Short) | 0 | – | – |
+| Medicinal Plants, Illustrated (EN) | 0 | – | – |
 | Persian–English (Steingass 1892) | 0 | – | – |
 | Russian–English (OpenRussian) | 0 | – | – |
 | Từ điển Việt – Hàn (한국어기초사전) | 0 | – | – |

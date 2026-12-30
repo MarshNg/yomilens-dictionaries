@@ -285,6 +285,18 @@
    ],
    "title": "Từ điển y khoa tiếng Việt (có hình)"
   },
+  "medicinal-plants-en": {
+   "files": [
+    "medicinal-plants-en.zip"
+   ],
+   "title": "Medicinal Plants, Illustrated (EN)"
+  },
+  "medicinal-plants-vi": {
+   "files": [
+    "medicinal-plants-vi.zip"
+   ],
+   "title": "Cây thuốc có hình (Tiếng Việt)"
+  },
   "medlineplus-en": {
    "files": [
     "medlineplus-en.zip"
@@ -645,12 +657,12 @@
    "release": "medical-v1.2"
   },
   "909441431": {
-   "downloads": 17,
+   "downloads": 18,
    "name": "hpo-symptoms.zip",
    "release": "medical-v1.3"
   },
   "909441433": {
-   "downloads": 17,
+   "downloads": 18,
    "name": "medlineplus-en.zip",
    "release": "medical-v1.3"
   },
@@ -730,12 +742,12 @@
    "release": "en-zh-v1.2"
   },
   "923078332": {
-   "downloads": 21,
+   "downloads": 24,
    "name": "english-wordnet.zip",
    "release": "english-v1.3"
   },
   "923078334": {
-   "downloads": 21,
+   "downloads": 24,
    "name": "english-dictionary.zip",
    "release": "english-v1.3"
   },
@@ -750,7 +762,7 @@
    "release": "english-v1.3"
   },
   "923146177": {
-   "downloads": 17,
+   "downloads": 18,
    "name": "english-vietnamese.zip",
    "release": "en-vi-v1.0"
   },
@@ -785,7 +797,7 @@
    "release": "vietnamese-v1.0"
   },
   "927619433": {
-   "downloads": 15,
+   "downloads": 16,
    "name": "cedict-vi.zip",
    "release": "layout-v1.0"
   },
@@ -795,7 +807,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 43,
+   "downloads": 45,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -805,17 +817,17 @@
    "release": "layout-v1.0"
   },
   "927619439": {
-   "downloads": 26,
+   "downloads": 29,
    "name": "cedict-en.zip",
    "release": "layout-v1.0"
   },
   "927619565": {
-   "downloads": 11,
+   "downloads": 12,
    "name": "krdict-ko-en.zip",
    "release": "layout-v1.0"
   },
   "927619624": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "krdict-ko-vi.zip",
    "release": "layout-v1.0"
   },
@@ -880,7 +892,7 @@
    "release": "cjk-v1.0"
   },
   "928538000": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "krdict-ko-zh-tw.zip",
    "release": "cjk-v1.0"
   },
@@ -890,7 +902,7 @@
    "release": "cjk-v1.0"
   },
   "928538012": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "ja-zh-wordnet-cn.zip",
    "release": "cjk-v1.0"
   },
@@ -910,7 +922,7 @@
    "release": "medical-v1.4"
   },
   "941079706": {
-   "downloads": 21,
+   "downloads": 24,
    "name": "medical-en-illustrated.zip",
    "release": "medical-v1.5"
   },
@@ -930,22 +942,22 @@
    "release": "new-v1.6"
   },
   "942859008": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "anatomy-3d.zip",
    "release": "new-v1.7"
   },
   "943901460": {
-   "downloads": 14,
+   "downloads": 16,
    "name": "gray-1918-en.zip",
    "release": "new-v1.8"
   },
   "945066767": {
-   "downloads": 10,
+   "downloads": 12,
    "name": "skin-1909-en.zip",
    "release": "new-v1.9"
   },
   "946466957": {
-   "downloads": 9,
+   "downloads": 11,
    "name": "cdc-infection-pictures-en.zip",
    "release": "new-v1.10"
   },
@@ -960,7 +972,7 @@
    "release": "files-20261228-134242"
   },
   "958724499": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "HanViet.Final.zip",
    "release": "files-20261228-134242"
   },
@@ -970,7 +982,7 @@
    "release": "files-20261228-134242"
   },
   "958724505": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "KANJIDIC_english.zip",
    "release": "files-20261228-134242"
   },
@@ -1040,12 +1052,12 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 13,
+   "downloads": 19,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
   "958725025": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "kanjium_pitch_accents.zip",
    "release": "files-20261228-134242"
   },
@@ -1138,6 +1150,16 @@
    "downloads": 0,
    "name": "vietnamese-thai.zip",
    "release": "files-20261228-134242"
+  },
+  "969812066": {
+   "downloads": 0,
+   "name": "medicinal-plants-en.zip",
+   "release": "files-20261230-061348"
+  },
+  "969812067": {
+   "downloads": 0,
+   "name": "medicinal-plants-vi.zip",
+   "release": "files-20261230-061348"
   }
  },
  "root": {
@@ -1175,6 +1197,8 @@
   "krdict-ko-ru.zip": "0bbcf1531d7d16c000b8dcf58e7c80121c0d52ae",
   "krdict-ko-th.zip": "587e49274392a7b3416f9225cd955ec7252c143f",
   "latin-english.zip": "1c1ed9e8fe717305850cf99ca11761f7f045b188",
+  "medicinal-plants-en.zip": "fe2f533b840597b6601772c2405c2262ce34c33b",
+  "medicinal-plants-vi.zip": "9ac25e16606f80544dd6d0d6a898d36977af1c85",
   "north-korean.zip": "106d438df03c46aa9a9af66b03f4b900b0bab032",
   "old-korean.zip": "15eec439058a428254c3a571022b935a0a9e3b03",
   "persian-english.zip": "ab06a087c94a58d257fa288d281647f150d689ce",
