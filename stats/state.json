@@ -6,6 +6,12 @@
    ],
    "title": "3D Anatomy (EN)"
   },
+  "art-archaeology-en": {
+   "files": [
+    "art-archaeology-en.zip"
+   ],
+   "title": "Art & Archaeology (EN)"
+  },
   "astronomy-en": {
    "files": [
     "astronomy-en.zip"
@@ -152,6 +158,12 @@
     "HanViet.Final.zip"
    ],
    "title": "HanViet Final (Hán–Việt)"
+  },
+  "hobson-jobson-en": {
+   "files": [
+    "hobson-jobson-en.zip"
+   ],
+   "title": "Hobson-Jobson (EN)"
   },
   "hpo-symptoms": {
    "files": [
@@ -495,6 +507,12 @@
    ],
    "title": "神相全編 Chinese Face & Palm Reading (ZH–EN)"
   },
+  "shiwu-jiyuan-zh-en": {
+   "files": [
+    "shiwu-jiyuan-zh-en.zip"
+   ],
+   "title": "事物紀原 Origins of Things (ZH–EN)"
+  },
   "skin-1909-en": {
    "files": [
     "skin-1909-en.zip"
@@ -673,7 +691,7 @@
    "release": "medical-v1.1"
   },
   "906718726": {
-   "downloads": 10,
+   "downloads": 11,
    "name": "moe-concised.zip",
    "release": "moe-v1.0"
   },
@@ -838,7 +856,7 @@
    "release": "en-zh-v1.2"
   },
   "923078332": {
-   "downloads": 25,
+   "downloads": 26,
    "name": "english-wordnet.zip",
    "release": "english-v1.3"
   },
@@ -903,7 +921,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 46,
+   "downloads": 47,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -988,7 +1006,7 @@
    "release": "cjk-v1.0"
   },
   "928538000": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "krdict-ko-zh-tw.zip",
    "release": "cjk-v1.0"
   },
@@ -998,7 +1016,7 @@
    "release": "cjk-v1.0"
   },
   "928538012": {
-   "downloads": 11,
+   "downloads": 12,
    "name": "ja-zh-wordnet-cn.zip",
    "release": "cjk-v1.0"
   },
@@ -1073,12 +1091,12 @@
    "release": "files-20261228-134242"
   },
   "958724504": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "JMnedict.zip",
    "release": "files-20261228-134242"
   },
   "958724505": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "KANJIDIC_english.zip",
    "release": "files-20261228-134242"
   },
@@ -1148,12 +1166,12 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 21,
+   "downloads": 23,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
   "958725025": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "kanjium_pitch_accents.zip",
    "release": "files-20261228-134242"
   },
@@ -1263,17 +1281,17 @@
    "release": "files-20261230-063111"
   },
   "969887966": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "physical-geology-en.zip",
    "release": "files-20261230-063111"
   },
   "969887971": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "botanical-morphology-en.zip",
    "release": "files-20261230-063111"
   },
   "969887972": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "astronomy-en.zip",
    "release": "files-20261230-063111"
   },
@@ -1283,22 +1301,22 @@
    "release": "files-20261230-063111"
   },
   "970269517": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "culpeper-herbal-en.zip",
    "release": "files-20261230-075410"
   },
   "970377017": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "kings-dispensatory-en.zip",
    "release": "files-20261230-081742"
   },
   "971654512": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "star-lore-en.zip",
    "release": "files-20261230-124622"
   },
   "971654513": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "old-astrology-en.zip",
    "release": "files-20261230-124622"
   },
@@ -1308,34 +1326,49 @@
    "release": "files-20261230-124622"
   },
   "972336835": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "ten-thousand-dreams-en.zip",
    "release": "files-20261230-150347"
   },
   "972336837": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "palmistry-cheiro-en.zip",
    "release": "files-20261230-150347"
   },
   "972336840": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "encyclopaedia-of-occultism-en.zip",
    "release": "files-20261230-150347"
   },
   "972336843": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "shenxiang-quanbian-zh-en.zip",
    "release": "files-20261230-150347"
   },
   "972336850": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "i-ching-zh-en.zip",
    "release": "files-20261230-150347"
   },
   "972336900": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "zhougong-dreams-zh.zip",
    "release": "files-20261230-150347"
+  },
+  "973257900": {
+   "downloads": 0,
+   "name": "shiwu-jiyuan-zh-en.zip",
+   "release": "files-20261230-180748"
+  },
+  "973257902": {
+   "downloads": 0,
+   "name": "hobson-jobson-en.zip",
+   "release": "files-20261230-180748"
+  },
+  "973257903": {
+   "downloads": 0,
+   "name": "art-archaeology-en.zip",
+   "release": "files-20261230-180748"
   }
  },
  "root": {
@@ -1346,6 +1379,7 @@
   "KANJIDIC_french.zip": "d2d7b2461999122c4fe1e406275d979390ccb4b8",
   "KANJIDIC_vietnamese.zip": "3fedf25a0184cb8833eb97cef1f6b7efe7505325",
   "ancient-greek-english.zip": "05cdbcf0777ef71b09bb762b5dd446162f3eee19",
+  "art-archaeology-en.zip": "167e46f549e8f6868b8e4f4ae291b187c98d1a8d",
   "astronomy-en.zip": "dcc57d25714e9aa2a8ccac6ec4ac771b61c61f67",
   "botanical-morphology-en.zip": "92ee5189b5a060fbed76039d71f197b30e17b92f",
   "buddhist-terms-zh-en.zip": "a34cae099fef449adf0765f6c015f1aa65c06605",
@@ -1367,6 +1401,7 @@
   "english-spanish.zip": "c7d565804345717127987f9532ddad861070a516",
   "french-chinese.zip": "16d2e5c145003cade29365b8b31018b85d0c8e60",
   "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
+  "hobson-jobson-en.zip": "8096b02da36416c8f17d9b1a3120e6913d1dcd34",
   "i-ching-zh-en.zip": "d3460bed73cb0b64233b1ea53e5bba46cbc6d053",
   "japanese-korean.zip": "6bf9892d1d21dd82821500781313c1a0ae216868",
   "japanese-vietnamese.zip": "73e7c949e04974efdac835292f0e19cf31ac875e",
@@ -1392,6 +1427,7 @@
   "physical-geology-en.zip": "f1f853fefa60bca80db787ce6105ade3bf1ce3e8",
   "russian-english-openrussian.zip": "4b6288703d0a6599354ea950960bf050d60e1eb3",
   "shenxiang-quanbian-zh-en.zip": "d46545eec6b618c5651199ea3f06623406ea9740",
+  "shiwu-jiyuan-zh-en.zip": "553dd0490086fbe2c3dfb43a1c22e758741cc56a",
   "star-lore-en.zip": "22d4ab5e4c5ff9f0d5276fb36e1bc789f4bd40bd",
   "stdict-ko-ko.zip": "1c551ad3ccfb26416c8c3c2ab4f15d5ebc42cdd5",
   "ten-thousand-dreams-en.zip": "68bab70cd2ab9a016ef748748231f754188614c4",

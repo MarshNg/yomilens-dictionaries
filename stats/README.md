@@ -6,15 +6,15 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **963** | **–** | **–** |
+| **All dictionaries** | **998** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
-| JMdict Japanese–English | 46 | – | – |
+| JMdict Japanese–English | 47 | – | – |
+| English (WordNet) | 31 | – | – |
 | English Dictionary (EN→EN) | 31 | – | – |
 | CC-CEDICT Chinese–English | 30 | – | – |
-| English (WordNet) | 30 | – | – |
+| Jitendex Japanese–English | 23 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
-| Jitendex Japanese–English | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 19 | – | – |
 | MedlinePlus Health Topics (EN) | 19 | – | – |
@@ -33,9 +33,10 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Taiwan Medicines (TFDA 藥品) | 13 | – | – |
 | CDC Infection Pictures (EN) | 12 | – | – |
 | Tarot (Tiếng Việt) | 12 | – | – |
+| 日中辞典 · 简体 (WordNet) | 12 | – | – |
 | French–English (Wiktionary) | 11 | – | – |
 | Medical Terms English–Traditional Chinese (NAER) | 11 | – | – |
-| 日中辞典 · 简体 (WordNet) | 11 | – | – |
+| 教育部《國語辭典簡編本》 | 11 | – | – |
 | Biomedical Terms (EN, data from NCI) | 10 | – | – |
 | CFDICT Chinese–French | 10 | – | – |
 | Indonesian–English (Wiktionary) | 10 | – | – |
@@ -43,7 +44,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Russian–English (Wiktionary) | 10 | – | – |
 | Spanish–English (Wiktionary) | 10 | – | – |
 | Thai–English (Wiktionary) | 10 | – | – |
-| 教育部《國語辭典簡編本》 | 10 | – | – |
 | 教育部《成語典》 | 10 | – | – |
 | 日中辞典 · 简体 (Wiktionary) | 10 | – | – |
 | Portuguese–English (Wiktionary) | 9 | – | – |
@@ -52,24 +52,34 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 教育部《重編國語辭典修訂本》 | 9 | – | – |
 | Chinois–français (Wiktionnaire) | 8 | – | – |
 | German–English (Ding / BEOLINGUS) | 8 | – | – |
+| KANJIDIC English | 8 | – | – |
 | Từ điển tiếng Việt (Hồ Ngọc Đức) | 8 | – | – |
 | 日中辞典 · 繁體 (Wiktionary) | 8 | – | – |
 | 日中辞典 · 繁體 (WordNet) | 8 | – | – |
 | Dictionnaire coréen–français (한국어기초사전) | 7 | – | – |
-| KANJIDIC English | 7 | – | – |
 | Vietnamese–English Dictionary (Hồ Ngọc Đức) | 7 | – | – |
 | VNEDICT Vietnamese–English | 7 | – | – |
+| 韓中詞典 · 繁體 (한국어기초사전) | 7 | – | – |
+| Kanjium Pitch Accents | 6 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 6 | – | – |
-| 韓中詞典 · 繁體 (한국어기초사전) | 6 | – | – |
-| Kanjium Pitch Accents | 5 | – | – |
-| JMnedict Japanese Names | 4 | – | – |
+| JMnedict Japanese Names | 5 | – | – |
+| Culpeper’s Complete Herbal (EN) | 4 | – | – |
 | KANJIDIC French | 4 | – | – |
+| Astronomy (EN) | 3 | – | – |
+| Botanical Morphology (EN) | 3 | – | – |
 | Buddhist Terms (ZH–EN) | 3 | – | – |
-| Culpeper’s Complete Herbal (EN) | 3 | – | – |
+| Encyclopaedia of Occultism (EN) | 3 | – | – |
+| King’s American Dispensatory 1898 (EN) | 3 | – | – |
+| Old Astrology (EN) | 3 | – | – |
+| Palmistry (EN) | 3 | – | – |
+| Physical Geology (EN) | 3 | – | – |
+| Star Lore (EN) | 3 | – | – |
+| Ten Thousand Dreams (EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
+| 周公解夢 Zhougong Dream Book (ZH) | 3 | – | – |
+| 周易 I Ching (ZH–EN) | 3 | – | – |
+| 神相全編 Chinese Face & Palm Reading (ZH–EN) | 3 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 2 | – | – |
-| Astronomy (EN) | 2 | – | – |
-| Botanical Morphology (EN) | 2 | – | – |
 | Cantonese–English (CC-Canto) | 2 | – | – |
 | Chinese Offices (ZH–EN) | 2 | – | – |
 | Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
@@ -79,14 +89,10 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Français – japonais (NIKL) | 2 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
-| King’s American Dispensatory 1898 (EN) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
-| Old Astrology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
-| Physical Geology (EN) | 2 | – | – |
 | Russian–English (OpenRussian) | 2 | – | – |
-| Star Lore (EN) | 2 | – | – |
 | Từ điển Việt – Hàn (한국어기초사전) | 2 | – | – |
 | Từ điển Việt – Nhật (NIKL) | 2 | – | – |
 | Từ điển Việt – Thái (NIKL) | 2 | – | – |
@@ -108,9 +114,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Encyclopaedia of Occultism (EN) | 0 | – | – |
-| Palmistry (EN) | 0 | – | – |
-| Ten Thousand Dreams (EN) | 0 | – | – |
-| 周公解夢 Zhougong Dream Book (ZH) | 0 | – | – |
-| 周易 I Ching (ZH–EN) | 0 | – | – |
-| 神相全編 Chinese Face & Palm Reading (ZH–EN) | 0 | – | – |
+| Art & Archaeology (EN) | 0 | – | – |
+| Hobson-Jobson (EN) | 0 | – | – |
+| 事物紀原 Origins of Things (ZH–EN) | 0 | – | – |
