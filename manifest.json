@@ -274,6 +274,16 @@
     "to": "vi"
   },
   {
+    "id": "culpeper-herbal-en",
+    "title": "Culpeper’s Complete Herbal (EN)",
+    "description": "328 herbs from Nicholas Culpeper (1653) with their ruling planet and sign, virtues, modern plant names and colour plates from Köhler (1887). Historical. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/culpeper-herbal-en.zip",
+    "size_mb": 5,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "tarot-vietnamese",
     "title": "Tarot (Tiếng Việt)",
     "description": "78 tarot cards with pictures, meanings and every picture detail in Vietnamese; search in Vietnamese, English or Chinese — A. E. Waite and other open sources",
