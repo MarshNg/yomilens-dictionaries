@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **955** | **–** | **–** |
+| **All dictionaries** | **963** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
 | JMdict Japanese–English | 46 | – | – |
@@ -65,13 +65,13 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | JMnedict Japanese Names | 4 | – | – |
 | KANJIDIC French | 4 | – | – |
 | Buddhist Terms (ZH–EN) | 3 | – | – |
+| Culpeper’s Complete Herbal (EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 2 | – | – |
 | Astronomy (EN) | 2 | – | – |
 | Botanical Morphology (EN) | 2 | – | – |
 | Cantonese–English (CC-Canto) | 2 | – | – |
 | Chinese Offices (ZH–EN) | 2 | – | – |
-| Culpeper’s Complete Herbal (EN) | 2 | – | – |
 | Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 2 | – | – |
 | English–Spanish (WikDict) | 2 | – | – |
@@ -79,11 +79,14 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Français – japonais (NIKL) | 2 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
+| King’s American Dispensatory 1898 (EN) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
+| Old Astrology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
 | Physical Geology (EN) | 2 | – | – |
 | Russian–English (OpenRussian) | 2 | – | – |
+| Star Lore (EN) | 2 | – | – |
 | Từ điển Việt – Hàn (한국어기초사전) | 2 | – | – |
 | Từ điển Việt – Nhật (NIKL) | 2 | – | – |
 | Từ điển Việt – Thái (NIKL) | 2 | – | – |
@@ -97,6 +100,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 英和辞典 (EJDict) | 2 | – | – |
 | 英汉词典 · 简体 (ECDICT) | 2 | – | – |
 | 英漢詞典 · 繁體 (ECDICT) | 2 | – | – |
+| 開元占經 (ZH) | 2 | – | – |
 | 韓日辞典 (한국어기초사전) | 2 | – | – |
 | 북한어 사전 (우리말샘) | 2 | – | – |
 | 영한사전 (국립국어원) | 2 | – | – |
@@ -104,7 +108,3 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| King’s American Dispensatory 1898 (EN) | 1 | – | – |
-| Old Astrology (EN) | 0 | – | – |
-| Star Lore (EN) | 0 | – | – |
-| 開元占經 (ZH) | 0 | – | – |
