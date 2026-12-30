@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **950** | **–** | **–** |
+| **All dictionaries** | **953** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
 | JMdict Japanese–English | 46 | – | – |
@@ -15,10 +15,10 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | English Dictionary (EN→EN) | 30 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
 | Jitendex Japanese–English | 21 | – | – |
+| 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 19 | – | – |
 | MedlinePlus Health Topics (EN) | 19 | – | – |
 | Signs and Symptoms (HPO) | 19 | – | – |
-| 韩中词典 · 简体 (한국어기초사전) | 19 | – | – |
 | English–Chinese (WordNet) | 18 | – | – |
 | Korean–English Learners' Dictionary (한국어기초사전) | 18 | – | – |
 | Tarot (English) | 18 | – | – |
@@ -71,6 +71,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Buddhist Terms (ZH–EN) | 2 | – | – |
 | Cantonese–English (CC-Canto) | 2 | – | – |
 | Chinese Offices (ZH–EN) | 2 | – | – |
+| Culpeper’s Complete Herbal (EN) | 2 | – | – |
 | Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 2 | – | – |
 | English–Spanish (WikDict) | 2 | – | – |
@@ -103,5 +104,4 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Culpeper’s Complete Herbal (EN) | 1 | – | – |
-| King’s American Dispensatory 1898 (EN) | 0 | – | – |
+| King’s American Dispensatory 1898 (EN) | 1 | – | – |
