@@ -145,6 +145,26 @@
     "to": "en"
   },
   {
+    "id": "old-astrology-en",
+    "title": "Old Astrology (EN)",
+    "description": "710 astrology terms as explained in three old books, side by side: Moxon 1679, Wilson 1819 and Alan Leo 1929 (public domain). Historical",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/old-astrology-en.zip",
+    "size_mb": 1,
+    "lang": "en",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "star-lore-en",
+    "title": "Star Lore (EN)",
+    "description": "270 stars and constellations with their names, myths and old astrological meanings, from R. H. Allen 1899 and V. E. Robson 1923 (public domain). Historical",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/star-lore-en.zip",
+    "size_mb": 1,
+    "lang": "en",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "medical-en-illustrated",
     "title": "Illustrated Medical Dictionary (EN)",
     "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
@@ -424,6 +444,16 @@
     "lang": "zh",
     "from": "zh",
     "to": "en"
+  },
+  {
+    "id": "kaiyuan-zhanjing-zh",
+    "title": "開元占經 (ZH)",
+    "description": "881 entries on sky omens from Tang China: the 28 lunar mansions, star groups, planets, comets, eclipses and strange events, in classical Chinese without punctuation — Kanseki Repository (CC BY-SA 4.0). Historical",
+    "url": "https://github.com/MarshNg/yomilens-dictionaries/raw/main/kaiyuan-zhanjing-zh.zip",
+    "size_mb": 1,
+    "lang": "zh",
+    "from": "zh",
+    "to": "zh"
   },
   {
     "id": "jitendex",
