@@ -6,13 +6,13 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **953** | **–** | **–** |
+| **All dictionaries** | **955** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
 | JMdict Japanese–English | 46 | – | – |
+| English Dictionary (EN→EN) | 31 | – | – |
 | CC-CEDICT Chinese–English | 30 | – | – |
 | English (WordNet) | 30 | – | – |
-| English Dictionary (EN→EN) | 30 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
 | Jitendex Japanese–English | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
@@ -64,11 +64,11 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Kanjium Pitch Accents | 5 | – | – |
 | JMnedict Japanese Names | 4 | – | – |
 | KANJIDIC French | 4 | – | – |
+| Buddhist Terms (ZH–EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 2 | – | – |
 | Astronomy (EN) | 2 | – | – |
 | Botanical Morphology (EN) | 2 | – | – |
-| Buddhist Terms (ZH–EN) | 2 | – | – |
 | Cantonese–English (CC-Canto) | 2 | – | – |
 | Chinese Offices (ZH–EN) | 2 | – | – |
 | Culpeper’s Complete Herbal (EN) | 2 | – | – |
@@ -105,3 +105,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
 | King’s American Dispensatory 1898 (EN) | 1 | – | – |
+| Old Astrology (EN) | 0 | – | – |
+| Star Lore (EN) | 0 | – | – |
+| 開元占經 (ZH) | 0 | – | – |

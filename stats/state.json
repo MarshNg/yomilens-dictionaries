@@ -189,6 +189,12 @@
    ],
    "title": "JMnedict Japanese Names"
   },
+  "kaiyuan-zhanjing-zh": {
+   "files": [
+    "kaiyuan-zhanjing-zh.zip"
+   ],
+   "title": "開元占經 (ZH)"
+  },
   "kanjidic-en": {
    "files": [
     "KANJIDIC_english.zip"
@@ -435,6 +441,12 @@
    ],
    "title": "중한사전 (국립국어원)"
   },
+  "old-astrology-en": {
+   "files": [
+    "old-astrology-en.zip"
+   ],
+   "title": "Old Astrology (EN)"
+  },
   "opendict-north-korean": {
    "files": [
     "north-korean.zip"
@@ -464,6 +476,12 @@
     "skin-1909-en.zip"
    ],
    "title": "Skin Diseases 1909 (EN)"
+  },
+  "star-lore-en": {
+   "files": [
+    "star-lore-en.zip"
+   ],
+   "title": "Star Lore (EN)"
   },
   "stdict-ko-ko": {
    "files": [
@@ -789,7 +807,7 @@
    "release": "english-v1.3"
   },
   "923078334": {
-   "downloads": 25,
+   "downloads": 26,
    "name": "english-dictionary.zip",
    "release": "english-v1.3"
   },
@@ -1224,7 +1242,7 @@
    "release": "files-20261230-063111"
   },
   "969887974": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "buddhist-terms-zh-en.zip",
    "release": "files-20261230-063111"
   },
@@ -1237,6 +1255,21 @@
    "downloads": 1,
    "name": "kings-dispensatory-en.zip",
    "release": "files-20261230-081742"
+  },
+  "971654512": {
+   "downloads": 0,
+   "name": "star-lore-en.zip",
+   "release": "files-20261230-124622"
+  },
+  "971654513": {
+   "downloads": 0,
+   "name": "old-astrology-en.zip",
+   "release": "files-20261230-124622"
+  },
+  "971654514": {
+   "downloads": 0,
+   "name": "kaiyuan-zhanjing-zh.zip",
+   "release": "files-20261230-124622"
   }
  },
  "root": {
@@ -1270,6 +1303,7 @@
   "japanese-korean.zip": "6bf9892d1d21dd82821500781313c1a0ae216868",
   "japanese-vietnamese.zip": "73e7c949e04974efdac835292f0e19cf31ac875e",
   "jitendex.zip": "b2b28f053d34f6851d5002137469eb6730d2d6d0",
+  "kaiyuan-zhanjing-zh.zip": "23c48268ffa1097c41ccaf5bf6c211201d61af1d",
   "kanjium_pitch_accents.zip": "5609dccbe269319c2bd95562c407dc24cc5ae6ea",
   "kings-dispensatory-en.zip": "9b432839bb0cba47f1c4e00a61c595ac21c42ea3",
   "krdict-ko-ar.zip": "1047a99c0474149b275267997e884d0b130ccae6",
@@ -1283,10 +1317,12 @@
   "medicinal-plants-en.zip": "fe2f533b840597b6601772c2405c2262ce34c33b",
   "medicinal-plants-vi.zip": "9ac25e16606f80544dd6d0d6a898d36977af1c85",
   "north-korean.zip": "106d438df03c46aa9a9af66b03f4b900b0bab032",
+  "old-astrology-en.zip": "e0f25ade5895f88f09a33e19dc75f88059027849",
   "old-korean.zip": "15eec439058a428254c3a571022b935a0a9e3b03",
   "persian-english.zip": "ab06a087c94a58d257fa288d281647f150d689ce",
   "physical-geology-en.zip": "f1f853fefa60bca80db787ce6105ade3bf1ce3e8",
   "russian-english-openrussian.zip": "4b6288703d0a6599354ea950960bf050d60e1eb3",
+  "star-lore-en.zip": "22d4ab5e4c5ff9f0d5276fb36e1bc789f4bd40bd",
   "stdict-ko-ko.zip": "1c551ad3ccfb26416c8c3c2ab4f15d5ebc42cdd5",
   "vietnamese-chinese.zip": "8d92df342986cc4000db2c618a59dd3bd4ffd943",
   "vietnamese-japanese.zip": "2381cc641f514d848840b664ef69c4ce4b06d88a",
