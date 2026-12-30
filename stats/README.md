@@ -6,15 +6,15 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **803** | **–** | **–** |
-| HanViet Final (Hán–Việt) | 79 | – | – |
+| **All dictionaries** | **843** | **–** | **–** |
+| HanViet Final (Hán–Việt) | 80 | – | – |
 | Illustrated Medical Dictionary (EN) | 56 | – | – |
 | JMdict Japanese–English | 45 | – | – |
 | CC-CEDICT Chinese–English | 29 | – | – |
 | English (WordNet) | 29 | – | – |
 | English Dictionary (EN→EN) | 29 | – | – |
 | English–Chinese (Wiktionary) | 20 | – | – |
-| Jitendex Japanese–English | 19 | – | – |
+| Jitendex Japanese–English | 20 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 18 | – | – |
 | MedlinePlus Health Topics (EN) | 18 | – | – |
 | Signs and Symptoms (HPO) | 18 | – | – |
@@ -56,45 +56,50 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 日中辞典 · 繁體 (Wiktionary) | 7 | – | – |
 | 日中辞典 · 繁體 (WordNet) | 7 | – | – |
 | Dictionnaire coréen–français (한국어기초사전) | 6 | – | – |
+| KANJIDIC English | 6 | – | – |
 | Vietnamese–English Dictionary (Hồ Ngọc Đức) | 6 | – | – |
 | VNEDICT Vietnamese–English | 6 | – | – |
-| KANJIDIC English | 5 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 5 | – | – |
 | 韓中詞典 · 繁體 (한국어기초사전) | 5 | – | – |
-| Kanjium Pitch Accents | 3 | – | – |
-| JMnedict Japanese Names | 2 | – | – |
-| KANJIDIC French | 2 | – | – |
-| Từ điển Nhật – Việt (NIKL) | 1 | – | – |
-| Ancient Greek–English (Liddell & Scott) | 0 | – | – |
-| Cantonese–English (CC-Canto) | 0 | – | – |
-| Cây thuốc có hình (Tiếng Việt) | 0 | – | – |
-| Diccionario coreano–español (한국어기초사전) | 0 | – | – |
-| English–Spanish (WikDict) | 0 | – | – |
-| Français – chinois (NIKL + CFDICT) | 0 | – | – |
-| Français – japonais (NIKL) | 0 | – | – |
-| Kamus Korea–Indonesia (한국어기초사전) | 0 | – | – |
-| KANJIDIC Vietnamese (Hán–Việt) | 0 | – | – |
-| Latin–English (Lewis & Short) | 0 | – | – |
-| Medicinal Plants, Illustrated (EN) | 0 | – | – |
-| Persian–English (Steingass 1892) | 0 | – | – |
-| Russian–English (OpenRussian) | 0 | – | – |
-| Từ điển Việt – Hàn (한국어기초사전) | 0 | – | – |
-| Từ điển Việt – Nhật (NIKL) | 0 | – | – |
-| Từ điển Việt – Thái (NIKL) | 0 | – | – |
-| Từ điển Việt – Trung (NIKL + CVDICT) | 0 | – | – |
-| Từ điển Việt – Tây Ban Nha (NIKL) | 0 | – | – |
-| Корейско-русский словарь (한국어기초사전) | 0 | – | – |
-| Солонгос–монгол толь (한국어기초사전) | 0 | – | – |
-| قاموس كوري–عربي (한국어기초사전) | 0 | – | – |
-| พจนานุกรมเกาหลี–ไทย (한국어기초사전) | 0 | – | – |
-| 中日辞典 (NIKL) | 0 | – | – |
-| 英和辞典 (EJDict) | 0 | – | – |
-| 英汉词典 · 简体 (ECDICT) | 0 | – | – |
-| 英漢詞典 · 繁體 (ECDICT) | 0 | – | – |
-| 韓日辞典 (한국어기초사전) | 0 | – | – |
-| 북한어 사전 (우리말샘) | 0 | – | – |
-| 영한사전 (국립국어원) | 0 | – | – |
-| 옛말 사전 (우리말샘) | 0 | – | – |
-| 일한사전 (국립국어원) | 0 | – | – |
-| 중한사전 (국립국어원) | 0 | – | – |
-| 표준국어대사전 (국립국어원) | 0 | – | – |
+| Kanjium Pitch Accents | 4 | – | – |
+| JMnedict Japanese Names | 3 | – | – |
+| KANJIDIC French | 3 | – | – |
+| Từ điển Nhật – Việt (NIKL) | 2 | – | – |
+| Ancient Greek–English (Liddell & Scott) | 1 | – | – |
+| Cantonese–English (CC-Canto) | 1 | – | – |
+| Cây thuốc có hình (Tiếng Việt) | 1 | – | – |
+| Diccionario coreano–español (한국어기초사전) | 1 | – | – |
+| English–Spanish (WikDict) | 1 | – | – |
+| Français – chinois (NIKL + CFDICT) | 1 | – | – |
+| Français – japonais (NIKL) | 1 | – | – |
+| Kamus Korea–Indonesia (한국어기초사전) | 1 | – | – |
+| KANJIDIC Vietnamese (Hán–Việt) | 1 | – | – |
+| Latin–English (Lewis & Short) | 1 | – | – |
+| Medicinal Plants, Illustrated (EN) | 1 | – | – |
+| Persian–English (Steingass 1892) | 1 | – | – |
+| Russian–English (OpenRussian) | 1 | – | – |
+| Từ điển Việt – Hàn (한국어기초사전) | 1 | – | – |
+| Từ điển Việt – Nhật (NIKL) | 1 | – | – |
+| Từ điển Việt – Thái (NIKL) | 1 | – | – |
+| Từ điển Việt – Trung (NIKL + CVDICT) | 1 | – | – |
+| Từ điển Việt – Tây Ban Nha (NIKL) | 1 | – | – |
+| Корейско-русский словарь (한국어기초사전) | 1 | – | – |
+| Солонгос–монгол толь (한국어기초사전) | 1 | – | – |
+| قاموس كوري–عربي (한국어기초사전) | 1 | – | – |
+| พจนานุกรมเกาหลี–ไทย (한국어기초사전) | 1 | – | – |
+| 中日辞典 (NIKL) | 1 | – | – |
+| 英和辞典 (EJDict) | 1 | – | – |
+| 英汉词典 · 简体 (ECDICT) | 1 | – | – |
+| 英漢詞典 · 繁體 (ECDICT) | 1 | – | – |
+| 韓日辞典 (한국어기초사전) | 1 | – | – |
+| 북한어 사전 (우리말샘) | 1 | – | – |
+| 영한사전 (국립국어원) | 1 | – | – |
+| 옛말 사전 (우리말샘) | 1 | – | – |
+| 일한사전 (국립국어원) | 1 | – | – |
+| 중한사전 (국립국어원) | 1 | – | – |
+| 표준국어대사전 (국립국어원) | 1 | – | – |
+| Astronomy (EN) | 0 | – | – |
+| Botanical Morphology (EN) | 0 | – | – |
+| Buddhist Terms (ZH–EN) | 0 | – | – |
+| Chinese Offices (ZH–EN) | 0 | – | – |
+| Physical Geology (EN) | 0 | – | – |
