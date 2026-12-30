@@ -18,6 +18,12 @@
    ],
    "title": "Astronomy (EN)"
   },
+  "bible-people-en-vi": {
+   "files": [
+    "bible-people-en-vi.zip"
+   ],
+   "title": "Bible People (EN, tên tiếng Việt)"
+  },
   "botanical-morphology-en": {
    "files": [
     "botanical-morphology-en.zip"
@@ -1186,7 +1192,7 @@
    "release": "files-20261228-134242"
   },
   "958725187": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "krdict-ko-id.zip",
    "release": "files-20261228-134242"
   },
@@ -1356,19 +1362,24 @@
    "release": "files-20261230-150347"
   },
   "973257900": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "shiwu-jiyuan-zh-en.zip",
    "release": "files-20261230-180748"
   },
   "973257902": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "hobson-jobson-en.zip",
    "release": "files-20261230-180748"
   },
   "973257903": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "art-archaeology-en.zip",
    "release": "files-20261230-180748"
+  },
+  "973830255": {
+   "downloads": 0,
+   "name": "bible-people-en-vi.zip",
+   "release": "files-20261230-201036"
   }
  },
  "root": {
@@ -1381,6 +1392,7 @@
   "ancient-greek-english.zip": "05cdbcf0777ef71b09bb762b5dd446162f3eee19",
   "art-archaeology-en.zip": "167e46f549e8f6868b8e4f4ae291b187c98d1a8d",
   "astronomy-en.zip": "dcc57d25714e9aa2a8ccac6ec4ac771b61c61f67",
+  "bible-people-en-vi.zip": "43994eb03cc220c13e5562aa96bd583d17eb1143",
   "botanical-morphology-en.zip": "92ee5189b5a060fbed76039d71f197b30e17b92f",
   "buddhist-terms-zh-en.zip": "a34cae099fef449adf0765f6c015f1aa65c06605",
   "cantonese-english.zip": "fe228333d9e27b4ca8985faa38c5d52043055738",

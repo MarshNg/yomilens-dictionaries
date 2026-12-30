@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **998** | **–** | **–** |
+| **All dictionaries** | **1002** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
 | JMdict Japanese–English | 47 | – | – |
@@ -69,6 +69,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Botanical Morphology (EN) | 3 | – | – |
 | Buddhist Terms (ZH–EN) | 3 | – | – |
 | Encyclopaedia of Occultism (EN) | 3 | – | – |
+| Kamus Korea–Indonesia (한국어기초사전) | 3 | – | – |
 | King’s American Dispensatory 1898 (EN) | 3 | – | – |
 | Old Astrology (EN) | 3 | – | – |
 | Palmistry (EN) | 3 | – | – |
@@ -87,7 +88,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | English–Spanish (WikDict) | 2 | – | – |
 | Français – chinois (NIKL + CFDICT) | 2 | – | – |
 | Français – japonais (NIKL) | 2 | – | – |
-| Kamus Korea–Indonesia (한국어기초사전) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
@@ -114,6 +114,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Art & Archaeology (EN) | 0 | – | – |
-| Hobson-Jobson (EN) | 0 | – | – |
-| 事物紀原 Origins of Things (ZH–EN) | 0 | – | – |
+| Art & Archaeology (EN) | 1 | – | – |
+| Hobson-Jobson (EN) | 1 | – | – |
+| 事物紀原 Origins of Things (ZH–EN) | 1 | – | – |
+| Bible People (EN, tên tiếng Việt) | 0 | – | – |
