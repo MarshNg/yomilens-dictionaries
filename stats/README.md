@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **949** | **–** | **–** |
+| **All dictionaries** | **950** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
 | JMdict Japanese–English | 46 | – | – |
@@ -103,4 +103,5 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Culpeper’s Complete Herbal (EN) | 0 | – | – |
+| Culpeper’s Complete Herbal (EN) | 1 | – | – |
+| King’s American Dispensatory 1898 (EN) | 0 | – | – |

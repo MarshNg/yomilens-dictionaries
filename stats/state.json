@@ -213,6 +213,12 @@
    ],
    "title": "Kanjium Pitch Accents"
   },
+  "kings-dispensatory-en": {
+   "files": [
+    "kings-dispensatory-en.zip"
+   ],
+   "title": "King’s American Dispensatory 1898 (EN)"
+  },
   "krdict-ko-ar": {
    "files": [
     "krdict-ko-ar.zip"
@@ -1223,9 +1229,14 @@
    "release": "files-20261230-063111"
   },
   "970269517": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "culpeper-herbal-en.zip",
    "release": "files-20261230-075410"
+  },
+  "970377017": {
+   "downloads": 0,
+   "name": "kings-dispensatory-en.zip",
+   "release": "files-20261230-081742"
   }
  },
  "root": {
@@ -1260,6 +1271,7 @@
   "japanese-vietnamese.zip": "73e7c949e04974efdac835292f0e19cf31ac875e",
   "jitendex.zip": "b2b28f053d34f6851d5002137469eb6730d2d6d0",
   "kanjium_pitch_accents.zip": "5609dccbe269319c2bd95562c407dc24cc5ae6ea",
+  "kings-dispensatory-en.zip": "9b432839bb0cba47f1c4e00a61c595ac21c42ea3",
   "krdict-ko-ar.zip": "1047a99c0474149b275267997e884d0b130ccae6",
   "krdict-ko-es.zip": "8be3fd273c2b94d2a5befd4f179b9dfc9bfa6260",
   "krdict-ko-id.zip": "61bd5502b75b06d341c66e94d7f1648e6db61df3",
