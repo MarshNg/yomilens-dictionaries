@@ -60,6 +60,12 @@
    ],
    "title": "Chinese Offices (ZH–EN)"
   },
+  "culpeper-herbal-en": {
+   "files": [
+    "culpeper-herbal-en.zip"
+   ],
+   "title": "Culpeper’s Complete Herbal (EN)"
+  },
   "ding-de-en": {
    "files": [
     "ding-de-en.zip"
@@ -592,12 +598,12 @@
    "release": "medical-v1.0"
   },
   "906718721": {
-   "downloads": 10,
+   "downloads": 11,
    "name": "medical-en-zhtw.zip",
    "release": "medical-v1.1"
   },
   "906718723": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "moe-idioms.zip",
    "release": "moe-v1.0"
   },
@@ -607,12 +613,12 @@
    "release": "medical-v1.1"
   },
   "906718726": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "moe-concised.zip",
    "release": "moe-v1.0"
   },
   "906718731": {
-   "downloads": 8,
+   "downloads": 9,
    "name": "moe-revised.zip",
    "release": "moe-v1.0"
   },
@@ -682,17 +688,17 @@
    "release": "medical-v1.2"
   },
   "909439241": {
-   "downloads": 16,
+   "downloads": 17,
    "name": "icd10-zhtw-en.zip",
    "release": "medical-v1.2"
   },
   "909441431": {
-   "downloads": 18,
+   "downloads": 19,
    "name": "hpo-symptoms.zip",
    "release": "medical-v1.3"
   },
   "909441433": {
-   "downloads": 18,
+   "downloads": 19,
    "name": "medlineplus-en.zip",
    "release": "medical-v1.3"
   },
@@ -717,12 +723,12 @@
    "release": "tarot-v1.1"
   },
   "911612325": {
-   "downloads": 9,
+   "downloads": 14,
    "name": "tarot-english.zip",
    "release": "tarot-v1.2"
   },
   "911612327": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "tarot-vietnamese.zip",
    "release": "tarot-v1.2"
   },
@@ -772,72 +778,72 @@
    "release": "en-zh-v1.2"
   },
   "923078332": {
-   "downloads": 24,
+   "downloads": 25,
    "name": "english-wordnet.zip",
    "release": "english-v1.3"
   },
   "923078334": {
-   "downloads": 24,
+   "downloads": 25,
    "name": "english-dictionary.zip",
    "release": "english-v1.3"
   },
   "923084225": {
-   "downloads": 13,
+   "downloads": 14,
    "name": "english-chinese-wiktionary.zip",
    "release": "english-v1.3"
   },
   "923084227": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "english-chinese-wordnet.zip",
    "release": "english-v1.3"
   },
   "923146177": {
-   "downloads": 18,
+   "downloads": 19,
    "name": "english-vietnamese.zip",
    "release": "en-vi-v1.0"
   },
   "925354174": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "wiktionary-zh-fr.zip",
    "release": "more-v1.0"
   },
   "925354177": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-vi-vi.zip",
    "release": "more-v1.0"
   },
   "925354178": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "krdict-ko-fr.zip",
    "release": "more-v1.0"
   },
   "925388710": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "vnedict-vi-en.zip",
    "release": "vietnamese-v1.0"
   },
   "925388711": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "vietnamese-fvdp.zip",
    "release": "vietnamese-v1.0"
   },
   "925388713": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "vietnamese-english-fvdp.zip",
    "release": "vietnamese-v1.0"
   },
   "927619433": {
-   "downloads": 16,
+   "downloads": 17,
    "name": "cedict-vi.zip",
    "release": "layout-v1.0"
   },
   "927619434": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "cedict-fr.zip",
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 45,
+   "downloads": 46,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -847,102 +853,102 @@
    "release": "layout-v1.0"
   },
   "927619439": {
-   "downloads": 29,
+   "downloads": 30,
    "name": "cedict-en.zip",
    "release": "layout-v1.0"
   },
   "927619565": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "krdict-ko-en.zip",
    "release": "layout-v1.0"
   },
   "927619624": {
-   "downloads": 8,
+   "downloads": 9,
    "name": "krdict-ko-vi.zip",
    "release": "layout-v1.0"
   },
   "927619708": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "tfda-medicines.zip",
    "release": "layout-v1.0"
   },
   "927619746": {
-   "downloads": 11,
+   "downloads": 12,
    "name": "wiktionary-de-en.zip",
    "release": "layout-v1.0"
   },
   "927619969": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-es-en.zip",
    "release": "layout-v1.0"
   },
   "927620064": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-fr-en.zip",
    "release": "layout-v1.0"
   },
   "927620106": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-fr-vi.zip",
    "release": "layout-v1.0"
   },
   "927620142": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-id-en.zip",
    "release": "layout-v1.0"
   },
   "927620342": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "wiktionary-it-en.zip",
    "release": "layout-v1.0"
   },
   "927620373": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-pt-en.zip",
    "release": "layout-v1.0"
   },
   "927620429": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "wiktionary-ru-en.zip",
    "release": "layout-v1.0"
   },
   "927620430": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "wiktionary-th-en.zip",
    "release": "layout-v1.0"
   },
   "927620431": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "wiktionary-ru-vi.zip",
    "release": "layout-v1.0"
   },
   "928537999": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "ja-zh-wordnet-tw.zip",
    "release": "cjk-v1.0"
   },
   "928538000": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "krdict-ko-zh-tw.zip",
    "release": "cjk-v1.0"
   },
   "928538008": {
-   "downloads": 8,
+   "downloads": 10,
    "name": "wiktionary-ja-zh-cn.zip",
    "release": "cjk-v1.0"
   },
   "928538012": {
-   "downloads": 10,
+   "downloads": 11,
    "name": "ja-zh-wordnet-cn.zip",
    "release": "cjk-v1.0"
   },
   "928538019": {
-   "downloads": 18,
+   "downloads": 19,
    "name": "krdict-ko-zh-cn.zip",
    "release": "cjk-v1.0"
   },
   "928538260": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "wiktionary-ja-zh-tw.zip",
    "release": "cjk-v1.0"
   },
@@ -952,269 +958,274 @@
    "release": "medical-v1.4"
   },
   "941079706": {
-   "downloads": 24,
+   "downloads": 25,
    "name": "medical-en-illustrated.zip",
    "release": "medical-v1.5"
   },
   "941079710": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "medical-vi.zip",
    "release": "medical-v1.5"
   },
   "942723053": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "ding-de-en.zip",
    "release": "new-v1.6"
   },
   "942723061": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "ncit-en.zip",
    "release": "new-v1.6"
   },
   "942859008": {
-   "downloads": 13,
+   "downloads": 14,
    "name": "anatomy-3d.zip",
    "release": "new-v1.7"
   },
   "943901460": {
-   "downloads": 16,
+   "downloads": 17,
    "name": "gray-1918-en.zip",
    "release": "new-v1.8"
   },
   "945066767": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "skin-1909-en.zip",
    "release": "new-v1.9"
   },
   "946466957": {
-   "downloads": 11,
+   "downloads": 12,
    "name": "cdc-infection-pictures-en.zip",
    "release": "new-v1.10"
   },
   "958724480": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "KANJIDIC_vietnamese.zip",
    "release": "files-20261228-134242"
   },
   "958724496": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "KANJIDIC_french.zip",
    "release": "files-20261228-134242"
   },
   "958724499": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "HanViet.Final.zip",
    "release": "files-20261228-134242"
   },
   "958724504": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "JMnedict.zip",
    "release": "files-20261228-134242"
   },
   "958724505": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "KANJIDIC_english.zip",
    "release": "files-20261228-134242"
   },
   "958724587": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "cantonese-english.zip",
    "release": "files-20261228-134242"
   },
   "958724588": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "ancient-greek-english.zip",
    "release": "files-20261228-134242"
   },
   "958724592": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "chinese-japanese.zip",
    "release": "files-20261228-134242"
   },
   "958724601": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "chinese-korean.zip",
    "release": "files-20261228-134242"
   },
   "958724637": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "english-chinese-ecdict-cn.zip",
    "release": "files-20261228-134242"
   },
   "958724672": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "english-chinese-ecdict-tw.zip",
    "release": "files-20261228-134242"
   },
   "958724807": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "english-japanese.zip",
    "release": "files-20261228-134242"
   },
   "958724831": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "english-korean.zip",
    "release": "files-20261228-134242"
   },
   "958724841": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "english-spanish.zip",
    "release": "files-20261228-134242"
   },
   "958724889": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "french-chinese.zip",
    "release": "files-20261228-134242"
   },
   "958724895": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "french-japanese.zip",
    "release": "files-20261228-134242"
   },
   "958724905": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "japanese-korean.zip",
    "release": "files-20261228-134242"
   },
   "958725005": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "japanese-vietnamese.zip",
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 20,
+   "downloads": 21,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
   "958725025": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "kanjium_pitch_accents.zip",
    "release": "files-20261228-134242"
   },
   "958725053": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-ar.zip",
    "release": "files-20261228-134242"
   },
   "958725112": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-es.zip",
    "release": "files-20261228-134242"
   },
   "958725187": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-id.zip",
    "release": "files-20261228-134242"
   },
   "958725303": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-ja.zip",
    "release": "files-20261228-134242"
   },
   "958725379": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-mn.zip",
    "release": "files-20261228-134242"
   },
   "958725575": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-ru.zip",
    "release": "files-20261228-134242"
   },
   "958725699": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "krdict-ko-th.zip",
    "release": "files-20261228-134242"
   },
   "958725792": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "latin-english.zip",
    "release": "files-20261228-134242"
   },
   "958725860": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "north-korean.zip",
    "release": "files-20261228-134242"
   },
   "958725945": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "old-korean.zip",
    "release": "files-20261228-134242"
   },
   "958726030": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "persian-english.zip",
    "release": "files-20261228-134242"
   },
   "958726064": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "russian-english-openrussian.zip",
    "release": "files-20261228-134242"
   },
   "958726116": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "stdict-ko-ko.zip",
    "release": "files-20261228-134242"
   },
   "958726138": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "vietnamese-chinese.zip",
    "release": "files-20261228-134242"
   },
   "958726306": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "vietnamese-japanese.zip",
    "release": "files-20261228-134242"
   },
   "958726373": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "vietnamese-korean.zip",
    "release": "files-20261228-134242"
   },
   "958726377": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "vietnamese-spanish.zip",
    "release": "files-20261228-134242"
   },
   "958726483": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "vietnamese-thai.zip",
    "release": "files-20261228-134242"
   },
   "969812066": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "medicinal-plants-en.zip",
    "release": "files-20261230-061348"
   },
   "969812067": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "medicinal-plants-vi.zip",
    "release": "files-20261230-061348"
   },
   "969887957": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "chinese-offices-zh-en.zip",
    "release": "files-20261230-063111"
   },
   "969887966": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "physical-geology-en.zip",
    "release": "files-20261230-063111"
   },
   "969887971": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "botanical-morphology-en.zip",
    "release": "files-20261230-063111"
   },
   "969887972": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "astronomy-en.zip",
    "release": "files-20261230-063111"
   },
   "969887974": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "buddhist-terms-zh-en.zip",
    "release": "files-20261230-063111"
+  },
+  "970269517": {
+   "downloads": 0,
+   "name": "culpeper-herbal-en.zip",
+   "release": "files-20261230-075410"
   }
  },
  "root": {
@@ -1235,6 +1246,7 @@
   "chinese-japanese.zip": "806b8d2b4bbfeb2f0bb3322ede34964793b6dbc9",
   "chinese-korean.zip": "ca32b07c9bcd5bea25a32408340413291248c6a3",
   "chinese-offices-zh-en.zip": "76147c7bfa0ecf78a2ce1432a2e01e5b30cd338b",
+  "culpeper-herbal-en.zip": "ada98efc558d92a5a39d747acc2ce432198f3847",
   "en-en-dict.zip": "b472a246f322a45b76e07039ecbdedd500932aa6",
   "en-vi-dict.zip": "38de38825763edccf1b1ae3e95d0b77a4171a971",
   "english-chinese-ecdict-cn.zip": "300243e3ae0276252d13736697ae1eb402544c15",

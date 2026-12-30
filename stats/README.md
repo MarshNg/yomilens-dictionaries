@@ -6,100 +6,101 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **843** | **–** | **–** |
-| HanViet Final (Hán–Việt) | 80 | – | – |
-| Illustrated Medical Dictionary (EN) | 56 | – | – |
-| JMdict Japanese–English | 45 | – | – |
-| CC-CEDICT Chinese–English | 29 | – | – |
-| English (WordNet) | 29 | – | – |
-| English Dictionary (EN→EN) | 29 | – | – |
-| English–Chinese (Wiktionary) | 20 | – | – |
-| Jitendex Japanese–English | 20 | – | – |
-| English–Vietnamese Dictionary (EN→VI) | 18 | – | – |
-| MedlinePlus Health Topics (EN) | 18 | – | – |
-| Signs and Symptoms (HPO) | 18 | – | – |
-| 韩中词典 · 简体 (한국어기초사전) | 18 | – | – |
-| English–Chinese (WordNet) | 17 | – | – |
-| Korean–English Learners' Dictionary (한국어기초사전) | 17 | – | – |
-| CVDICT Chinese–Vietnamese | 16 | – | – |
-| Gray's Anatomy 1918 (EN) | 16 | – | – |
-| ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 16 | – | – |
-| Từ điển y khoa tiếng Việt (có hình) | 16 | – | – |
-| German–English (Wiktionary) | 15 | – | – |
-| 3D Anatomy (EN) | 13 | – | – |
-| Tarot (English) | 13 | – | – |
-| Từ điển Hàn – Việt (한국어기초사전) | 13 | – | – |
-| Skin Diseases 1909 (EN) | 12 | – | – |
-| Taiwan Medicines (TFDA 藥品) | 12 | – | – |
-| CDC Infection Pictures (EN) | 11 | – | – |
-| Tarot (Tiếng Việt) | 11 | – | – |
-| French–English (Wiktionary) | 10 | – | – |
-| Medical Terms English–Traditional Chinese (NAER) | 10 | – | – |
-| 日中辞典 · 简体 (WordNet) | 10 | – | – |
-| Biomedical Terms (EN, data from NCI) | 9 | – | – |
-| CFDICT Chinese–French | 9 | – | – |
-| Indonesian–English (Wiktionary) | 9 | – | – |
-| Italian–English (Wiktionary) | 9 | – | – |
-| Russian–English (Wiktionary) | 9 | – | – |
-| Spanish–English (Wiktionary) | 9 | – | – |
-| Thai–English (Wiktionary) | 9 | – | – |
-| 教育部《國語辭典簡編本》 | 9 | – | – |
-| 教育部《成語典》 | 9 | – | – |
-| Portuguese–English (Wiktionary) | 8 | – | – |
-| Từ điển Nga – Việt (Wiktionary) | 8 | – | – |
-| Từ điển Pháp – Việt (Wiktionary) | 8 | – | – |
-| 教育部《重編國語辭典修訂本》 | 8 | – | – |
-| 日中辞典 · 简体 (Wiktionary) | 8 | – | – |
-| Chinois–français (Wiktionnaire) | 7 | – | – |
-| German–English (Ding / BEOLINGUS) | 7 | – | – |
-| Từ điển tiếng Việt (Hồ Ngọc Đức) | 7 | – | – |
-| 日中辞典 · 繁體 (Wiktionary) | 7 | – | – |
-| 日中辞典 · 繁體 (WordNet) | 7 | – | – |
-| Dictionnaire coréen–français (한국어기초사전) | 6 | – | – |
-| KANJIDIC English | 6 | – | – |
-| Vietnamese–English Dictionary (Hồ Ngọc Đức) | 6 | – | – |
-| VNEDICT Vietnamese–English | 6 | – | – |
-| Từ điển tiếng Việt (Wiktionary) | 5 | – | – |
-| 韓中詞典 · 繁體 (한국어기초사전) | 5 | – | – |
-| Kanjium Pitch Accents | 4 | – | – |
-| JMnedict Japanese Names | 3 | – | – |
-| KANJIDIC French | 3 | – | – |
-| Từ điển Nhật – Việt (NIKL) | 2 | – | – |
-| Ancient Greek–English (Liddell & Scott) | 1 | – | – |
-| Cantonese–English (CC-Canto) | 1 | – | – |
-| Cây thuốc có hình (Tiếng Việt) | 1 | – | – |
-| Diccionario coreano–español (한국어기초사전) | 1 | – | – |
-| English–Spanish (WikDict) | 1 | – | – |
-| Français – chinois (NIKL + CFDICT) | 1 | – | – |
-| Français – japonais (NIKL) | 1 | – | – |
-| Kamus Korea–Indonesia (한국어기초사전) | 1 | – | – |
-| KANJIDIC Vietnamese (Hán–Việt) | 1 | – | – |
-| Latin–English (Lewis & Short) | 1 | – | – |
-| Medicinal Plants, Illustrated (EN) | 1 | – | – |
-| Persian–English (Steingass 1892) | 1 | – | – |
-| Russian–English (OpenRussian) | 1 | – | – |
-| Từ điển Việt – Hàn (한국어기초사전) | 1 | – | – |
-| Từ điển Việt – Nhật (NIKL) | 1 | – | – |
-| Từ điển Việt – Thái (NIKL) | 1 | – | – |
-| Từ điển Việt – Trung (NIKL + CVDICT) | 1 | – | – |
-| Từ điển Việt – Tây Ban Nha (NIKL) | 1 | – | – |
-| Корейско-русский словарь (한국어기초사전) | 1 | – | – |
-| Солонгос–монгол толь (한국어기초사전) | 1 | – | – |
-| قاموس كوري–عربي (한국어기초사전) | 1 | – | – |
-| พจนานุกรมเกาหลี–ไทย (한국어기초사전) | 1 | – | – |
-| 中日辞典 (NIKL) | 1 | – | – |
-| 英和辞典 (EJDict) | 1 | – | – |
-| 英汉词典 · 简体 (ECDICT) | 1 | – | – |
-| 英漢詞典 · 繁體 (ECDICT) | 1 | – | – |
-| 韓日辞典 (한국어기초사전) | 1 | – | – |
-| 북한어 사전 (우리말샘) | 1 | – | – |
-| 영한사전 (국립국어원) | 1 | – | – |
-| 옛말 사전 (우리말샘) | 1 | – | – |
-| 일한사전 (국립국어원) | 1 | – | – |
-| 중한사전 (국립국어원) | 1 | – | – |
-| 표준국어대사전 (국립국어원) | 1 | – | – |
-| Astronomy (EN) | 0 | – | – |
-| Botanical Morphology (EN) | 0 | – | – |
-| Buddhist Terms (ZH–EN) | 0 | – | – |
-| Chinese Offices (ZH–EN) | 0 | – | – |
-| Physical Geology (EN) | 0 | – | – |
+| **All dictionaries** | **949** | **–** | **–** |
+| HanViet Final (Hán–Việt) | 81 | – | – |
+| Illustrated Medical Dictionary (EN) | 57 | – | – |
+| JMdict Japanese–English | 46 | – | – |
+| CC-CEDICT Chinese–English | 30 | – | – |
+| English (WordNet) | 30 | – | – |
+| English Dictionary (EN→EN) | 30 | – | – |
+| English–Chinese (Wiktionary) | 21 | – | – |
+| Jitendex Japanese–English | 21 | – | – |
+| English–Vietnamese Dictionary (EN→VI) | 19 | – | – |
+| MedlinePlus Health Topics (EN) | 19 | – | – |
+| Signs and Symptoms (HPO) | 19 | – | – |
+| 韩中词典 · 简体 (한국어기초사전) | 19 | – | – |
+| English–Chinese (WordNet) | 18 | – | – |
+| Korean–English Learners' Dictionary (한국어기초사전) | 18 | – | – |
+| Tarot (English) | 18 | – | – |
+| CVDICT Chinese–Vietnamese | 17 | – | – |
+| Gray's Anatomy 1918 (EN) | 17 | – | – |
+| ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 17 | – | – |
+| Từ điển y khoa tiếng Việt (có hình) | 17 | – | – |
+| German–English (Wiktionary) | 16 | – | – |
+| 3D Anatomy (EN) | 14 | – | – |
+| Từ điển Hàn – Việt (한국어기초사전) | 14 | – | – |
+| Skin Diseases 1909 (EN) | 13 | – | – |
+| Taiwan Medicines (TFDA 藥品) | 13 | – | – |
+| CDC Infection Pictures (EN) | 12 | – | – |
+| Tarot (Tiếng Việt) | 12 | – | – |
+| French–English (Wiktionary) | 11 | – | – |
+| Medical Terms English–Traditional Chinese (NAER) | 11 | – | – |
+| 日中辞典 · 简体 (WordNet) | 11 | – | – |
+| Biomedical Terms (EN, data from NCI) | 10 | – | – |
+| CFDICT Chinese–French | 10 | – | – |
+| Indonesian–English (Wiktionary) | 10 | – | – |
+| Italian–English (Wiktionary) | 10 | – | – |
+| Russian–English (Wiktionary) | 10 | – | – |
+| Spanish–English (Wiktionary) | 10 | – | – |
+| Thai–English (Wiktionary) | 10 | – | – |
+| 教育部《國語辭典簡編本》 | 10 | – | – |
+| 教育部《成語典》 | 10 | – | – |
+| 日中辞典 · 简体 (Wiktionary) | 10 | – | – |
+| Portuguese–English (Wiktionary) | 9 | – | – |
+| Từ điển Nga – Việt (Wiktionary) | 9 | – | – |
+| Từ điển Pháp – Việt (Wiktionary) | 9 | – | – |
+| 教育部《重編國語辭典修訂本》 | 9 | – | – |
+| Chinois–français (Wiktionnaire) | 8 | – | – |
+| German–English (Ding / BEOLINGUS) | 8 | – | – |
+| Từ điển tiếng Việt (Hồ Ngọc Đức) | 8 | – | – |
+| 日中辞典 · 繁體 (Wiktionary) | 8 | – | – |
+| 日中辞典 · 繁體 (WordNet) | 8 | – | – |
+| Dictionnaire coréen–français (한국어기초사전) | 7 | – | – |
+| KANJIDIC English | 7 | – | – |
+| Vietnamese–English Dictionary (Hồ Ngọc Đức) | 7 | – | – |
+| VNEDICT Vietnamese–English | 7 | – | – |
+| Từ điển tiếng Việt (Wiktionary) | 6 | – | – |
+| 韓中詞典 · 繁體 (한국어기초사전) | 6 | – | – |
+| Kanjium Pitch Accents | 5 | – | – |
+| JMnedict Japanese Names | 4 | – | – |
+| KANJIDIC French | 4 | – | – |
+| Từ điển Nhật – Việt (NIKL) | 3 | – | – |
+| Ancient Greek–English (Liddell & Scott) | 2 | – | – |
+| Astronomy (EN) | 2 | – | – |
+| Botanical Morphology (EN) | 2 | – | – |
+| Buddhist Terms (ZH–EN) | 2 | – | – |
+| Cantonese–English (CC-Canto) | 2 | – | – |
+| Chinese Offices (ZH–EN) | 2 | – | – |
+| Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
+| Diccionario coreano–español (한국어기초사전) | 2 | – | – |
+| English–Spanish (WikDict) | 2 | – | – |
+| Français – chinois (NIKL + CFDICT) | 2 | – | – |
+| Français – japonais (NIKL) | 2 | – | – |
+| Kamus Korea–Indonesia (한국어기초사전) | 2 | – | – |
+| KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
+| Latin–English (Lewis & Short) | 2 | – | – |
+| Medicinal Plants, Illustrated (EN) | 2 | – | – |
+| Persian–English (Steingass 1892) | 2 | – | – |
+| Physical Geology (EN) | 2 | – | – |
+| Russian–English (OpenRussian) | 2 | – | – |
+| Từ điển Việt – Hàn (한국어기초사전) | 2 | – | – |
+| Từ điển Việt – Nhật (NIKL) | 2 | – | – |
+| Từ điển Việt – Thái (NIKL) | 2 | – | – |
+| Từ điển Việt – Trung (NIKL + CVDICT) | 2 | – | – |
+| Từ điển Việt – Tây Ban Nha (NIKL) | 2 | – | – |
+| Корейско-русский словарь (한국어기초사전) | 2 | – | – |
+| Солонгос–монгол толь (한국어기초사전) | 2 | – | – |
+| قاموس كوري–عربي (한국어기초사전) | 2 | – | – |
+| พจนานุกรมเกาหลี–ไทย (한국어기초사전) | 2 | – | – |
+| 中日辞典 (NIKL) | 2 | – | – |
+| 英和辞典 (EJDict) | 2 | – | – |
+| 英汉词典 · 简体 (ECDICT) | 2 | – | – |
+| 英漢詞典 · 繁體 (ECDICT) | 2 | – | – |
+| 韓日辞典 (한국어기초사전) | 2 | – | – |
+| 북한어 사전 (우리말샘) | 2 | – | – |
+| 영한사전 (국립국어원) | 2 | – | – |
+| 옛말 사전 (우리말샘) | 2 | – | – |
+| 일한사전 (국립국어원) | 2 | – | – |
+| 중한사전 (국립국어원) | 2 | – | – |
+| 표준국어대사전 (국립국어원) | 2 | – | – |
+| Culpeper’s Complete Herbal (EN) | 0 | – | – |
