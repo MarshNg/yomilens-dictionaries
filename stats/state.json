@@ -123,6 +123,12 @@
    ],
    "title": "English–Chinese (WordNet)"
   },
+  "encyclopaedia-of-occultism-en": {
+   "files": [
+    "encyclopaedia-of-occultism-en.zip"
+   ],
+   "title": "Encyclopaedia of Occultism (EN)"
+  },
   "fvdp-vi-en": {
    "files": [
     "vietnamese-english-fvdp.zip"
@@ -152,6 +158,12 @@
     "hpo-symptoms.zip"
    ],
    "title": "Signs and Symptoms (HPO)"
+  },
+  "i-ching-zh-en": {
+   "files": [
+    "i-ching-zh-en.zip"
+   ],
+   "title": "周易 I Ching (ZH–EN)"
   },
   "icd10-zhtw-en": {
    "files": [
@@ -465,11 +477,23 @@
    ],
    "title": "Russian–English (OpenRussian)"
   },
+  "palmistry-cheiro-en": {
+   "files": [
+    "palmistry-cheiro-en.zip"
+   ],
+   "title": "Palmistry (EN)"
+  },
   "physical-geology-en": {
    "files": [
     "physical-geology-en.zip"
    ],
    "title": "Physical Geology (EN)"
+  },
+  "shenxiang-quanbian-zh-en": {
+   "files": [
+    "shenxiang-quanbian-zh-en.zip"
+   ],
+   "title": "神相全編 Chinese Face & Palm Reading (ZH–EN)"
   },
   "skin-1909-en": {
    "files": [
@@ -506,6 +530,12 @@
     "tarot-vietnamese.zip"
    ],
    "title": "Tarot (Tiếng Việt)"
+  },
+  "ten-thousand-dreams-en": {
+   "files": [
+    "ten-thousand-dreams-en.zip"
+   ],
+   "title": "Ten Thousand Dreams (EN)"
   },
   "tfda-medicines": {
    "files": [
@@ -608,6 +638,12 @@
     "wiktionary-zh-fr.zip"
    ],
    "title": "Chinois–français (Wiktionnaire)"
+  },
+  "zhougong-dreams-zh": {
+   "files": [
+    "zhougong-dreams-zh.zip"
+   ],
+   "title": "周公解夢 Zhougong Dream Book (ZH)"
   }
  },
  "files": {
@@ -1270,6 +1306,36 @@
    "downloads": 2,
    "name": "kaiyuan-zhanjing-zh.zip",
    "release": "files-20261230-124622"
+  },
+  "972336835": {
+   "downloads": 0,
+   "name": "ten-thousand-dreams-en.zip",
+   "release": "files-20261230-150347"
+  },
+  "972336837": {
+   "downloads": 0,
+   "name": "palmistry-cheiro-en.zip",
+   "release": "files-20261230-150347"
+  },
+  "972336840": {
+   "downloads": 0,
+   "name": "encyclopaedia-of-occultism-en.zip",
+   "release": "files-20261230-150347"
+  },
+  "972336843": {
+   "downloads": 0,
+   "name": "shenxiang-quanbian-zh-en.zip",
+   "release": "files-20261230-150347"
+  },
+  "972336850": {
+   "downloads": 0,
+   "name": "i-ching-zh-en.zip",
+   "release": "files-20261230-150347"
+  },
+  "972336900": {
+   "downloads": 0,
+   "name": "zhougong-dreams-zh.zip",
+   "release": "files-20261230-150347"
   }
  },
  "root": {
@@ -1293,6 +1359,7 @@
   "culpeper-herbal-en.zip": "ada98efc558d92a5a39d747acc2ce432198f3847",
   "en-en-dict.zip": "b472a246f322a45b76e07039ecbdedd500932aa6",
   "en-vi-dict.zip": "38de38825763edccf1b1ae3e95d0b77a4171a971",
+  "encyclopaedia-of-occultism-en.zip": "82d20cd43283ee01b6373563e7c295229d1d13fe",
   "english-chinese-ecdict-cn.zip": "300243e3ae0276252d13736697ae1eb402544c15",
   "english-chinese-ecdict-tw.zip": "6108b5ea8d64400aed7dff6d96f690b27168a9c7",
   "english-japanese.zip": "c731436d59b11dbd81461ebaaaa2d2de1cd11238",
@@ -1300,6 +1367,7 @@
   "english-spanish.zip": "c7d565804345717127987f9532ddad861070a516",
   "french-chinese.zip": "16d2e5c145003cade29365b8b31018b85d0c8e60",
   "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
+  "i-ching-zh-en.zip": "d3460bed73cb0b64233b1ea53e5bba46cbc6d053",
   "japanese-korean.zip": "6bf9892d1d21dd82821500781313c1a0ae216868",
   "japanese-vietnamese.zip": "73e7c949e04974efdac835292f0e19cf31ac875e",
   "jitendex.zip": "b2b28f053d34f6851d5002137469eb6730d2d6d0",
@@ -1319,15 +1387,19 @@
   "north-korean.zip": "106d438df03c46aa9a9af66b03f4b900b0bab032",
   "old-astrology-en.zip": "e0f25ade5895f88f09a33e19dc75f88059027849",
   "old-korean.zip": "15eec439058a428254c3a571022b935a0a9e3b03",
+  "palmistry-cheiro-en.zip": "ef4dd0dde90c6f8b009b4ef631741a5a05e8405d",
   "persian-english.zip": "ab06a087c94a58d257fa288d281647f150d689ce",
   "physical-geology-en.zip": "f1f853fefa60bca80db787ce6105ade3bf1ce3e8",
   "russian-english-openrussian.zip": "4b6288703d0a6599354ea950960bf050d60e1eb3",
+  "shenxiang-quanbian-zh-en.zip": "d46545eec6b618c5651199ea3f06623406ea9740",
   "star-lore-en.zip": "22d4ab5e4c5ff9f0d5276fb36e1bc789f4bd40bd",
   "stdict-ko-ko.zip": "1c551ad3ccfb26416c8c3c2ab4f15d5ebc42cdd5",
+  "ten-thousand-dreams-en.zip": "68bab70cd2ab9a016ef748748231f754188614c4",
   "vietnamese-chinese.zip": "8d92df342986cc4000db2c618a59dd3bd4ffd943",
   "vietnamese-japanese.zip": "2381cc641f514d848840b664ef69c4ce4b06d88a",
   "vietnamese-korean.zip": "a46933a5060f9f2a7d80736b9ce6ec8a4f000e18",
   "vietnamese-spanish.zip": "2515a4c612ff5bfcdcc0c824a3cf074290082c94",
-  "vietnamese-thai.zip": "a8ebc2ab8afb79dfb97efe8b53f344ec2e51bfaa"
+  "vietnamese-thai.zip": "a8ebc2ab8afb79dfb97efe8b53f344ec2e51bfaa",
+  "zhougong-dreams-zh.zip": "b9bb75b188316f8b97858c133e5ac88bb9df543a"
  }
 }

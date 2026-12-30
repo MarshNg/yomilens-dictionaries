@@ -108,3 +108,9 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
+| Encyclopaedia of Occultism (EN) | 0 | – | – |
+| Palmistry (EN) | 0 | – | – |
+| Ten Thousand Dreams (EN) | 0 | – | – |
+| 周公解夢 Zhougong Dream Book (ZH) | 0 | – | – |
+| 周易 I Ching (ZH–EN) | 0 | – | – |
+| 神相全編 Chinese Face & Palm Reading (ZH–EN) | 0 | – | – |

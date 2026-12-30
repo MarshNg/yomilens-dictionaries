@@ -185,11 +185,13 @@ date,id,total
 2026-12-30,en-wordnet,30
 2026-12-30,en-zh-dict,21
 2026-12-30,en-zh-wordnet,18
+2026-12-30,encyclopaedia-of-occultism-en,0
 2026-12-30,fvdp-vi-en,7
 2026-12-30,fvdp-vi-vi,8
 2026-12-30,gray-1918-en,17
 2026-12-30,hanviet-final,81
 2026-12-30,hpo-symptoms,19
+2026-12-30,i-ching-zh-en,0
 2026-12-30,icd10-zhtw-en,17
 2026-12-30,ja-zh-wordnet-cn,11
 2026-12-30,ja-zh-wordnet-tw,8
@@ -242,13 +244,16 @@ date,id,total
 2026-12-30,opendict-north-korean,2
 2026-12-30,opendict-old-korean,2
 2026-12-30,openrussian-ru-en,2
+2026-12-30,palmistry-cheiro-en,0
 2026-12-30,physical-geology-en,2
+2026-12-30,shenxiang-quanbian-zh-en,0
 2026-12-30,skin-1909-en,13
 2026-12-30,star-lore-en,2
 2026-12-30,stdict-ko-ko,2
 2026-12-30,steingass-fa-en,2
 2026-12-30,tarot-english,18
 2026-12-30,tarot-vietnamese,12
+2026-12-30,ten-thousand-dreams-en,0
 2026-12-30,tfda-medicines,13
 2026-12-30,vnedict-vi-en,7
 2026-12-30,wikdict-en-es,2
@@ -266,3 +271,4 @@ date,id,total
 2026-12-30,wiktionary-th-en,10
 2026-12-30,wiktionary-vi-vi,6
 2026-12-30,wiktionary-zh-fr,8
+2026-12-30,zhougong-dreams-zh,0
