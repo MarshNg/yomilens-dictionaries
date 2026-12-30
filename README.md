@@ -30,7 +30,7 @@ All are Yomitan/Yomichan ZIP files. To install them, use **Tools -> YomiLens Set
 - `description`: short summary shown in the add-on
 - `url`: download URL
 - `size_mb`: approximate package size
-- `lang`: language code used for grouping
+- `lang`: section in the download list: a language code, or a subject (`medicine`, `science`, `humanities`, `astrology`, `tarot`). Older versions of YomiLens show a subject they do not know under its code in capitals, so use a readable word
 
 ## Credits and Licenses
 
