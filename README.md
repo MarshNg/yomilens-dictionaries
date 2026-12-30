@@ -42,6 +42,8 @@ These packages are built from open dictionary projects and community-maintained 
 - **CFDICT Chinese-French**: CFDICT / Chine Informations, licensed under CC BY-SA 3.0.
 - **CVDICT Chinese-Vietnamese**: CVDICT / Phong Phan, licensed under CC BY-SA 4.0.
 - **Cantonese–English (CC-Canto)** uses CC-Canto and the CC-CEDICT Cantonese Readings by Pleco Software (CC BY-SA 3.0); see [LICENSES/cantonese.md](LICENSES/cantonese.md).
+- **Buddhist Terms (ZH–EN)** is adapted from the NTI Reader by Fo Guang Shan 佛光山 (CC BY-SA 3.0); see [LICENSES/buddhist-terms-zh-en.md](LICENSES/buddhist-terms-zh-en.md).
+- **Chinese Offices (ZH–EN)** is adapted from the China Biographical Database (CC BY-NC-SA 4.0, **noncommercial use only**); see [LICENSES/chinese-offices-zh-en.md](LICENSES/chinese-offices-zh-en.md).
 - 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.
 
@@ -64,6 +66,9 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc (GPL v2); see [LICENSES/en-vi.md](LICENSES/en-vi.md).
 - **Từ điển tiếng Việt (Hồ Ngọc Đức)** and **Vietnamese–English Dictionary (Hồ Ngọc Đức)** use data from the Free Vietnamese Dictionary Project (GPL v2 or later); see [LICENSES/vietnamese.md](LICENSES/vietnamese.md).
 - **VNEDICT Vietnamese–English** is by [Paul Denisowski](http://www.denisowski.org/Vietnamese/vnedict_readme.htm), licensed under CC BY 3.0; see [LICENSES/vietnamese.md](LICENSES/vietnamese.md).
+- **Astronomy (EN)**: *Astronomy* by Andrew Fraknoi, David Morrison and Sidney Wolff, OpenStax, 2016 (CC BY 4.0); see [LICENSES/astronomy-en.md](LICENSES/astronomy-en.md).
+- **Physical Geology (EN)**: *Physical Geology*, 2nd Edition, by Steven Earle, BCcampus, 2019 (CC BY 4.0); see [LICENSES/physical-geology-en.md](LICENSES/physical-geology-en.md).
+- **Botanical Morphology (EN)**: Asa Gray, *The Elements of Botany*, 1887 (public domain in the United States), digital text from Project Gutenberg; see [LICENSES/botanical-morphology-en.md](LICENSES/botanical-morphology-en.md).
 - **English–Chinese (Wiktionary)** uses Chinese translations from Wiktionary, and **English–Chinese (WordNet)** uses Chinese Open Wordnet and WordNet 3.0. Both have pinyin from CC-CEDICT; see [LICENSES/english-chinese.md](LICENSES/english-chinese.md).
 - **Japanese–Chinese (WordNet)** uses Japanese WordNet, Chinese Open Wordnet, CC-CEDICT and JMdict, and **Japanese–Chinese (Wiktionary)** uses Chinese Wiktionary; see [LICENSES/japanese-chinese.md](LICENSES/japanese-chinese.md).
 - **Illustrated Medical Dictionary (EN)** uses definitions from MeSH 2027, courtesy of the U.S. National Library of Medicine, and pictures from Wikimedia Commons. Every picture keeps its own free licence; see [LICENSES/medical-en-illustrated.md](LICENSES/medical-en-illustrated.md).

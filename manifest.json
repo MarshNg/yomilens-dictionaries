@@ -115,6 +115,36 @@
     "updated": "2026-12-28T09:33:05Z"
   },
   {
+    "id": "astronomy-en",
+    "title": "Astronomy (EN)",
+    "description": "327 astronomy words with 65 diagrams, from the OpenStax textbook Astronomy by Fraknoi, Morrison and Wolff, 2016 (CC BY 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/astronomy-en.zip",
+    "size_mb": 2,
+    "lang": "en",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "physical-geology-en",
+    "title": "Physical Geology (EN)",
+    "description": "590 geology words with 129 photos and diagrams, from Physical Geology by Steven Earle, BCcampus, 2019 (CC BY 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/physical-geology-en.zip",
+    "size_mb": 11,
+    "lang": "en",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "botanical-morphology-en",
+    "title": "Botanical Morphology (EN)",
+    "description": "1,766 words for the parts and shapes of plants, with drawings, from Asa Gray (1887), and some Vietnamese names. Historical",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/botanical-morphology-en.zip",
+    "size_mb": 2,
+    "lang": "en",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "medical-en-illustrated",
     "title": "Illustrated Medical Dictionary (EN)",
     "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
@@ -354,6 +384,26 @@
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-idioms.zip",
     "size_mb": 6,
     "lang": "zh"
+  },
+  {
+    "id": "buddhist-terms-zh-en",
+    "title": "Buddhist Terms (ZH–EN)",
+    "description": "27,600 Buddhist words, texts, people and places in Chinese, with English, Sanskrit, Pali and Tibetan — Fo Guang Shan, NTI Reader (CC BY-SA 3.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/buddhist-terms-zh-en.zip",
+    "size_mb": 4,
+    "lang": "zh",
+    "from": "zh",
+    "to": "en"
+  },
+  {
+    "id": "chinese-offices-zh-en",
+    "title": "Chinese Offices (ZH–EN)",
+    "description": "16,300 official titles of imperial China by dynasty, many with English names — China Biographical Database, 2024 (CC BY-NC-SA 4.0, noncommercial use only)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/chinese-offices-zh-en.zip",
+    "size_mb": 1,
+    "lang": "zh",
+    "from": "zh",
+    "to": "en"
   },
   {
     "id": "jitendex",
