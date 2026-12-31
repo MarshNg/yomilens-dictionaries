@@ -357,6 +357,12 @@
    ],
    "title": "Ancient Greek–English (Liddell & Scott)"
   },
+  "lieu-trai-zh-vi-en": {
+   "files": [
+    "lieu-trai-zh-vi-en.zip"
+   ],
+   "title": "Liêu Trai 聊齋誌異 (ZH–VI–EN)"
+  },
   "medical-en-illustrated": {
    "files": [
     "medical-en-illustrated.zip"
@@ -602,6 +608,12 @@
     "tfda-medicines.zip"
    ],
    "title": "Taiwan Medicines (TFDA 藥品)"
+  },
+  "thuy-hu-zh-vi-en": {
+   "files": [
+    "thuy-hu-zh-vi-en.zip"
+   ],
+   "title": "Thủy Hử 水滸傳 (ZH–VI–EN)"
   },
   "truyen-kieu-vi-en": {
    "files": [
@@ -1457,6 +1469,16 @@
    "downloads": 0,
    "name": "tam-quoc-zh-vi-en.zip",
    "release": "files-20261231-042556"
+  },
+  "975955742": {
+   "downloads": 0,
+   "name": "lieu-trai-zh-vi-en.zip",
+   "release": "files-20261231-043533"
+  },
+  "975955752": {
+   "downloads": 0,
+   "name": "thuy-hu-zh-vi-en.zip",
+   "release": "files-20261231-043533"
   }
  },
  "root": {
@@ -1509,6 +1531,7 @@
   "krdict-ko-ru.zip": "0bbcf1531d7d16c000b8dcf58e7c80121c0d52ae",
   "krdict-ko-th.zip": "587e49274392a7b3416f9225cd955ec7252c143f",
   "latin-english.zip": "1c1ed9e8fe717305850cf99ca11761f7f045b188",
+  "lieu-trai-zh-vi-en.zip": "5a50d210a7e5d3d37a04495d77ecdf79f52178e5",
   "medicinal-plants-en.zip": "fe2f533b840597b6601772c2405c2262ce34c33b",
   "medicinal-plants-vi.zip": "9ac25e16606f80544dd6d0d6a898d36977af1c85",
   "norse-mythology-en.zip": "78cb94199dfb0f21224e423d56bd15595821691a",
@@ -1526,6 +1549,7 @@
   "tam-quoc-zh-vi-en.zip": "36d66c726d92946ce34ff1691a19d59d1660c424",
   "tay-du-ky-zh-vi-en.zip": "fc51f0533642c27d290cf4a49c1bd6543b92af87",
   "ten-thousand-dreams-en.zip": "68bab70cd2ab9a016ef748748231f754188614c4",
+  "thuy-hu-zh-vi-en.zip": "1e7938a23d2d06621336daaaee7e5bea30ff0916",
   "truyen-kieu-vi-en.zip": "ecd548c973df65c7a6872a587f9a31a1c20b114d",
   "vietnamese-chinese.zip": "8d92df342986cc4000db2c618a59dd3bd4ffd943",
   "vietnamese-japanese.zip": "2381cc641f514d848840b664ef69c4ce4b06d88a",

@@ -122,6 +122,8 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
 | Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 0 | – | – |
+| Liêu Trai 聊齋誌異 (ZH–VI–EN) | 0 | – | – |
 | Tam Quốc 三國演義 (ZH–VI–EN) | 0 | – | – |
+| Thủy Hử 水滸傳 (ZH–VI–EN) | 0 | – | – |
 | Truyện Kiều (VI–EN) | 0 | – | – |
 | Tây Du Ký 西遊記 (ZH–VI–EN) | 0 | – | – |
