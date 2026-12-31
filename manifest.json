@@ -1165,6 +1165,36 @@
     "to": "en"
   },
   {
+    "id": "mitra-sa-zh",
+    "title": "梵漢佛典詞典（MITRA）",
+    "description": "28,500 Buddhist Sanskrit words with the classical Chinese translations used for them, how often, and examples from the sutras, plus inflected forms — MITRA-lexicon (CC BY-SA 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-chinese.zip",
+    "size_mb": 9,
+    "lang": "sanskrit",
+    "from": "sanskrit",
+    "to": "zh"
+  },
+  {
+    "id": "mitra-sa-vi",
+    "title": "Phạn–Việt (Phật điển)",
+    "description": "28,500 Buddhist Sanskrit words with Vietnamese meanings for the common ones (translated with AI help), Hán Việt readings, Chinese translations and examples, plus inflected forms — MITRA-lexicon (CC BY-SA 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-vietnamese.zip",
+    "size_mb": 10,
+    "lang": "sanskrit",
+    "from": "sanskrit",
+    "to": "vi"
+  },
+  {
+    "id": "wiktionary-hi-vi",
+    "title": "Hindi–Việt (Wiktionary)",
+    "description": "The 3,300 most common Hindi words with Vietnamese meanings (translated with AI help), romanisation, gender and examples, plus inflected forms — English Wiktionary (CC BY-SA 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/hindi-vietnamese.zip",
+    "size_mb": 1,
+    "lang": "hindi",
+    "from": "hindi",
+    "to": "vi"
+  },
+  {
     "id": "hong-lau-mong-zh-vi-en",
     "title": "Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN)",
     "description": "Companion to Dream of the Red Chamber: 227 characters with family links and name wordplay, 193 allusions, poems, places and sayings with the line from the novel, and 85 old pictures; endings stay hidden until you open them. Explained in Vietnamese and English by YomiLens (AI-assisted)",
