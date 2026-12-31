@@ -282,7 +282,7 @@ date,id,total
 2026-12-31,cedict-en,31
 2026-12-31,chinese-mythology-zh-en,3
 2026-12-31,chinese-offices-zh-en,3
-2026-12-31,dcs-sa-en,0
+2026-12-31,dcs-sa-en,1
 2026-12-31,ecdict-en-zh-cn,3
 2026-12-31,ecdict-en-zh-tw,3
 2026-12-31,egyptian-mythology-en,2
@@ -300,6 +300,8 @@ date,id,total
 2026-12-31,kanjium-pitch-accents,7
 2026-12-31,lieu-trai-zh-vi-en,2
 2026-12-31,medical-en-illustrated,58
+2026-12-31,mitra-sa-vi,0
+2026-12-31,mitra-sa-zh,0
 2026-12-31,nikl-zh-ja,3
 2026-12-31,norse-mythology-en,2
 2026-12-31,shenxiang-quanbian-zh-en,4
@@ -309,5 +311,6 @@ date,id,total
 2026-12-31,tay-du-ky-zh-vi-en,2
 2026-12-31,thuy-hu-zh-vi-en,2
 2026-12-31,truyen-kieu-vi-en,2
-2026-12-31,wiktionary-hi-en,0
+2026-12-31,wiktionary-hi-en,1
+2026-12-31,wiktionary-hi-vi,0
 2026-12-31,zhougong-dreams-zh,4

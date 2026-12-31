@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1055** | **–** | **–** |
+| **All dictionaries** | **1057** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 58 | – | – |
 | JMdict Japanese–English | 49 | – | – |
@@ -129,5 +129,8 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Hindi–English (Wiktionary) | 0 | – | – |
-| Sanskrit–English (DCS) | 0 | – | – |
+| Hindi–English (Wiktionary) | 1 | – | – |
+| Sanskrit–English (DCS) | 1 | – | – |
+| Hindi–Việt (Wiktionary) | 0 | – | – |
+| Phạn–Việt (Phật điển) | 0 | – | – |
+| 梵漢佛典詞典（MITRA） | 0 | – | – |
