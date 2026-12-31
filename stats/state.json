@@ -853,12 +853,12 @@
    "release": "medical-v1.1"
   },
   "906718726": {
-   "downloads": 11,
+   "downloads": 12,
    "name": "moe-concised.zip",
    "release": "moe-v1.0"
   },
   "906718731": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "moe-revised.zip",
    "release": "moe-v1.0"
   },
@@ -1018,12 +1018,12 @@
    "release": "en-zh-v1.2"
   },
   "923078332": {
-   "downloads": 26,
+   "downloads": 28,
    "name": "english-wordnet.zip",
    "release": "english-v1.3"
   },
   "923078334": {
-   "downloads": 26,
+   "downloads": 27,
    "name": "english-dictionary.zip",
    "release": "english-v1.3"
   },
@@ -1038,7 +1038,7 @@
    "release": "english-v1.3"
   },
   "923146177": {
-   "downloads": 19,
+   "downloads": 21,
    "name": "english-vietnamese.zip",
    "release": "en-vi-v1.0"
   },
@@ -1068,7 +1068,7 @@
    "release": "vietnamese-v1.0"
   },
   "925388713": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "vietnamese-english-fvdp.zip",
    "release": "vietnamese-v1.0"
   },
@@ -1083,7 +1083,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 49,
+   "downloads": 50,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -1148,7 +1148,7 @@
    "release": "layout-v1.0"
   },
   "927620429": {
-   "downloads": 7,
+   "downloads": 9,
    "name": "wiktionary-ru-en.zip",
    "release": "layout-v1.0"
   },
@@ -1253,12 +1253,12 @@
    "release": "files-20261228-134242"
   },
   "958724504": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "JMnedict.zip",
    "release": "files-20261228-134242"
   },
   "958724505": {
-   "downloads": 9,
+   "downloads": 10,
    "name": "KANJIDIC_english.zip",
    "release": "files-20261228-134242"
   },
@@ -1328,12 +1328,12 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 27,
+   "downloads": 28,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
   "958725025": {
-   "downloads": 7,
+   "downloads": 8,
    "name": "kanjium_pitch_accents.zip",
    "release": "files-20261228-134242"
   },
@@ -1393,7 +1393,7 @@
    "release": "files-20261228-134242"
   },
   "958726064": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "russian-english-openrussian.zip",
    "release": "files-20261228-134242"
   },
@@ -1628,42 +1628,42 @@
    "release": "files-20261231-071705"
   },
   "976665476": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "clinical-signs-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665477": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "histology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665478": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "embryology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665479": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "anatomy-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665483": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "microbiology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665539": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "neuroanatomy-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665550": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "physiology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665589": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "pathology-students-en.zip",
    "release": "files-20261231-073612"
   }

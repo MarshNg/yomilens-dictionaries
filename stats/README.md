@@ -6,17 +6,17 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1067** | **–** | **–** |
+| **All dictionaries** | **1107** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 58 | – | – |
-| JMdict Japanese–English | 49 | – | – |
+| JMdict Japanese–English | 50 | – | – |
+| English (WordNet) | 33 | – | – |
+| English Dictionary (EN→EN) | 32 | – | – |
 | CC-CEDICT Chinese–English | 31 | – | – |
-| English (WordNet) | 31 | – | – |
-| English Dictionary (EN→EN) | 31 | – | – |
-| Jitendex Japanese–English | 27 | – | – |
+| Jitendex Japanese–English | 28 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
+| English–Vietnamese Dictionary (EN→VI) | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
-| English–Vietnamese Dictionary (EN→VI) | 19 | – | – |
 | MedlinePlus Health Topics (EN) | 19 | – | – |
 | Signs and Symptoms (HPO) | 19 | – | – |
 | English–Chinese (WordNet) | 18 | – | – |
@@ -32,36 +32,36 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Từ điển Hàn – Việt (한국어기초사전) | 14 | – | – |
 | Taiwan Medicines (TFDA 藥品) | 13 | – | – |
 | CDC Infection Pictures (EN) | 12 | – | – |
+| Russian–English (Wiktionary) | 12 | – | – |
 | Tarot (Tiếng Việt) | 12 | – | – |
+| 教育部《國語辭典簡編本》 | 12 | – | – |
 | 日中辞典 · 简体 (WordNet) | 12 | – | – |
 | French–English (Wiktionary) | 11 | – | – |
 | Medical Terms English–Traditional Chinese (NAER) | 11 | – | – |
-| 教育部《國語辭典簡編本》 | 11 | – | – |
 | Biomedical Terms (EN, data from NCI) | 10 | – | – |
 | CFDICT Chinese–French | 10 | – | – |
 | Indonesian–English (Wiktionary) | 10 | – | – |
 | Italian–English (Wiktionary) | 10 | – | – |
-| Russian–English (Wiktionary) | 10 | – | – |
+| KANJIDIC English | 10 | – | – |
 | Spanish–English (Wiktionary) | 10 | – | – |
 | Thai–English (Wiktionary) | 10 | – | – |
 | 教育部《成語典》 | 10 | – | – |
+| 教育部《重編國語辭典修訂本》 | 10 | – | – |
 | 日中辞典 · 简体 (Wiktionary) | 10 | – | – |
-| KANJIDIC English | 9 | – | – |
 | Portuguese–English (Wiktionary) | 9 | – | – |
 | Từ điển Nga – Việt (Wiktionary) | 9 | – | – |
 | Từ điển Pháp – Việt (Wiktionary) | 9 | – | – |
-| 教育部《重編國語辭典修訂本》 | 9 | – | – |
 | Chinois–français (Wiktionnaire) | 8 | – | – |
 | German–English (Ding / BEOLINGUS) | 8 | – | – |
+| Kanjium Pitch Accents | 8 | – | – |
 | Từ điển tiếng Việt (Hồ Ngọc Đức) | 8 | – | – |
+| Vietnamese–English Dictionary (Hồ Ngọc Đức) | 8 | – | – |
 | 日中辞典 · 繁體 (Wiktionary) | 8 | – | – |
 | 日中辞典 · 繁體 (WordNet) | 8 | – | – |
 | Dictionnaire coréen–français (한국어기초사전) | 7 | – | – |
-| Kanjium Pitch Accents | 7 | – | – |
-| Vietnamese–English Dictionary (Hồ Ngọc Đức) | 7 | – | – |
+| JMnedict Japanese Names | 7 | – | – |
 | VNEDICT Vietnamese–English | 7 | – | – |
 | 韓中詞典 · 繁體 (한국어기초사전) | 7 | – | – |
-| JMnedict Japanese Names | 6 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 6 | – | – |
 | Buddhist Terms (ZH–EN) | 4 | – | – |
 | Culpeper’s Complete Herbal (EN) | 4 | – | – |
@@ -69,17 +69,26 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 周公解夢 Zhougong Dream Book (ZH) | 4 | – | – |
 | 周易 I Ching (ZH–EN) | 4 | – | – |
 | 神相全編 Chinese Face & Palm Reading (ZH–EN) | 4 | – | – |
+| Anatomy for Students (EN) | 3 | – | – |
 | Astronomy (EN) | 3 | – | – |
 | Bible People (EN, tên tiếng Việt) | 3 | – | – |
 | Botanical Morphology (EN) | 3 | – | – |
 | Chinese Offices (ZH–EN) | 3 | – | – |
+| Clinical Signs for Students (EN) | 3 | – | – |
+| Embryology for Students (EN) | 3 | – | – |
 | Encyclopaedia of Occultism (EN) | 3 | – | – |
 | Hindu Mythology (EN) | 3 | – | – |
+| Histology for Students (EN) | 3 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 3 | – | – |
 | King’s American Dispensatory 1898 (EN) | 3 | – | – |
+| Microbiology for Students (EN) | 3 | – | – |
+| Neuroanatomy for Students (EN) | 3 | – | – |
 | Old Astrology (EN) | 3 | – | – |
 | Palmistry (EN) | 3 | – | – |
+| Pathology for Students (EN) | 3 | – | – |
 | Physical Geology (EN) | 3 | – | – |
+| Physiology for Students (EN) | 3 | – | – |
+| Russian–English (OpenRussian) | 3 | – | – |
 | Star Lore (EN) | 3 | – | – |
 | Ten Thousand Dreams (EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
@@ -110,7 +119,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Norse Mythology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
 | Phạn–Việt (Phật điển) | 2 | – | – |
-| Russian–English (OpenRussian) | 2 | – | – |
 | Shakespeare (EN–VI) | 2 | – | – |
 | Tam Quốc 三國演義 (ZH–VI–EN) | 2 | – | – |
 | Thần Khúc · Divine Comedy (EN–VI) | 2 | – | – |
@@ -136,11 +144,3 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 표준국어대사전 (국립국어원) | 2 | – | – |
 | Hindi–English (Wiktionary) | 1 | – | – |
 | Sanskrit–English (DCS) | 1 | – | – |
-| Anatomy for Students (EN) | 0 | – | – |
-| Clinical Signs for Students (EN) | 0 | – | – |
-| Embryology for Students (EN) | 0 | – | – |
-| Histology for Students (EN) | 0 | – | – |
-| Microbiology for Students (EN) | 0 | – | – |
-| Neuroanatomy for Students (EN) | 0 | – | – |
-| Pathology for Students (EN) | 0 | – | – |
-| Physiology for Students (EN) | 0 | – | – |
