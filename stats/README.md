@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1036** | **–** | **–** |
+| **All dictionaries** | **1040** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 58 | – | – |
 | JMdict Japanese–English | 49 | – | – |
@@ -121,9 +121,11 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 0 | – | – |
+| Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 1 | – | – |
+| Tam Quốc 三國演義 (ZH–VI–EN) | 1 | – | – |
+| Truyện Kiều (VI–EN) | 1 | – | – |
+| Tây Du Ký 西遊記 (ZH–VI–EN) | 1 | – | – |
+| Hindu Mythology (EN) | 0 | – | – |
 | Liêu Trai 聊齋誌異 (ZH–VI–EN) | 0 | – | – |
-| Tam Quốc 三國演義 (ZH–VI–EN) | 0 | – | – |
 | Thủy Hử 水滸傳 (ZH–VI–EN) | 0 | – | – |
-| Truyện Kiều (VI–EN) | 0 | – | – |
-| Tây Du Ký 西遊記 (ZH–VI–EN) | 0 | – | – |
+| 中國神話 Chinese Mythology (ZH–EN) | 0 | – | – |

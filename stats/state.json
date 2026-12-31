@@ -66,6 +66,12 @@
    ],
    "title": "CVDICT Chinese–Vietnamese"
   },
+  "chinese-mythology-zh-en": {
+   "files": [
+    "chinese-mythology-zh-en.zip"
+   ],
+   "title": "中國神話 Chinese Mythology (ZH–EN)"
+  },
   "chinese-offices-zh-en": {
    "files": [
     "chinese-offices-zh-en.zip"
@@ -176,6 +182,12 @@
     "HanViet.Final.zip"
    ],
    "title": "HanViet Final (Hán–Việt)"
+  },
+  "hindu-mythology-en": {
+   "files": [
+    "hindu-mythology-en.zip"
+   ],
+   "title": "Hindu Mythology (EN)"
   },
   "hobson-jobson-en": {
    "files": [
@@ -1451,22 +1463,22 @@
    "release": "files-20261231-035732"
   },
   "975915922": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "tay-du-ky-zh-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975915924": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "hong-lau-mong-zh-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975915926": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "truyen-kieu-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975915938": {
-   "downloads": 0,
+   "downloads": 1,
    "name": "tam-quoc-zh-vi-en.zip",
    "release": "files-20261231-042556"
   },
@@ -1479,6 +1491,16 @@
    "downloads": 0,
    "name": "thuy-hu-zh-vi-en.zip",
    "release": "files-20261231-043533"
+  },
+  "975966078": {
+   "downloads": 0,
+   "name": "chinese-mythology-zh-en.zip",
+   "release": "files-20261231-043807"
+  },
+  "975966080": {
+   "downloads": 0,
+   "name": "hindu-mythology-en.zip",
+   "release": "files-20261231-043807"
   }
  },
  "root": {
@@ -1500,6 +1522,7 @@
   "cedict-vi.zip": "480918032f107d1940605925a70fdc96fd378e63",
   "chinese-japanese.zip": "806b8d2b4bbfeb2f0bb3322ede34964793b6dbc9",
   "chinese-korean.zip": "ca32b07c9bcd5bea25a32408340413291248c6a3",
+  "chinese-mythology-zh-en.zip": "1a0f058fed0b82c57cc64436652b5e766eadc08f",
   "chinese-offices-zh-en.zip": "76147c7bfa0ecf78a2ce1432a2e01e5b30cd338b",
   "culpeper-herbal-en.zip": "ada98efc558d92a5a39d747acc2ce432198f3847",
   "egyptian-mythology-en.zip": "79bba4f3481e90cf16fcb6f3a5096239cbd592c8",
@@ -1514,6 +1537,7 @@
   "french-chinese.zip": "16d2e5c145003cade29365b8b31018b85d0c8e60",
   "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
   "greek-roman-mythology-en.zip": "1be5689c7d549f0a47768ef45874d53b010757f3",
+  "hindu-mythology-en.zip": "bd45f0731d7b1bb5dc69ced8c40cbc51c7f90ab1",
   "hobson-jobson-en.zip": "8096b02da36416c8f17d9b1a3120e6913d1dcd34",
   "hong-lau-mong-zh-vi-en.zip": "452cf9feeb95662a9bf43ed844cf9f47698690f4",
   "i-ching-zh-en.zip": "d3460bed73cb0b64233b1ea53e5bba46cbc6d053",
