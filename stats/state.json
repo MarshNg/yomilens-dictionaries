@@ -567,6 +567,12 @@
    ],
    "title": "Physical Geology (EN)"
   },
+  "shakespeare-en-vi": {
+   "files": [
+    "shakespeare-en-vi.zip"
+   ],
+   "title": "Shakespeare (EN–VI)"
+  },
   "shenxiang-quanbian-zh-en": {
    "files": [
     "shenxiang-quanbian-zh-en.zip"
@@ -638,6 +644,12 @@
     "tfda-medicines.zip"
    ],
    "title": "Taiwan Medicines (TFDA 藥品)"
+  },
+  "than-khuc-en-vi": {
+   "files": [
+    "than-khuc-en-vi.zip"
+   ],
+   "title": "Thần Khúc · Divine Comedy (EN–VI)"
   },
   "thuy-hu-zh-vi-en": {
    "files": [
@@ -1556,6 +1568,16 @@
    "downloads": 0,
    "name": "hindi-vietnamese.zip",
    "release": "files-20261231-071311"
+  },
+  "976590918": {
+   "downloads": 0,
+   "name": "than-khuc-en-vi.zip",
+   "release": "files-20261231-071705"
+  },
+  "976590927": {
+   "downloads": 0,
+   "name": "shakespeare-en-vi.zip",
+   "release": "files-20261231-071705"
   }
  },
  "root": {
@@ -1626,6 +1648,7 @@
   "sanskrit-chinese.zip": "beb3f023fc0da4716fd693e9e0858da751872a02",
   "sanskrit-english.zip": "7ed511199e209c5681062ef41074555996ffcfef",
   "sanskrit-vietnamese.zip": "b84f75bb4baae87bba968ceaaeb12d5cd4464677",
+  "shakespeare-en-vi.zip": "25a929571389e960b344cf9fc5c6ec1e022e9752",
   "shenxiang-quanbian-zh-en.zip": "d46545eec6b618c5651199ea3f06623406ea9740",
   "shiwu-jiyuan-zh-en.zip": "553dd0490086fbe2c3dfb43a1c22e758741cc56a",
   "star-lore-en.zip": "22d4ab5e4c5ff9f0d5276fb36e1bc789f4bd40bd",
@@ -1633,6 +1656,7 @@
   "tam-quoc-zh-vi-en.zip": "36d66c726d92946ce34ff1691a19d59d1660c424",
   "tay-du-ky-zh-vi-en.zip": "fc51f0533642c27d290cf4a49c1bd6543b92af87",
   "ten-thousand-dreams-en.zip": "68bab70cd2ab9a016ef748748231f754188614c4",
+  "than-khuc-en-vi.zip": "fddb5fcb7e59052786baec4daacb32cb30fa68b4",
   "thuy-hu-zh-vi-en.zip": "1e7938a23d2d06621336daaaee7e5bea30ff0916",
   "truyen-kieu-vi-en.zip": "ecd548c973df65c7a6872a587f9a31a1c20b114d",
   "vietnamese-chinese.zip": "8d92df342986cc4000db2c618a59dd3bd4ffd943",

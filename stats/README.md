@@ -133,4 +133,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Sanskrit–English (DCS) | 1 | – | – |
 | Hindi–Việt (Wiktionary) | 0 | – | – |
 | Phạn–Việt (Phật điển) | 0 | – | – |
+| Shakespeare (EN–VI) | 0 | – | – |
+| Thần Khúc · Divine Comedy (EN–VI) | 0 | – | – |
 | 梵漢佛典詞典（MITRA） | 0 | – | – |
