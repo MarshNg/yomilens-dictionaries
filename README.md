@@ -51,6 +51,10 @@ These packages are built from open dictionary projects and community-maintained 
 - **Greek & Roman Mythology (EN)**: Gayley, *The Classic Myths*, 1911, with Ellis, Preston, Carleton and Lemprière (public domain in the United States); see [LICENSES/greek-roman-mythology-en.md](LICENSES/greek-roman-mythology-en.md).
 - **Norse Mythology (EN)**: Anderson, 1875 and 1879, Bellows, 1923, and Guerber, 1909 (public domain in the United States); see [LICENSES/norse-mythology-en.md](LICENSES/norse-mythology-en.md).
 - **Egyptian Mythology (EN)**: Spence, *Myths and Legends of Ancient Egypt*, 1915, and Champollion, *Panthéon égyptien*, 1823–25 (public domain in the United States); see [LICENSES/egyptian-mythology-en.md](LICENSES/egyptian-mythology-en.md).
+- **Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/hong-lau-mong-zh-vi-en.md](LICENSES/hong-lau-mong-zh-vi-en.md).
+- **Truyện Kiều (VI–EN)**: poem and Nôm text from huuquyet/random-tale-of-kieu (MIT), pictures of 1911 (public domain); explanations written for YomiLens with AI help; see [LICENSES/truyen-kieu-vi-en.md](LICENSES/truyen-kieu-vi-en.md).
+- **Tam Quốc 三國演義 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/tam-quoc-zh-vi-en.md](LICENSES/tam-quoc-zh-vi-en.md).
+- **Tây Du Ký 西遊記 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/tay-du-ky-zh-vi-en.md](LICENSES/tay-du-ky-zh-vi-en.md).
 - **開元占經 (ZH)** is adapted from the [Kanseki Repository](https://www.kanripo.org/) text KR3g0018 (CC BY-SA 4.0); see [LICENSES/kaiyuan-zhanjing-zh.md](LICENSES/kaiyuan-zhanjing-zh.md).
 - 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.
