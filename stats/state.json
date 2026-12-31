@@ -84,6 +84,12 @@
    ],
    "title": "Culpeper’s Complete Herbal (EN)"
   },
+  "dcs-sa-en": {
+   "files": [
+    "sanskrit-english.zip"
+   ],
+   "title": "Sanskrit–English (DCS)"
+  },
   "ding-de-en": {
    "files": [
     "ding-de-en.zip"
@@ -669,6 +675,12 @@
    ],
    "title": "Từ điển Pháp – Việt (Wiktionary)"
   },
+  "wiktionary-hi-en": {
+   "files": [
+    "hindi-english.zip"
+   ],
+   "title": "Hindi–English (Wiktionary)"
+  },
   "wiktionary-id-en": {
    "files": [
     "wiktionary-id-en.zip"
@@ -1238,7 +1250,7 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 26,
+   "downloads": 27,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
@@ -1463,44 +1475,54 @@
    "release": "files-20261231-035732"
   },
   "975915922": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "tay-du-ky-zh-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975915924": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "hong-lau-mong-zh-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975915926": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "truyen-kieu-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975915938": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "tam-quoc-zh-vi-en.zip",
    "release": "files-20261231-042556"
   },
   "975955742": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "lieu-trai-zh-vi-en.zip",
    "release": "files-20261231-043533"
   },
   "975955752": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "thuy-hu-zh-vi-en.zip",
    "release": "files-20261231-043533"
   },
   "975966078": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "chinese-mythology-zh-en.zip",
    "release": "files-20261231-043807"
   },
   "975966080": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "hindu-mythology-en.zip",
    "release": "files-20261231-043807"
+  },
+  "976376961": {
+   "downloads": 0,
+   "name": "sanskrit-english.zip",
+   "release": "files-20261231-062343"
+  },
+  "976376965": {
+   "downloads": 0,
+   "name": "hindi-english.zip",
+   "release": "files-20261231-062343"
   }
  },
  "root": {
@@ -1537,6 +1559,7 @@
   "french-chinese.zip": "16d2e5c145003cade29365b8b31018b85d0c8e60",
   "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
   "greek-roman-mythology-en.zip": "1be5689c7d549f0a47768ef45874d53b010757f3",
+  "hindi-english.zip": "6df90403f8f23ca7a2823aa1e3ec15683a171da6",
   "hindu-mythology-en.zip": "bd45f0731d7b1bb5dc69ced8c40cbc51c7f90ab1",
   "hobson-jobson-en.zip": "8096b02da36416c8f17d9b1a3120e6913d1dcd34",
   "hong-lau-mong-zh-vi-en.zip": "452cf9feeb95662a9bf43ed844cf9f47698690f4",
@@ -1566,6 +1589,7 @@
   "persian-english.zip": "ab06a087c94a58d257fa288d281647f150d689ce",
   "physical-geology-en.zip": "f1f853fefa60bca80db787ce6105ade3bf1ce3e8",
   "russian-english-openrussian.zip": "4b6288703d0a6599354ea950960bf050d60e1eb3",
+  "sanskrit-english.zip": "7ed511199e209c5681062ef41074555996ffcfef",
   "shenxiang-quanbian-zh-en.zip": "d46545eec6b618c5651199ea3f06623406ea9740",
   "shiwu-jiyuan-zh-en.zip": "553dd0490086fbe2c3dfb43a1c22e758741cc56a",
   "star-lore-en.zip": "22d4ab5e4c5ff9f0d5276fb36e1bc789f4bd40bd",

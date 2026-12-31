@@ -6,14 +6,14 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1040** | **–** | **–** |
+| **All dictionaries** | **1055** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 58 | – | – |
 | JMdict Japanese–English | 49 | – | – |
 | CC-CEDICT Chinese–English | 31 | – | – |
 | English (WordNet) | 31 | – | – |
 | English Dictionary (EN→EN) | 31 | – | – |
-| Jitendex Japanese–English | 26 | – | – |
+| Jitendex Japanese–English | 27 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 19 | – | – |
@@ -74,6 +74,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Botanical Morphology (EN) | 3 | – | – |
 | Chinese Offices (ZH–EN) | 3 | – | – |
 | Encyclopaedia of Occultism (EN) | 3 | – | – |
+| Hindu Mythology (EN) | 3 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 3 | – | – |
 | King’s American Dispensatory 1898 (EN) | 3 | – | – |
 | Old Astrology (EN) | 3 | – | – |
@@ -82,6 +83,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Star Lore (EN) | 3 | – | – |
 | Ten Thousand Dreams (EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
+| 中國神話 Chinese Mythology (ZH–EN) | 3 | – | – |
 | 中日辞典 (NIKL) | 3 | – | – |
 | 事物紀原 Origins of Things (ZH–EN) | 3 | – | – |
 | 英和辞典 (EJDict) | 3 | – | – |
@@ -99,12 +101,18 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Français – japonais (NIKL) | 2 | – | – |
 | Greek & Roman Mythology (EN) | 2 | – | – |
 | Hobson-Jobson (EN) | 2 | – | – |
+| Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
+| Liêu Trai 聊齋誌異 (ZH–VI–EN) | 2 | – | – |
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
 | Norse Mythology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
 | Russian–English (OpenRussian) | 2 | – | – |
+| Tam Quốc 三國演義 (ZH–VI–EN) | 2 | – | – |
+| Thủy Hử 水滸傳 (ZH–VI–EN) | 2 | – | – |
+| Truyện Kiều (VI–EN) | 2 | – | – |
+| Tây Du Ký 西遊記 (ZH–VI–EN) | 2 | – | – |
 | Từ điển Việt – Hàn (한국어기초사전) | 2 | – | – |
 | Từ điển Việt – Nhật (NIKL) | 2 | – | – |
 | Từ điển Việt – Thái (NIKL) | 2 | – | – |
@@ -121,11 +129,5 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 1 | – | – |
-| Tam Quốc 三國演義 (ZH–VI–EN) | 1 | – | – |
-| Truyện Kiều (VI–EN) | 1 | – | – |
-| Tây Du Ký 西遊記 (ZH–VI–EN) | 1 | – | – |
-| Hindu Mythology (EN) | 0 | – | – |
-| Liêu Trai 聊齋誌異 (ZH–VI–EN) | 0 | – | – |
-| Thủy Hử 水滸傳 (ZH–VI–EN) | 0 | – | – |
-| 中國神話 Chinese Mythology (ZH–EN) | 0 | – | – |
+| Hindi–English (Wiktionary) | 0 | – | – |
+| Sanskrit–English (DCS) | 0 | – | – |
