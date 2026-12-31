@@ -96,6 +96,12 @@
    ],
    "title": "英漢詞典 · 繁體 (ECDICT)"
   },
+  "egyptian-mythology-en": {
+   "files": [
+    "egyptian-mythology-en.zip"
+   ],
+   "title": "Egyptian Mythology (EN)"
+  },
   "ejdict-en-ja": {
    "files": [
     "english-japanese.zip"
@@ -158,6 +164,12 @@
     "gray-1918-en.zip"
    ],
    "title": "Gray's Anatomy 1918 (EN)"
+  },
+  "greek-roman-mythology-en": {
+   "files": [
+    "greek-roman-mythology-en.zip"
+   ],
+   "title": "Greek & Roman Mythology (EN)"
   },
   "hanviet-final": {
    "files": [
@@ -470,6 +482,12 @@
     "chinese-korean.zip"
    ],
    "title": "중한사전 (국립국어원)"
+  },
+  "norse-mythology-en": {
+   "files": [
+    "norse-mythology-en.zip"
+   ],
+   "title": "Norse Mythology (EN)"
   },
   "old-astrology-en": {
    "files": [
@@ -927,7 +945,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 47,
+   "downloads": 49,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -937,7 +955,7 @@
    "release": "layout-v1.0"
   },
   "927619439": {
-   "downloads": 30,
+   "downloads": 31,
    "name": "cedict-en.zip",
    "release": "layout-v1.0"
   },
@@ -1097,12 +1115,12 @@
    "release": "files-20261228-134242"
   },
   "958724504": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "JMnedict.zip",
    "release": "files-20261228-134242"
   },
   "958724505": {
-   "downloads": 8,
+   "downloads": 9,
    "name": "KANJIDIC_english.zip",
    "release": "files-20261228-134242"
   },
@@ -1117,7 +1135,7 @@
    "release": "files-20261228-134242"
   },
   "958724592": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "chinese-japanese.zip",
    "release": "files-20261228-134242"
   },
@@ -1127,17 +1145,17 @@
    "release": "files-20261228-134242"
   },
   "958724637": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "english-chinese-ecdict-cn.zip",
    "release": "files-20261228-134242"
   },
   "958724672": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "english-chinese-ecdict-tw.zip",
    "release": "files-20261228-134242"
   },
   "958724807": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "english-japanese.zip",
    "release": "files-20261228-134242"
   },
@@ -1172,12 +1190,12 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 23,
+   "downloads": 26,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
   "958725025": {
-   "downloads": 6,
+   "downloads": 7,
    "name": "kanjium_pitch_accents.zip",
    "release": "files-20261228-134242"
   },
@@ -1282,7 +1300,7 @@
    "release": "files-20261230-061348"
   },
   "969887957": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "chinese-offices-zh-en.zip",
    "release": "files-20261230-063111"
   },
@@ -1302,7 +1320,7 @@
    "release": "files-20261230-063111"
   },
   "969887974": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "buddhist-terms-zh-en.zip",
    "release": "files-20261230-063111"
   },
@@ -1327,7 +1345,7 @@
    "release": "files-20261230-124622"
   },
   "971654514": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "kaiyuan-zhanjing-zh.zip",
    "release": "files-20261230-124622"
   },
@@ -1347,39 +1365,54 @@
    "release": "files-20261230-150347"
   },
   "972336843": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "shenxiang-quanbian-zh-en.zip",
    "release": "files-20261230-150347"
   },
   "972336850": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "i-ching-zh-en.zip",
    "release": "files-20261230-150347"
   },
   "972336900": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "zhougong-dreams-zh.zip",
    "release": "files-20261230-150347"
   },
   "973257900": {
-   "downloads": 1,
+   "downloads": 3,
    "name": "shiwu-jiyuan-zh-en.zip",
    "release": "files-20261230-180748"
   },
   "973257902": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "hobson-jobson-en.zip",
    "release": "files-20261230-180748"
   },
   "973257903": {
-   "downloads": 1,
+   "downloads": 2,
    "name": "art-archaeology-en.zip",
    "release": "files-20261230-180748"
   },
   "973830255": {
-   "downloads": 0,
+   "downloads": 3,
    "name": "bible-people-en-vi.zip",
    "release": "files-20261230-201036"
+  },
+  "975802860": {
+   "downloads": 0,
+   "name": "egyptian-mythology-en.zip",
+   "release": "files-20261231-035732"
+  },
+  "975802862": {
+   "downloads": 0,
+   "name": "norse-mythology-en.zip",
+   "release": "files-20261231-035732"
+  },
+  "975802863": {
+   "downloads": 0,
+   "name": "greek-roman-mythology-en.zip",
+   "release": "files-20261231-035732"
   }
  },
  "root": {
@@ -1403,6 +1436,7 @@
   "chinese-korean.zip": "ca32b07c9bcd5bea25a32408340413291248c6a3",
   "chinese-offices-zh-en.zip": "76147c7bfa0ecf78a2ce1432a2e01e5b30cd338b",
   "culpeper-herbal-en.zip": "ada98efc558d92a5a39d747acc2ce432198f3847",
+  "egyptian-mythology-en.zip": "79bba4f3481e90cf16fcb6f3a5096239cbd592c8",
   "en-en-dict.zip": "b472a246f322a45b76e07039ecbdedd500932aa6",
   "en-vi-dict.zip": "38de38825763edccf1b1ae3e95d0b77a4171a971",
   "encyclopaedia-of-occultism-en.zip": "82d20cd43283ee01b6373563e7c295229d1d13fe",
@@ -1413,6 +1447,7 @@
   "english-spanish.zip": "c7d565804345717127987f9532ddad861070a516",
   "french-chinese.zip": "16d2e5c145003cade29365b8b31018b85d0c8e60",
   "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
+  "greek-roman-mythology-en.zip": "1be5689c7d549f0a47768ef45874d53b010757f3",
   "hobson-jobson-en.zip": "8096b02da36416c8f17d9b1a3120e6913d1dcd34",
   "i-ching-zh-en.zip": "d3460bed73cb0b64233b1ea53e5bba46cbc6d053",
   "japanese-korean.zip": "6bf9892d1d21dd82821500781313c1a0ae216868",
@@ -1431,6 +1466,7 @@
   "latin-english.zip": "1c1ed9e8fe717305850cf99ca11761f7f045b188",
   "medicinal-plants-en.zip": "fe2f533b840597b6601772c2405c2262ce34c33b",
   "medicinal-plants-vi.zip": "9ac25e16606f80544dd6d0d6a898d36977af1c85",
+  "norse-mythology-en.zip": "78cb94199dfb0f21224e423d56bd15595821691a",
   "north-korean.zip": "106d438df03c46aa9a9af66b03f4b900b0bab032",
   "old-astrology-en.zip": "e0f25ade5895f88f09a33e19dc75f88059027849",
   "old-korean.zip": "15eec439058a428254c3a571022b935a0a9e3b03",

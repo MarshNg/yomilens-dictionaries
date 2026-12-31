@@ -1,19 +1,19 @@
 # Dictionary downloads
 
-Updated 2026-12-30 (UTC). This page is made by a daily job; do not edit it.
+Updated 2026-12-31 (UTC). This page is made by a daily job; do not edit it.
 
 Totals add up all versions of a dictionary. They include people downloading an update again, and tests. Downloads of files straight from the repository are not counted by GitHub, so dictionaries that used to be there are counted only from 2026-12-28.
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1002** | **–** | **–** |
+| **All dictionaries** | **1028** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 57 | – | – |
-| JMdict Japanese–English | 47 | – | – |
+| JMdict Japanese–English | 49 | – | – |
+| CC-CEDICT Chinese–English | 31 | – | – |
 | English (WordNet) | 31 | – | – |
 | English Dictionary (EN→EN) | 31 | – | – |
-| CC-CEDICT Chinese–English | 30 | – | – |
-| Jitendex Japanese–English | 23 | – | – |
+| Jitendex Japanese–English | 26 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 19 | – | – |
@@ -46,28 +46,33 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Thai–English (Wiktionary) | 10 | – | – |
 | 教育部《成語典》 | 10 | – | – |
 | 日中辞典 · 简体 (Wiktionary) | 10 | – | – |
+| KANJIDIC English | 9 | – | – |
 | Portuguese–English (Wiktionary) | 9 | – | – |
 | Từ điển Nga – Việt (Wiktionary) | 9 | – | – |
 | Từ điển Pháp – Việt (Wiktionary) | 9 | – | – |
 | 教育部《重編國語辭典修訂本》 | 9 | – | – |
 | Chinois–français (Wiktionnaire) | 8 | – | – |
 | German–English (Ding / BEOLINGUS) | 8 | – | – |
-| KANJIDIC English | 8 | – | – |
 | Từ điển tiếng Việt (Hồ Ngọc Đức) | 8 | – | – |
 | 日中辞典 · 繁體 (Wiktionary) | 8 | – | – |
 | 日中辞典 · 繁體 (WordNet) | 8 | – | – |
 | Dictionnaire coréen–français (한국어기초사전) | 7 | – | – |
+| Kanjium Pitch Accents | 7 | – | – |
 | Vietnamese–English Dictionary (Hồ Ngọc Đức) | 7 | – | – |
 | VNEDICT Vietnamese–English | 7 | – | – |
 | 韓中詞典 · 繁體 (한국어기초사전) | 7 | – | – |
-| Kanjium Pitch Accents | 6 | – | – |
+| JMnedict Japanese Names | 6 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 6 | – | – |
-| JMnedict Japanese Names | 5 | – | – |
+| Buddhist Terms (ZH–EN) | 4 | – | – |
 | Culpeper’s Complete Herbal (EN) | 4 | – | – |
 | KANJIDIC French | 4 | – | – |
+| 周公解夢 Zhougong Dream Book (ZH) | 4 | – | – |
+| 周易 I Ching (ZH–EN) | 4 | – | – |
+| 神相全編 Chinese Face & Palm Reading (ZH–EN) | 4 | – | – |
 | Astronomy (EN) | 3 | – | – |
+| Bible People (EN, tên tiếng Việt) | 3 | – | – |
 | Botanical Morphology (EN) | 3 | – | – |
-| Buddhist Terms (ZH–EN) | 3 | – | – |
+| Chinese Offices (ZH–EN) | 3 | – | – |
 | Encyclopaedia of Occultism (EN) | 3 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 3 | – | – |
 | King’s American Dispensatory 1898 (EN) | 3 | – | – |
@@ -77,17 +82,21 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Star Lore (EN) | 3 | – | – |
 | Ten Thousand Dreams (EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
-| 周公解夢 Zhougong Dream Book (ZH) | 3 | – | – |
-| 周易 I Ching (ZH–EN) | 3 | – | – |
-| 神相全編 Chinese Face & Palm Reading (ZH–EN) | 3 | – | – |
+| 中日辞典 (NIKL) | 3 | – | – |
+| 事物紀原 Origins of Things (ZH–EN) | 3 | – | – |
+| 英和辞典 (EJDict) | 3 | – | – |
+| 英汉词典 · 简体 (ECDICT) | 3 | – | – |
+| 英漢詞典 · 繁體 (ECDICT) | 3 | – | – |
+| 開元占經 (ZH) | 3 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 2 | – | – |
+| Art & Archaeology (EN) | 2 | – | – |
 | Cantonese–English (CC-Canto) | 2 | – | – |
-| Chinese Offices (ZH–EN) | 2 | – | – |
 | Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 2 | – | – |
 | English–Spanish (WikDict) | 2 | – | – |
 | Français – chinois (NIKL + CFDICT) | 2 | – | – |
 | Français – japonais (NIKL) | 2 | – | – |
+| Hobson-Jobson (EN) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
@@ -102,11 +111,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Солонгос–монгол толь (한국어기초사전) | 2 | – | – |
 | قاموس كوري–عربي (한국어기초사전) | 2 | – | – |
 | พจนานุกรมเกาหลี–ไทย (한국어기초사전) | 2 | – | – |
-| 中日辞典 (NIKL) | 2 | – | – |
-| 英和辞典 (EJDict) | 2 | – | – |
-| 英汉词典 · 简体 (ECDICT) | 2 | – | – |
-| 英漢詞典 · 繁體 (ECDICT) | 2 | – | – |
-| 開元占經 (ZH) | 2 | – | – |
 | 韓日辞典 (한국어기초사전) | 2 | – | – |
 | 북한어 사전 (우리말샘) | 2 | – | – |
 | 영한사전 (국립국어원) | 2 | – | – |
@@ -114,7 +118,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Art & Archaeology (EN) | 1 | – | – |
-| Hobson-Jobson (EN) | 1 | – | – |
-| 事物紀原 Origins of Things (ZH–EN) | 1 | – | – |
-| Bible People (EN, tên tiếng Việt) | 0 | – | – |
+| Egyptian Mythology (EN) | 0 | – | – |
+| Greek & Roman Mythology (EN) | 0 | – | – |
+| Norse Mythology (EN) | 0 | – | – |
