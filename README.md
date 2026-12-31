@@ -59,6 +59,8 @@ These packages are built from open dictionary projects and community-maintained 
 - **Tây Du Ký 西遊記 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/tay-du-ky-zh-vi-en.md](LICENSES/tay-du-ky-zh-vi-en.md).
 - **Thủy Hử 水滸傳 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/thuy-hu-zh-vi-en.md](LICENSES/thuy-hu-zh-vi-en.md).
 - **Liêu Trai 聊齋誌異 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/lieu-trai-zh-vi-en.md](LICENSES/lieu-trai-zh-vi-en.md).
+- **Thần Khúc · Divine Comedy (EN–VI)**: public-domain text (Dante, Longfellow 1867) and Doré pictures; explanations written for YomiLens with AI help; see [LICENSES/than-khuc-en-vi.md](LICENSES/than-khuc-en-vi.md).
+- **Shakespeare (EN–VI)**: public-domain text and old pictures; explanations written for YomiLens with AI help; see [LICENSES/shakespeare-en-vi.md](LICENSES/shakespeare-en-vi.md).
 - **開元占經 (ZH)** is adapted from the [Kanseki Repository](https://www.kanripo.org/) text KR3g0018 (CC BY-SA 4.0); see [LICENSES/kaiyuan-zhanjing-zh.md](LICENSES/kaiyuan-zhanjing-zh.md).
 - 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.
