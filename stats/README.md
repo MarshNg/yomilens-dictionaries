@@ -6,9 +6,9 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1028** | **–** | **–** |
+| **All dictionaries** | **1036** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
-| Illustrated Medical Dictionary (EN) | 57 | – | – |
+| Illustrated Medical Dictionary (EN) | 58 | – | – |
 | JMdict Japanese–English | 49 | – | – |
 | CC-CEDICT Chinese–English | 31 | – | – |
 | English (WordNet) | 31 | – | – |
@@ -28,8 +28,8 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Từ điển y khoa tiếng Việt (có hình) | 17 | – | – |
 | German–English (Wiktionary) | 16 | – | – |
 | 3D Anatomy (EN) | 14 | – | – |
+| Skin Diseases 1909 (EN) | 14 | – | – |
 | Từ điển Hàn – Việt (한국어기초사전) | 14 | – | – |
-| Skin Diseases 1909 (EN) | 13 | – | – |
 | Taiwan Medicines (TFDA 藥品) | 13 | – | – |
 | CDC Infection Pictures (EN) | 12 | – | – |
 | Tarot (Tiếng Việt) | 12 | – | – |
@@ -93,13 +93,16 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Cantonese–English (CC-Canto) | 2 | – | – |
 | Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 2 | – | – |
+| Egyptian Mythology (EN) | 2 | – | – |
 | English–Spanish (WikDict) | 2 | – | – |
 | Français – chinois (NIKL + CFDICT) | 2 | – | – |
 | Français – japonais (NIKL) | 2 | – | – |
+| Greek & Roman Mythology (EN) | 2 | – | – |
 | Hobson-Jobson (EN) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
+| Norse Mythology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
 | Russian–English (OpenRussian) | 2 | – | – |
 | Từ điển Việt – Hàn (한국어기초사전) | 2 | – | – |
@@ -118,6 +121,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 일한사전 (국립국어원) | 2 | – | – |
 | 중한사전 (국립국어원) | 2 | – | – |
 | 표준국어대사전 (국립국어원) | 2 | – | – |
-| Egyptian Mythology (EN) | 0 | – | – |
-| Greek & Roman Mythology (EN) | 0 | – | – |
-| Norse Mythology (EN) | 0 | – | – |
+| Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 0 | – | – |
+| Tam Quốc 三國演義 (ZH–VI–EN) | 0 | – | – |
+| Truyện Kiều (VI–EN) | 0 | – | – |
+| Tây Du Ký 西遊記 (ZH–VI–EN) | 0 | – | – |

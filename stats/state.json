@@ -183,6 +183,12 @@
    ],
    "title": "Hobson-Jobson (EN)"
   },
+  "hong-lau-mong-zh-vi-en": {
+   "files": [
+    "hong-lau-mong-zh-vi-en.zip"
+   ],
+   "title": "Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN)"
+  },
   "hpo-symptoms": {
    "files": [
     "hpo-symptoms.zip"
@@ -561,6 +567,12 @@
    ],
    "title": "Persian–English (Steingass 1892)"
   },
+  "tam-quoc-zh-vi-en": {
+   "files": [
+    "tam-quoc-zh-vi-en.zip"
+   ],
+   "title": "Tam Quốc 三國演義 (ZH–VI–EN)"
+  },
   "tarot-english": {
    "files": [
     "tarot-english.zip"
@@ -573,6 +585,12 @@
    ],
    "title": "Tarot (Tiếng Việt)"
   },
+  "tay-du-ky-zh-vi-en": {
+   "files": [
+    "tay-du-ky-zh-vi-en.zip"
+   ],
+   "title": "Tây Du Ký 西遊記 (ZH–VI–EN)"
+  },
   "ten-thousand-dreams-en": {
    "files": [
     "ten-thousand-dreams-en.zip"
@@ -584,6 +602,12 @@
     "tfda-medicines.zip"
    ],
    "title": "Taiwan Medicines (TFDA 藥品)"
+  },
+  "truyen-kieu-vi-en": {
+   "files": [
+    "truyen-kieu-vi-en.zip"
+   ],
+   "title": "Truyện Kiều (VI–EN)"
   },
   "vnedict-vi-en": {
    "files": [
@@ -1060,7 +1084,7 @@
    "release": "medical-v1.4"
   },
   "941079706": {
-   "downloads": 25,
+   "downloads": 26,
    "name": "medical-en-illustrated.zip",
    "release": "medical-v1.5"
   },
@@ -1090,7 +1114,7 @@
    "release": "new-v1.8"
   },
   "945066767": {
-   "downloads": 13,
+   "downloads": 14,
    "name": "skin-1909-en.zip",
    "release": "new-v1.9"
   },
@@ -1400,19 +1424,39 @@
    "release": "files-20261230-201036"
   },
   "975802860": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "egyptian-mythology-en.zip",
    "release": "files-20261231-035732"
   },
   "975802862": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "norse-mythology-en.zip",
    "release": "files-20261231-035732"
   },
   "975802863": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "greek-roman-mythology-en.zip",
    "release": "files-20261231-035732"
+  },
+  "975915922": {
+   "downloads": 0,
+   "name": "tay-du-ky-zh-vi-en.zip",
+   "release": "files-20261231-042556"
+  },
+  "975915924": {
+   "downloads": 0,
+   "name": "hong-lau-mong-zh-vi-en.zip",
+   "release": "files-20261231-042556"
+  },
+  "975915926": {
+   "downloads": 0,
+   "name": "truyen-kieu-vi-en.zip",
+   "release": "files-20261231-042556"
+  },
+  "975915938": {
+   "downloads": 0,
+   "name": "tam-quoc-zh-vi-en.zip",
+   "release": "files-20261231-042556"
   }
  },
  "root": {
@@ -1449,6 +1493,7 @@
   "french-japanese.zip": "75c18652b4f81f78ce9d2be5a17bad0d9f4d5c52",
   "greek-roman-mythology-en.zip": "1be5689c7d549f0a47768ef45874d53b010757f3",
   "hobson-jobson-en.zip": "8096b02da36416c8f17d9b1a3120e6913d1dcd34",
+  "hong-lau-mong-zh-vi-en.zip": "452cf9feeb95662a9bf43ed844cf9f47698690f4",
   "i-ching-zh-en.zip": "d3460bed73cb0b64233b1ea53e5bba46cbc6d053",
   "japanese-korean.zip": "6bf9892d1d21dd82821500781313c1a0ae216868",
   "japanese-vietnamese.zip": "73e7c949e04974efdac835292f0e19cf31ac875e",
@@ -1478,7 +1523,10 @@
   "shiwu-jiyuan-zh-en.zip": "553dd0490086fbe2c3dfb43a1c22e758741cc56a",
   "star-lore-en.zip": "22d4ab5e4c5ff9f0d5276fb36e1bc789f4bd40bd",
   "stdict-ko-ko.zip": "1c551ad3ccfb26416c8c3c2ab4f15d5ebc42cdd5",
+  "tam-quoc-zh-vi-en.zip": "36d66c726d92946ce34ff1691a19d59d1660c424",
+  "tay-du-ky-zh-vi-en.zip": "fc51f0533642c27d290cf4a49c1bd6543b92af87",
   "ten-thousand-dreams-en.zip": "68bab70cd2ab9a016ef748748231f754188614c4",
+  "truyen-kieu-vi-en.zip": "ecd548c973df65c7a6872a587f9a31a1c20b114d",
   "vietnamese-chinese.zip": "8d92df342986cc4000db2c618a59dd3bd4ffd943",
   "vietnamese-japanese.zip": "2381cc641f514d848840b664ef69c4ce4b06d88a",
   "vietnamese-korean.zip": "a46933a5060f9f2a7d80736b9ce6ec8a4f000e18",
