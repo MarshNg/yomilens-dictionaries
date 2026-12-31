@@ -6,7 +6,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1057** | **–** | **–** |
+| **All dictionaries** | **1067** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 58 | – | – |
 | JMdict Japanese–English | 49 | – | – |
@@ -100,6 +100,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Français – chinois (NIKL + CFDICT) | 2 | – | – |
 | Français – japonais (NIKL) | 2 | – | – |
 | Greek & Roman Mythology (EN) | 2 | – | – |
+| Hindi–Việt (Wiktionary) | 2 | – | – |
 | Hobson-Jobson (EN) | 2 | – | – |
 | Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN) | 2 | – | – |
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
@@ -108,8 +109,11 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Medicinal Plants, Illustrated (EN) | 2 | – | – |
 | Norse Mythology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
+| Phạn–Việt (Phật điển) | 2 | – | – |
 | Russian–English (OpenRussian) | 2 | – | – |
+| Shakespeare (EN–VI) | 2 | – | – |
 | Tam Quốc 三國演義 (ZH–VI–EN) | 2 | – | – |
+| Thần Khúc · Divine Comedy (EN–VI) | 2 | – | – |
 | Thủy Hử 水滸傳 (ZH–VI–EN) | 2 | – | – |
 | Truyện Kiều (VI–EN) | 2 | – | – |
 | Tây Du Ký 西遊記 (ZH–VI–EN) | 2 | – | – |
@@ -122,6 +126,7 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Солонгос–монгол толь (한국어기초사전) | 2 | – | – |
 | قاموس كوري–عربي (한국어기초사전) | 2 | – | – |
 | พจนานุกรมเกาหลี–ไทย (한국어기초사전) | 2 | – | – |
+| 梵漢佛典詞典（MITRA） | 2 | – | – |
 | 韓日辞典 (한국어기초사전) | 2 | – | – |
 | 북한어 사전 (우리말샘) | 2 | – | – |
 | 영한사전 (국립국어원) | 2 | – | – |
@@ -131,8 +136,11 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 표준국어대사전 (국립국어원) | 2 | – | – |
 | Hindi–English (Wiktionary) | 1 | – | – |
 | Sanskrit–English (DCS) | 1 | – | – |
-| Hindi–Việt (Wiktionary) | 0 | – | – |
-| Phạn–Việt (Phật điển) | 0 | – | – |
-| Shakespeare (EN–VI) | 0 | – | – |
-| Thần Khúc · Divine Comedy (EN–VI) | 0 | – | – |
-| 梵漢佛典詞典（MITRA） | 0 | – | – |
+| Anatomy for Students (EN) | 0 | – | – |
+| Clinical Signs for Students (EN) | 0 | – | – |
+| Embryology for Students (EN) | 0 | – | – |
+| Histology for Students (EN) | 0 | – | – |
+| Microbiology for Students (EN) | 0 | – | – |
+| Neuroanatomy for Students (EN) | 0 | – | – |
+| Pathology for Students (EN) | 0 | – | – |
+| Physiology for Students (EN) | 0 | – | – |

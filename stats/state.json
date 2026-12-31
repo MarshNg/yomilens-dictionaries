@@ -6,6 +6,12 @@
    ],
    "title": "3D Anatomy (EN)"
   },
+  "anatomy-students-en": {
+   "files": [
+    "anatomy-students-en.zip"
+   ],
+   "title": "Anatomy for Students (EN)"
+  },
   "art-archaeology-en": {
    "files": [
     "art-archaeology-en.zip"
@@ -78,6 +84,12 @@
    ],
    "title": "Chinese Offices (ZH–EN)"
   },
+  "clinical-signs-students-en": {
+   "files": [
+    "clinical-signs-students-en.zip"
+   ],
+   "title": "Clinical Signs for Students (EN)"
+  },
   "culpeper-herbal-en": {
    "files": [
     "culpeper-herbal-en.zip"
@@ -119,6 +131,12 @@
     "english-japanese.zip"
    ],
    "title": "英和辞典 (EJDict)"
+  },
+  "embryology-students-en": {
+   "files": [
+    "embryology-students-en.zip"
+   ],
+   "title": "Embryology for Students (EN)"
   },
   "en-en-dict": {
    "files": [
@@ -194,6 +212,12 @@
     "hindu-mythology-en.zip"
    ],
    "title": "Hindu Mythology (EN)"
+  },
+  "histology-students-en": {
+   "files": [
+    "histology-students-en.zip"
+   ],
+   "title": "Histology for Students (EN)"
   },
   "hobson-jobson-en": {
    "files": [
@@ -417,6 +441,12 @@
    ],
    "title": "MedlinePlus Health Topics (EN)"
   },
+  "microbiology-students-en": {
+   "files": [
+    "microbiology-students-en.zip"
+   ],
+   "title": "Microbiology for Students (EN)"
+  },
   "mitra-sa-vi": {
    "files": [
     "sanskrit-vietnamese.zip"
@@ -452,6 +482,12 @@
     "ncit-en.zip"
    ],
    "title": "Biomedical Terms (EN, data from NCI)"
+  },
+  "neuroanatomy-students-en": {
+   "files": [
+    "neuroanatomy-students-en.zip"
+   ],
+   "title": "Neuroanatomy for Students (EN)"
   },
   "nikl-cfdict-fr-zh": {
    "files": [
@@ -561,11 +597,23 @@
    ],
    "title": "Palmistry (EN)"
   },
+  "pathology-students-en": {
+   "files": [
+    "pathology-students-en.zip"
+   ],
+   "title": "Pathology for Students (EN)"
+  },
   "physical-geology-en": {
    "files": [
     "physical-geology-en.zip"
    ],
    "title": "Physical Geology (EN)"
+  },
+  "physiology-students-en": {
+   "files": [
+    "physiology-students-en.zip"
+   ],
+   "title": "Physiology for Students (EN)"
   },
   "shakespeare-en-vi": {
    "files": [
@@ -1555,29 +1603,69 @@
    "release": "files-20261231-062343"
   },
   "976575666": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "sanskrit-vietnamese.zip",
    "release": "files-20261231-071311"
   },
   "976575667": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "sanskrit-chinese.zip",
    "release": "files-20261231-071311"
   },
   "976575668": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "hindi-vietnamese.zip",
    "release": "files-20261231-071311"
   },
   "976590918": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "than-khuc-en-vi.zip",
    "release": "files-20261231-071705"
   },
   "976590927": {
-   "downloads": 0,
+   "downloads": 2,
    "name": "shakespeare-en-vi.zip",
    "release": "files-20261231-071705"
+  },
+  "976665476": {
+   "downloads": 0,
+   "name": "clinical-signs-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665477": {
+   "downloads": 0,
+   "name": "histology-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665478": {
+   "downloads": 0,
+   "name": "embryology-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665479": {
+   "downloads": 0,
+   "name": "anatomy-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665483": {
+   "downloads": 0,
+   "name": "microbiology-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665539": {
+   "downloads": 0,
+   "name": "neuroanatomy-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665550": {
+   "downloads": 0,
+   "name": "physiology-students-en.zip",
+   "release": "files-20261231-073612"
+  },
+  "976665589": {
+   "downloads": 0,
+   "name": "pathology-students-en.zip",
+   "release": "files-20261231-073612"
   }
  },
  "root": {
@@ -1587,6 +1675,7 @@
   "KANJIDIC_english.zip": "3e95967963fdb8d2a7bed81a65bfba73b1256b88",
   "KANJIDIC_french.zip": "d2d7b2461999122c4fe1e406275d979390ccb4b8",
   "KANJIDIC_vietnamese.zip": "3fedf25a0184cb8833eb97cef1f6b7efe7505325",
+  "anatomy-students-en.zip": "8dbce303d889a8fe2d94bd266137d0a636a8c623",
   "ancient-greek-english.zip": "05cdbcf0777ef71b09bb762b5dd446162f3eee19",
   "art-archaeology-en.zip": "167e46f549e8f6868b8e4f4ae291b187c98d1a8d",
   "astronomy-en.zip": "dcc57d25714e9aa2a8ccac6ec4ac771b61c61f67",
@@ -1601,8 +1690,10 @@
   "chinese-korean.zip": "ca32b07c9bcd5bea25a32408340413291248c6a3",
   "chinese-mythology-zh-en.zip": "1a0f058fed0b82c57cc64436652b5e766eadc08f",
   "chinese-offices-zh-en.zip": "76147c7bfa0ecf78a2ce1432a2e01e5b30cd338b",
+  "clinical-signs-students-en.zip": "ac4dacec98653d995fe4a521fa71ce797c3e15da",
   "culpeper-herbal-en.zip": "ada98efc558d92a5a39d747acc2ce432198f3847",
   "egyptian-mythology-en.zip": "79bba4f3481e90cf16fcb6f3a5096239cbd592c8",
+  "embryology-students-en.zip": "b8628f749af10566e4bf5dac09868d20e14aa648",
   "en-en-dict.zip": "b472a246f322a45b76e07039ecbdedd500932aa6",
   "en-vi-dict.zip": "38de38825763edccf1b1ae3e95d0b77a4171a971",
   "encyclopaedia-of-occultism-en.zip": "82d20cd43283ee01b6373563e7c295229d1d13fe",
@@ -1617,6 +1708,7 @@
   "hindi-english.zip": "6df90403f8f23ca7a2823aa1e3ec15683a171da6",
   "hindi-vietnamese.zip": "8188dfce14b805b38d27e8ffb9205a8b4d072e4c",
   "hindu-mythology-en.zip": "bd45f0731d7b1bb5dc69ced8c40cbc51c7f90ab1",
+  "histology-students-en.zip": "bb35cc2246f4f592976d4c9e6847a00e0354d240",
   "hobson-jobson-en.zip": "8096b02da36416c8f17d9b1a3120e6913d1dcd34",
   "hong-lau-mong-zh-vi-en.zip": "452cf9feeb95662a9bf43ed844cf9f47698690f4",
   "i-ching-zh-en.zip": "d3460bed73cb0b64233b1ea53e5bba46cbc6d053",
@@ -1637,13 +1729,17 @@
   "lieu-trai-zh-vi-en.zip": "5a50d210a7e5d3d37a04495d77ecdf79f52178e5",
   "medicinal-plants-en.zip": "fe2f533b840597b6601772c2405c2262ce34c33b",
   "medicinal-plants-vi.zip": "9ac25e16606f80544dd6d0d6a898d36977af1c85",
+  "microbiology-students-en.zip": "d9bcfb8d235c81327181db3854e4ec0fa0ea3e15",
+  "neuroanatomy-students-en.zip": "85fc0d47834502f7fce7b3708ec8cb459114a400",
   "norse-mythology-en.zip": "78cb94199dfb0f21224e423d56bd15595821691a",
   "north-korean.zip": "106d438df03c46aa9a9af66b03f4b900b0bab032",
   "old-astrology-en.zip": "e0f25ade5895f88f09a33e19dc75f88059027849",
   "old-korean.zip": "15eec439058a428254c3a571022b935a0a9e3b03",
   "palmistry-cheiro-en.zip": "ef4dd0dde90c6f8b009b4ef631741a5a05e8405d",
+  "pathology-students-en.zip": "9aa728ada563de5a837d3741545762f89aa306d0",
   "persian-english.zip": "ab06a087c94a58d257fa288d281647f150d689ce",
   "physical-geology-en.zip": "f1f853fefa60bca80db787ce6105ade3bf1ce3e8",
+  "physiology-students-en.zip": "18cf0f66975ba7aa4310df9f0c42b5005e35802a",
   "russian-english-openrussian.zip": "4b6288703d0a6599354ea950960bf050d60e1eb3",
   "sanskrit-chinese.zip": "beb3f023fc0da4716fd693e9e0858da751872a02",
   "sanskrit-english.zip": "7ed511199e209c5681062ef41074555996ffcfef",
