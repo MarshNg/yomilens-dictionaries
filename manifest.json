@@ -1145,6 +1145,26 @@
     "updated": "2026-12-26T14:06:00Z"
   },
   {
+    "id": "wiktionary-hi-en",
+    "title": "Hindi–English (Wiktionary)",
+    "description": "18,400 words with romanisation, gender, pronunciation, examples and Urdu spelling, plus inflected forms — English Wiktionary (CC BY-SA 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/hindi-english.zip",
+    "size_mb": 3,
+    "lang": "hindi",
+    "from": "hindi",
+    "to": "en"
+  },
+  {
+    "id": "dcs-sa-en",
+    "title": "Sanskrit–English (DCS)",
+    "description": "147,900 words in Devanagari and romanisation with short meanings, plus inflected forms and joined words split into their parts — Digital Corpus of Sanskrit, Oliver Hellwig (CC BY 4.0)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-english.zip",
+    "size_mb": 25,
+    "lang": "sanskrit",
+    "from": "sanskrit",
+    "to": "en"
+  },
+  {
     "id": "hong-lau-mong-zh-vi-en",
     "title": "Hồng Lâu Mộng 紅樓夢 (ZH–VI–EN)",
     "description": "Companion to Dream of the Red Chamber: 227 characters with family links and name wordplay, 193 allusions, poems, places and sayings with the line from the novel, and 85 old pictures; endings stay hidden until you open them. Explained in Vietnamese and English by YomiLens (AI-assisted)",
