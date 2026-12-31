@@ -55,6 +55,8 @@ These packages are built from open dictionary projects and community-maintained 
 - **Truyện Kiều (VI–EN)**: poem and Nôm text from huuquyet/random-tale-of-kieu (MIT), pictures of 1911 (public domain); explanations written for YomiLens with AI help; see [LICENSES/truyen-kieu-vi-en.md](LICENSES/truyen-kieu-vi-en.md).
 - **Tam Quốc 三國演義 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/tam-quoc-zh-vi-en.md](LICENSES/tam-quoc-zh-vi-en.md).
 - **Tây Du Ký 西遊記 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/tay-du-ky-zh-vi-en.md](LICENSES/tay-du-ky-zh-vi-en.md).
+- **Thủy Hử 水滸傳 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/thuy-hu-zh-vi-en.md](LICENSES/thuy-hu-zh-vi-en.md).
+- **Liêu Trai 聊齋誌異 (ZH–VI–EN)**: Chinese Wikisource text (CC BY-SA 4.0) and public-domain pictures; explanations written for YomiLens with AI help; see [LICENSES/lieu-trai-zh-vi-en.md](LICENSES/lieu-trai-zh-vi-en.md).
 - **開元占經 (ZH)** is adapted from the [Kanseki Repository](https://www.kanripo.org/) text KR3g0018 (CC BY-SA 4.0); see [LICENSES/kaiyuan-zhanjing-zh.md](LICENSES/kaiyuan-zhanjing-zh.md).
 - 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.

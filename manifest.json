@@ -1163,5 +1163,25 @@
     "lang": "humanities",
     "from": "zh",
     "to": "vi"
+  },
+  {
+    "id": "thuy-hu-zh-vi-en",
+    "title": "Thủy Hử 水滸傳 (ZH–VI–EN)",
+    "description": "Companion to Water Margin: 163 characters, with all 108 heroes, their stars and nicknames, 69 episodes, sayings and places with the line from the novel, and 72 old pictures, most of them colour prints by Kuniyoshi; fates stay hidden until you open them. Explained in Vietnamese and English by YomiLens (AI-assisted)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/thuy-hu-zh-vi-en.zip",
+    "size_mb": 4,
+    "lang": "humanities",
+    "from": "zh",
+    "to": "vi"
+  },
+  {
+    "id": "lieu-trai-zh-vi-en",
+    "title": "Liêu Trai 聊齋誌異 (ZH–VI–EN)",
+    "description": "Companion to Strange Tales from a Chinese Studio: 129 of the best-known tales with their opening lines, 187 characters linked to their tales, and old illustrations for 38 of them; endings stay hidden until you open them. Explained in Vietnamese and English by YomiLens (AI-assisted)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/lieu-trai-zh-vi-en.zip",
+    "size_mb": 2,
+    "lang": "humanities",
+    "from": "zh",
+    "to": "vi"
   }
 ]
