@@ -164,6 +164,86 @@
     "to": "en"
   },
   {
+    "id": "pathology-students-en",
+    "title": "Pathology for Students (EN)",
+    "description": "Diseases and what they do to the body: 1,062 words medical students meet, with short plain explanations, word origins, 331 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/pathology-students-en.zip",
+    "size_mb": 5,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "physiology-students-en",
+    "title": "Physiology for Students (EN)",
+    "description": "How the body works: 619 words medical students meet, with short plain explanations, word origins, 140 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/physiology-students-en.zip",
+    "size_mb": 1,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "histology-students-en",
+    "title": "Histology for Students (EN)",
+    "description": "Cells and tissues under the microscope: 751 words medical students meet, with short plain explanations, word origins, 135 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/histology-students-en.zip",
+    "size_mb": 2,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "anatomy-students-en",
+    "title": "Anatomy for Students (EN)",
+    "description": "Bones, muscles, nerves, vessels and organs: 1,090 words medical students meet, with short plain explanations, word origins, 125 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/anatomy-students-en.zip",
+    "size_mb": 2,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "neuroanatomy-students-en",
+    "title": "Neuroanatomy for Students (EN)",
+    "description": "Brain, spinal cord and nerves: 698 words medical students meet, with short plain explanations, word origins, 119 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/neuroanatomy-students-en.zip",
+    "size_mb": 1,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "embryology-students-en",
+    "title": "Embryology for Students (EN)",
+    "description": "From egg to birth, and birth defects: 554 words medical students meet, with short plain explanations, word origins, 88 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/embryology-students-en.zip",
+    "size_mb": 1,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "microbiology-students-en",
+    "title": "Microbiology for Students (EN)",
+    "description": "Bacteria, viruses, fungi, parasites and immunity: 969 words medical students meet, with short plain explanations, word origins, 167 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/microbiology-students-en.zip",
+    "size_mb": 2,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "clinical-signs-students-en",
+    "title": "Clinical Signs for Students (EN)",
+    "description": "What patients feel and doctors find: 818 words medical students meet, with short plain explanations, word origins, 77 pictures and quotes from medical dictionaries of 1916–1927. Written with AI help, not checked by a doctor. Not medical advice",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/clinical-signs-students-en.zip",
+    "size_mb": 1,
+    "lang": "medicine",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "hpo-symptoms",
     "title": "Signs and Symptoms (HPO)",
     "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
