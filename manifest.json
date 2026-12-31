@@ -462,6 +462,36 @@
     "to": "en"
   },
   {
+    "id": "greek-roman-mythology-en",
+    "title": "Greek & Roman Mythology (EN)",
+    "description": "Gods, heroes, nymphs, monsters and places of Greek and Roman myth: 2,159 entries, the best-known with a short summary, the full story and a picture (114 in all). Find them by Greek or Roman name — Gayley, 1911, and other old books (public domain)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/greek-roman-mythology-en.zip",
+    "size_mb": 3,
+    "lang": "humanities",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "norse-mythology-en",
+    "title": "Norse Mythology (EN)",
+    "description": "Gods, giants, dwarfs, valkyries, heroes and magic things of Norse myth: 1,137 entries with old stories and 48 pictures, found by Old Norse or English spelling (Mjölnir, Mjolnir) — Anderson, Bellows, Guerber (public domain)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/norse-mythology-en.zip",
+    "size_mb": 2,
+    "lang": "humanities",
+    "from": "en",
+    "to": "en"
+  },
+  {
+    "id": "egyptian-mythology-en",
+    "title": "Egyptian Mythology (EN)",
+    "description": "Gods, sacred animals, symbols, places and tales of ancient Egypt: 163 entries with short summaries, longer readings and 84 pictures, among them the colour plates of Champollion, who deciphered the hieroglyphs — Spence, 1915, Champollion, 1823–25 (public domain)",
+    "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/egyptian-mythology-en.zip",
+    "size_mb": 2,
+    "lang": "humanities",
+    "from": "en",
+    "to": "en"
+  },
+  {
     "id": "cedict-en",
     "title": "CC-CEDICT Chinese–English",
     "description": "~199,000 entries (CC BY-SA 4.0)",

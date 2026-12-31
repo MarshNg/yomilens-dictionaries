@@ -48,6 +48,9 @@ These packages are built from open dictionary projects and community-maintained 
 - **Hobson-Jobson (EN)**: Yule and Burnell, *Hobson-Jobson*, 1903 edition (public domain in the United States); see [LICENSES/hobson-jobson-en.md](LICENSES/hobson-jobson-en.md).
 - **事物紀原 Origins of Things (ZH–EN)**: adapted from the [Kanseki Repository](https://github.com/kanripo/KR3k0014) (CC BY-SA 4.0); see [LICENSES/shiwu-jiyuan-zh-en.md](LICENSES/shiwu-jiyuan-zh-en.md).
 - **Bible People (EN, tên tiếng Việt)** is adapted from the STEP Bible proper-name data, [STEPBible.org](https://www.stepbible.org) (CC BY 4.0), and three 19th-century Bible dictionaries (public domain; digital text by NEUU, CC BY 4.0); see [LICENSES/bible-people-en-vi.md](LICENSES/bible-people-en-vi.md).
+- **Greek & Roman Mythology (EN)**: Gayley, *The Classic Myths*, 1911, with Ellis, Preston, Carleton and Lemprière (public domain in the United States); see [LICENSES/greek-roman-mythology-en.md](LICENSES/greek-roman-mythology-en.md).
+- **Norse Mythology (EN)**: Anderson, 1875 and 1879, Bellows, 1923, and Guerber, 1909 (public domain in the United States); see [LICENSES/norse-mythology-en.md](LICENSES/norse-mythology-en.md).
+- **Egyptian Mythology (EN)**: Spence, *Myths and Legends of Ancient Egypt*, 1915, and Champollion, *Panthéon égyptien*, 1823–25 (public domain in the United States); see [LICENSES/egyptian-mythology-en.md](LICENSES/egyptian-mythology-en.md).
 - **開元占經 (ZH)** is adapted from the [Kanseki Repository](https://www.kanripo.org/) text KR3g0018 (CC BY-SA 4.0); see [LICENSES/kaiyuan-zhanjing-zh.md](LICENSES/kaiyuan-zhanjing-zh.md).
 - 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.
