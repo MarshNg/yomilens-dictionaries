@@ -744,26 +744,6 @@
     "to": "es"
   },
   {
-    "id": "jmdict-french",
-    "title": "JMdict Japanese–French",
-    "description": "21k words, mostly common ones — JMdict, EDRDG; French meanings: Jean-Marc Desperrier and JMdict volunteers",
-    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_french.zip",
-    "size_mb": 1,
-    "lang": "ja",
-    "from": "ja",
-    "to": "fr"
-  },
-  {
-    "id": "jmdict-slovenian",
-    "title": "JMdict Japanese–Slovenian",
-    "description": "Small: 12k words, about a third of common Japanese words — JMdict, EDRDG; Slovenian meanings: jaSlo, Hmeljak Sangawa and Erjavec (CC BY-SA 4.0)",
-    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_slovenian.zip",
-    "size_mb": 0.3,
-    "lang": "ja",
-    "from": "ja",
-    "to": "slovenian"
-  },
-  {
     "id": "ja-zh-wordnet-cn",
     "title": "日中辞典 · 简体 (WordNet)",
     "description": "69k words with Simplified Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",

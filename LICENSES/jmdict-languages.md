@@ -1,6 +1,6 @@
 # JMdict and KANJIDIC in other languages
 
-Japanese to German, Russian, Dutch, Spanish, French and Slovenian (JMdict), and Spanish and Portuguese (KANJIDIC).
+Japanese to German, Russian, Dutch and Spanish (JMdict), and Spanish and Portuguese (KANJIDIC).
 
 These files are not stored in this repository. The download list links to the newest files of [yomidevs/jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan), unchanged.
 
@@ -9,8 +9,6 @@ These files are not stored in this repository. The download list links to the ne
   - German: [WaDoku](https://www.wadoku.de/), Ulrich Apel; free for non-commercial use with credit, [terms](https://www.wadoku.de/wiki/display/WAD/Wadoku.de-Daten+Lizenz).
   - Russian: [Warodai](https://github.com/WarodaiProject/warodai-source), CC BY-NC-ND 3.0.
   - Dutch: Waran Jiten, KU Leuven; a non-commercial Creative Commons licence.
-  - Slovenian: [jaSlo](https://nl.ijs.si/jaslo/), Kristina Hmeljak Sangawa and Tomaž Erjavec, CC BY-SA 4.0.
   - Spanish: [Hispadic](http://hispadic.blogspot.com/) (a Creative Commons licence) and RUI, Francisco Barberán.
-  - French: Jean-Marc Desperrier's Dictionnaire français-japonais and the JMdict translation project; no separate terms found.
 
 If you hold rights to one of these and want its link removed, please open an issue.
