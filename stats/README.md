@@ -147,10 +147,10 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | JMdict Japanese–Dutch | 0 | – | – |
 | JMdict Japanese–French | 0 | – | – |
 | JMdict Japanese–German | 0 | – | – |
-| JMdict Japanese–Hungarian | 0 | – | – |
+| JMdict Japanese–Hungarian (no longer listed) | 0 | – | – |
 | JMdict Japanese–Russian | 0 | – | – |
 | JMdict Japanese–Slovenian | 0 | – | – |
 | JMdict Japanese–Spanish | 0 | – | – |
-| JMdict Japanese–Swedish | 0 | – | – |
+| JMdict Japanese–Swedish (no longer listed) | 0 | – | – |
 | KANJIDIC Portuguese | 0 | – | – |
 | KANJIDIC Spanish | 0 | – | – |
