@@ -704,6 +704,86 @@
     "updated": "2026-12-23T11:28:25Z"
   },
   {
+    "id": "jmdict-german",
+    "title": "JMdict Japanese–German",
+    "description": "171k words, the largest after English — JMdict, EDRDG; German meanings: WaDoku, Ulrich Apel (free non-commercial use)",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_german.zip",
+    "size_mb": 6,
+    "lang": "ja",
+    "from": "ja",
+    "to": "de"
+  },
+  {
+    "id": "jmdict-russian",
+    "title": "JMdict Japanese–Russian",
+    "description": "93k words, many with usage notes — JMdict, EDRDG; Russian meanings: Warodai (CC BY-NC-ND 3.0)",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_russian.zip",
+    "size_mb": 3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "ru"
+  },
+  {
+    "id": "jmdict-dutch",
+    "title": "JMdict Japanese–Dutch",
+    "description": "57k words with detailed meanings — JMdict, EDRDG; Dutch meanings: Waran Jiten, KU Leuven (Creative Commons, non-commercial)",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_dutch.zip",
+    "size_mb": 3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "dutch"
+  },
+  {
+    "id": "jmdict-hungarian",
+    "title": "JMdict Japanese–Hungarian",
+    "description": "57k words. Meanings were matched automatically, so some are wrong — JMdict, EDRDG; Hungarian meanings: compiled by István Varga",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_hungarian.zip",
+    "size_mb": 2,
+    "lang": "ja",
+    "from": "ja",
+    "to": "hungarian"
+  },
+  {
+    "id": "jmdict-spanish",
+    "title": "JMdict Japanese–Spanish",
+    "description": "47k words — JMdict, EDRDG; Spanish meanings: Hispadic and RUI",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_spanish.zip",
+    "size_mb": 1,
+    "lang": "ja",
+    "from": "ja",
+    "to": "es"
+  },
+  {
+    "id": "jmdict-french",
+    "title": "JMdict Japanese–French",
+    "description": "21k words, mostly common ones — JMdict, EDRDG; French meanings: Jean-Marc Desperrier and JMdict volunteers",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_french.zip",
+    "size_mb": 1,
+    "lang": "ja",
+    "from": "ja",
+    "to": "fr"
+  },
+  {
+    "id": "jmdict-swedish",
+    "title": "JMdict Japanese–Swedish",
+    "description": "19k words; some common ones are missing — JMdict, EDRDG; Swedish meanings: Japanska.se",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_swedish.zip",
+    "size_mb": 0.4,
+    "lang": "ja",
+    "from": "ja",
+    "to": "swedish"
+  },
+  {
+    "id": "jmdict-slovenian",
+    "title": "JMdict Japanese–Slovenian",
+    "description": "12k words, mostly common ones — JMdict, EDRDG; Slovenian meanings: jaSlo, Hmeljak Sangawa and Erjavec (CC BY-SA 4.0)",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_slovenian.zip",
+    "size_mb": 0.3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "slovenian"
+  },
+  {
     "id": "ja-zh-wordnet-cn",
     "title": "日中辞典 · 简体 (WordNet)",
     "description": "69k words with Simplified Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",
@@ -766,6 +846,28 @@
     "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/KANJIDIC_french.zip",
     "size_mb": 1,
     "lang": "ja"
+  },
+  {
+    "id": "kanjidic-es",
+    "title": "KANJIDIC Spanish",
+    "description": "2.5k kanji with Spanish meanings — EDRDG (CC BY-SA 4.0)",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/KANJIDIC_spanish.zip",
+    "size_mb": 0.3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "es",
+    "kind": "Kanji"
+  },
+  {
+    "id": "kanjidic-pt",
+    "title": "KANJIDIC Portuguese",
+    "description": "1.9k kanji with Portuguese meanings — EDRDG (CC BY-SA 4.0)",
+    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/KANJIDIC_portuguese.zip",
+    "size_mb": 0.3,
+    "lang": "ja",
+    "from": "ja",
+    "to": "pt",
+    "kind": "Kanji"
   },
   {
     "id": "kanjidic-vi",

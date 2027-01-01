@@ -68,6 +68,7 @@ These packages are built from open dictionary projects and community-maintained 
 ### Japanese Dictionaries
 
 - **JMdict**, **JMnedict**, and **KANJIDIC** are maintained by the Electronic Dictionary Research and Development Group (EDRDG) and used under the EDRDG license.
+- **JMdict in German, Russian, Dutch, Hungarian, Spanish, French, Swedish and Slovenian**, and **KANJIDIC in Spanish and Portuguese**, are linked from [yomidevs/jmdict-yomitan](https://github.com/yomidevs/jmdict-yomitan) and not stored here. The meanings have their own authors and terms; see [LICENSES/jmdict-languages.md](LICENSES/jmdict-languages.md).
 - Yomitan-ready JMdict/JMnedict/KANJIDIC packages are from the Yomidevs dictionary build projects and conversion tooling.
 - **Jitendex** is based on JMdict/EDRDG data and distributed by the Jitendex project (© Stephen Kraus) under CC BY-SA 4.0. Example sentences are from [Tatoeba](https://tatoeba.org/) (CC BY 2.0 FR).
 - **KANJIDIC Vietnamese** is distributed by [KanjiDictVN](https://github.com/trungnt2910/KanjiDictVN). Its generator is MIT-licensed; the package credits KANJIDIC/EDRDG and Vietnamese readings and meanings from [Từ điển Hán Nôm](https://hvdic.thivien.net/).
