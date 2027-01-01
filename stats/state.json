@@ -267,11 +267,59 @@
    ],
    "title": "Jitendex Japanese–English"
   },
+  "jmdict-dutch": {
+   "files": [
+    "JMdict_dutch.zip"
+   ],
+   "title": "JMdict Japanese–Dutch"
+  },
   "jmdict-english": {
    "files": [
     "JMdict_english.zip"
    ],
    "title": "JMdict Japanese–English"
+  },
+  "jmdict-french": {
+   "files": [
+    "JMdict_french.zip"
+   ],
+   "title": "JMdict Japanese–French"
+  },
+  "jmdict-german": {
+   "files": [
+    "JMdict_german.zip"
+   ],
+   "title": "JMdict Japanese–German"
+  },
+  "jmdict-hungarian": {
+   "files": [
+    "JMdict_hungarian.zip"
+   ],
+   "title": "JMdict Japanese–Hungarian"
+  },
+  "jmdict-russian": {
+   "files": [
+    "JMdict_russian.zip"
+   ],
+   "title": "JMdict Japanese–Russian"
+  },
+  "jmdict-slovenian": {
+   "files": [
+    "JMdict_slovenian.zip"
+   ],
+   "title": "JMdict Japanese–Slovenian"
+  },
+  "jmdict-spanish": {
+   "files": [
+    "JMdict_spanish.zip"
+   ],
+   "title": "JMdict Japanese–Spanish"
+  },
+  "jmdict-swedish": {
+   "files": [
+    "JMdict_swedish.zip"
+   ],
+   "title": "JMdict Japanese–Swedish"
   },
   "jmnedict": {
    "files": [
@@ -291,11 +339,23 @@
    ],
    "title": "KANJIDIC English"
   },
+  "kanjidic-es": {
+   "files": [
+    "KANJIDIC_spanish.zip"
+   ],
+   "title": "KANJIDIC Spanish"
+  },
   "kanjidic-fr": {
    "files": [
     "KANJIDIC_french.zip"
    ],
    "title": "KANJIDIC French"
+  },
+  "kanjidic-pt": {
+   "files": [
+    "KANJIDIC_portuguese.zip"
+   ],
+   "title": "KANJIDIC Portuguese"
   },
   "kanjidic-vi": {
    "files": [
@@ -1083,7 +1143,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 50,
+   "downloads": 51,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -1113,7 +1173,7 @@
    "release": "layout-v1.0"
   },
   "927619746": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "wiktionary-de-en.zip",
    "release": "layout-v1.0"
   },
@@ -1198,7 +1258,7 @@
    "release": "medical-v1.4"
   },
   "941079706": {
-   "downloads": 26,
+   "downloads": 27,
    "name": "medical-en-illustrated.zip",
    "release": "medical-v1.5"
   },
@@ -1328,7 +1388,7 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 28,
+   "downloads": 32,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
@@ -1528,7 +1588,7 @@
    "release": "files-20261230-180748"
   },
   "973257903": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "art-archaeology-en.zip",
    "release": "files-20261230-180748"
   },
@@ -1583,7 +1643,7 @@
    "release": "files-20261231-043533"
   },
   "975966078": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "chinese-mythology-zh-en.zip",
    "release": "files-20261231-043807"
   },
@@ -1623,7 +1683,7 @@
    "release": "files-20261231-071705"
   },
   "976590927": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "shakespeare-en-vi.zip",
    "release": "files-20261231-071705"
   },

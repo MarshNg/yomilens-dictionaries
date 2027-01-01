@@ -1,19 +1,19 @@
 # Dictionary downloads
 
-Updated 2026-12-31 (UTC). This page is made by a daily job; do not edit it.
+Updated 2027-01-01 (UTC). This page is made by a daily job; do not edit it.
 
 Totals add up all versions of a dictionary. They include people downloading an update again, and tests. Downloads of files straight from the repository are not counted by GitHub, so dictionaries that used to be there are counted only from 2026-12-28.
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1107** | **–** | **–** |
+| **All dictionaries** | **1117** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
-| Illustrated Medical Dictionary (EN) | 58 | – | – |
-| JMdict Japanese–English | 50 | – | – |
+| Illustrated Medical Dictionary (EN) | 59 | – | – |
+| JMdict Japanese–English | 51 | – | – |
 | English (WordNet) | 33 | – | – |
 | English Dictionary (EN→EN) | 32 | – | – |
+| Jitendex Japanese–English | 32 | – | – |
 | CC-CEDICT Chinese–English | 31 | – | – |
-| Jitendex Japanese–English | 28 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
 | English–Vietnamese Dictionary (EN→VI) | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
@@ -23,10 +23,10 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Korean–English Learners' Dictionary (한국어기초사전) | 18 | – | – |
 | Tarot (English) | 18 | – | – |
 | CVDICT Chinese–Vietnamese | 17 | – | – |
+| German–English (Wiktionary) | 17 | – | – |
 | Gray's Anatomy 1918 (EN) | 17 | – | – |
 | ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 17 | – | – |
 | Từ điển y khoa tiếng Việt (có hình) | 17 | – | – |
-| German–English (Wiktionary) | 16 | – | – |
 | 3D Anatomy (EN) | 14 | – | – |
 | Skin Diseases 1909 (EN) | 14 | – | – |
 | Từ điển Hàn – Việt (한국어기초사전) | 14 | – | – |
@@ -66,10 +66,12 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Buddhist Terms (ZH–EN) | 4 | – | – |
 | Culpeper’s Complete Herbal (EN) | 4 | – | – |
 | KANJIDIC French | 4 | – | – |
+| 中國神話 Chinese Mythology (ZH–EN) | 4 | – | – |
 | 周公解夢 Zhougong Dream Book (ZH) | 4 | – | – |
 | 周易 I Ching (ZH–EN) | 4 | – | – |
 | 神相全編 Chinese Face & Palm Reading (ZH–EN) | 4 | – | – |
 | Anatomy for Students (EN) | 3 | – | – |
+| Art & Archaeology (EN) | 3 | – | – |
 | Astronomy (EN) | 3 | – | – |
 | Bible People (EN, tên tiếng Việt) | 3 | – | – |
 | Botanical Morphology (EN) | 3 | – | – |
@@ -89,10 +91,10 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Physical Geology (EN) | 3 | – | – |
 | Physiology for Students (EN) | 3 | – | – |
 | Russian–English (OpenRussian) | 3 | – | – |
+| Shakespeare (EN–VI) | 3 | – | – |
 | Star Lore (EN) | 3 | – | – |
 | Ten Thousand Dreams (EN) | 3 | – | – |
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
-| 中國神話 Chinese Mythology (ZH–EN) | 3 | – | – |
 | 中日辞典 (NIKL) | 3 | – | – |
 | 事物紀原 Origins of Things (ZH–EN) | 3 | – | – |
 | 英和辞典 (EJDict) | 3 | – | – |
@@ -100,7 +102,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 英漢詞典 · 繁體 (ECDICT) | 3 | – | – |
 | 開元占經 (ZH) | 3 | – | – |
 | Ancient Greek–English (Liddell & Scott) | 2 | – | – |
-| Art & Archaeology (EN) | 2 | – | – |
 | Cantonese–English (CC-Canto) | 2 | – | – |
 | Cây thuốc có hình (Tiếng Việt) | 2 | – | – |
 | Diccionario coreano–español (한국어기초사전) | 2 | – | – |
@@ -119,7 +120,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Norse Mythology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
 | Phạn–Việt (Phật điển) | 2 | – | – |
-| Shakespeare (EN–VI) | 2 | – | – |
 | Tam Quốc 三國演義 (ZH–VI–EN) | 2 | – | – |
 | Thần Khúc · Divine Comedy (EN–VI) | 2 | – | – |
 | Thủy Hử 水滸傳 (ZH–VI–EN) | 2 | – | – |
@@ -144,3 +144,13 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | 표준국어대사전 (국립국어원) | 2 | – | – |
 | Hindi–English (Wiktionary) | 1 | – | – |
 | Sanskrit–English (DCS) | 1 | – | – |
+| JMdict Japanese–Dutch | 0 | – | – |
+| JMdict Japanese–French | 0 | – | – |
+| JMdict Japanese–German | 0 | – | – |
+| JMdict Japanese–Hungarian | 0 | – | – |
+| JMdict Japanese–Russian | 0 | – | – |
+| JMdict Japanese–Slovenian | 0 | – | – |
+| JMdict Japanese–Spanish | 0 | – | – |
+| JMdict Japanese–Swedish | 0 | – | – |
+| KANJIDIC Portuguese | 0 | – | – |
+| KANJIDIC Spanish | 0 | – | – |
