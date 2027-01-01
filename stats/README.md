@@ -145,11 +145,11 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Hindi–English (Wiktionary) | 1 | – | – |
 | Sanskrit–English (DCS) | 1 | – | – |
 | JMdict Japanese–Dutch | 0 | – | – |
-| JMdict Japanese–French | 0 | – | – |
+| JMdict Japanese–French (no longer listed) | 0 | – | – |
 | JMdict Japanese–German | 0 | – | – |
 | JMdict Japanese–Hungarian (no longer listed) | 0 | – | – |
 | JMdict Japanese–Russian | 0 | – | – |
-| JMdict Japanese–Slovenian | 0 | – | – |
+| JMdict Japanese–Slovenian (no longer listed) | 0 | – | – |
 | JMdict Japanese–Spanish | 0 | – | – |
 | JMdict Japanese–Swedish (no longer listed) | 0 | – | – |
 | KANJIDIC Portuguese | 0 | – | – |
