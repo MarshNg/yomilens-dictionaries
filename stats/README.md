@@ -6,46 +6,46 @@ Totals add up all versions of a dictionary. They include people downloading an u
 
 | Dictionary | Total | Last 7 days | Last 30 days |
 |---|---:|---:|---:|
-| **All dictionaries** | **1117** | **–** | **–** |
+| **All dictionaries** | **1143** | **–** | **–** |
 | HanViet Final (Hán–Việt) | 81 | – | – |
 | Illustrated Medical Dictionary (EN) | 59 | – | – |
-| JMdict Japanese–English | 51 | – | – |
-| English (WordNet) | 33 | – | – |
-| English Dictionary (EN→EN) | 32 | – | – |
-| Jitendex Japanese–English | 32 | – | – |
+| JMdict Japanese–English | 52 | – | – |
+| English (WordNet) | 34 | – | – |
+| English Dictionary (EN→EN) | 33 | – | – |
+| Jitendex Japanese–English | 33 | – | – |
 | CC-CEDICT Chinese–English | 31 | – | – |
+| English–Vietnamese Dictionary (EN→VI) | 22 | – | – |
 | English–Chinese (Wiktionary) | 21 | – | – |
-| English–Vietnamese Dictionary (EN→VI) | 21 | – | – |
 | 韩中词典 · 简体 (한국어기초사전) | 20 | – | – |
 | MedlinePlus Health Topics (EN) | 19 | – | – |
 | Signs and Symptoms (HPO) | 19 | – | – |
 | English–Chinese (WordNet) | 18 | – | – |
+| Gray's Anatomy 1918 (EN) | 18 | – | – |
 | Korean–English Learners' Dictionary (한국어기초사전) | 18 | – | – |
 | Tarot (English) | 18 | – | – |
 | CVDICT Chinese–Vietnamese | 17 | – | – |
 | German–English (Wiktionary) | 17 | – | – |
-| Gray's Anatomy 1918 (EN) | 17 | – | – |
 | ICD-10-CM 2023 Chinese–English (Taiwan NHI) | 17 | – | – |
 | Từ điển y khoa tiếng Việt (có hình) | 17 | – | – |
-| 3D Anatomy (EN) | 14 | – | – |
-| Skin Diseases 1909 (EN) | 14 | – | – |
-| Từ điển Hàn – Việt (한국어기초사전) | 14 | – | – |
+| 3D Anatomy (EN) | 15 | – | – |
+| Skin Diseases 1909 (EN) | 15 | – | – |
+| Từ điển Hàn – Việt (한국어기초사전) | 15 | – | – |
+| CDC Infection Pictures (EN) | 13 | – | – |
 | Taiwan Medicines (TFDA 藥品) | 13 | – | – |
-| CDC Infection Pictures (EN) | 12 | – | – |
+| 教育部《國語辭典簡編本》 | 13 | – | – |
 | Russian–English (Wiktionary) | 12 | – | – |
 | Tarot (Tiếng Việt) | 12 | – | – |
-| 教育部《國語辭典簡編本》 | 12 | – | – |
 | 日中辞典 · 简体 (WordNet) | 12 | – | – |
+| Biomedical Terms (EN, data from NCI) | 11 | – | – |
 | French–English (Wiktionary) | 11 | – | – |
 | Medical Terms English–Traditional Chinese (NAER) | 11 | – | – |
-| Biomedical Terms (EN, data from NCI) | 10 | – | – |
+| 教育部《成語典》 | 11 | – | – |
 | CFDICT Chinese–French | 10 | – | – |
 | Indonesian–English (Wiktionary) | 10 | – | – |
 | Italian–English (Wiktionary) | 10 | – | – |
 | KANJIDIC English | 10 | – | – |
 | Spanish–English (Wiktionary) | 10 | – | – |
 | Thai–English (Wiktionary) | 10 | – | – |
-| 教育部《成語典》 | 10 | – | – |
 | 教育部《重編國語辭典修訂本》 | 10 | – | – |
 | 日中辞典 · 简体 (Wiktionary) | 10 | – | – |
 | Portuguese–English (Wiktionary) | 9 | – | – |
@@ -63,33 +63,35 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | VNEDICT Vietnamese–English | 7 | – | – |
 | 韓中詞典 · 繁體 (한국어기초사전) | 7 | – | – |
 | Từ điển tiếng Việt (Wiktionary) | 6 | – | – |
+| Culpeper’s Complete Herbal (EN) | 5 | – | – |
+| Anatomy for Students (EN) | 4 | – | – |
+| Astronomy (EN) | 4 | – | – |
 | Buddhist Terms (ZH–EN) | 4 | – | – |
-| Culpeper’s Complete Herbal (EN) | 4 | – | – |
+| Clinical Signs for Students (EN) | 4 | – | – |
+| Embryology for Students (EN) | 4 | – | – |
+| Histology for Students (EN) | 4 | – | – |
 | KANJIDIC French | 4 | – | – |
+| King’s American Dispensatory 1898 (EN) | 4 | – | – |
+| Microbiology for Students (EN) | 4 | – | – |
+| Neuroanatomy for Students (EN) | 4 | – | – |
+| Pathology for Students (EN) | 4 | – | – |
+| Physiology for Students (EN) | 4 | – | – |
 | 中國神話 Chinese Mythology (ZH–EN) | 4 | – | – |
 | 周公解夢 Zhougong Dream Book (ZH) | 4 | – | – |
 | 周易 I Ching (ZH–EN) | 4 | – | – |
 | 神相全編 Chinese Face & Palm Reading (ZH–EN) | 4 | – | – |
-| Anatomy for Students (EN) | 3 | – | – |
+| 英和辞典 (EJDict) | 4 | – | – |
 | Art & Archaeology (EN) | 3 | – | – |
-| Astronomy (EN) | 3 | – | – |
 | Bible People (EN, tên tiếng Việt) | 3 | – | – |
 | Botanical Morphology (EN) | 3 | – | – |
 | Chinese Offices (ZH–EN) | 3 | – | – |
-| Clinical Signs for Students (EN) | 3 | – | – |
-| Embryology for Students (EN) | 3 | – | – |
 | Encyclopaedia of Occultism (EN) | 3 | – | – |
 | Hindu Mythology (EN) | 3 | – | – |
-| Histology for Students (EN) | 3 | – | – |
 | Kamus Korea–Indonesia (한국어기초사전) | 3 | – | – |
-| King’s American Dispensatory 1898 (EN) | 3 | – | – |
-| Microbiology for Students (EN) | 3 | – | – |
-| Neuroanatomy for Students (EN) | 3 | – | – |
+| Medicinal Plants, Illustrated (EN) | 3 | – | – |
 | Old Astrology (EN) | 3 | – | – |
 | Palmistry (EN) | 3 | – | – |
-| Pathology for Students (EN) | 3 | – | – |
 | Physical Geology (EN) | 3 | – | – |
-| Physiology for Students (EN) | 3 | – | – |
 | Russian–English (OpenRussian) | 3 | – | – |
 | Shakespeare (EN–VI) | 3 | – | – |
 | Star Lore (EN) | 3 | – | – |
@@ -97,7 +99,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | Từ điển Nhật – Việt (NIKL) | 3 | – | – |
 | 中日辞典 (NIKL) | 3 | – | – |
 | 事物紀原 Origins of Things (ZH–EN) | 3 | – | – |
-| 英和辞典 (EJDict) | 3 | – | – |
 | 英汉词典 · 简体 (ECDICT) | 3 | – | – |
 | 英漢詞典 · 繁體 (ECDICT) | 3 | – | – |
 | 開元占經 (ZH) | 3 | – | – |
@@ -116,7 +117,6 @@ Totals add up all versions of a dictionary. They include people downloading an u
 | KANJIDIC Vietnamese (Hán–Việt) | 2 | – | – |
 | Latin–English (Lewis & Short) | 2 | – | – |
 | Liêu Trai 聊齋誌異 (ZH–VI–EN) | 2 | – | – |
-| Medicinal Plants, Illustrated (EN) | 2 | – | – |
 | Norse Mythology (EN) | 2 | – | – |
 | Persian–English (Steingass 1892) | 2 | – | – |
 | Phạn–Việt (Phật điển) | 2 | – | – |

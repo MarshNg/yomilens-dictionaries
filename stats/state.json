@@ -903,7 +903,7 @@
    "release": "medical-v1.1"
   },
   "906718723": {
-   "downloads": 10,
+   "downloads": 11,
    "name": "moe-idioms.zip",
    "release": "moe-v1.0"
   },
@@ -913,7 +913,7 @@
    "release": "medical-v1.1"
   },
   "906718726": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "moe-concised.zip",
    "release": "moe-v1.0"
   },
@@ -923,7 +923,7 @@
    "release": "moe-v1.0"
   },
   "906910715": {
-   "downloads": 5,
+   "downloads": 6,
    "name": "krdict-ko-vi.zip",
    "release": "krdict-v1.0"
   },
@@ -1078,12 +1078,12 @@
    "release": "en-zh-v1.2"
   },
   "923078332": {
-   "downloads": 28,
+   "downloads": 29,
    "name": "english-wordnet.zip",
    "release": "english-v1.3"
   },
   "923078334": {
-   "downloads": 27,
+   "downloads": 28,
    "name": "english-dictionary.zip",
    "release": "english-v1.3"
   },
@@ -1098,7 +1098,7 @@
    "release": "english-v1.3"
   },
   "923146177": {
-   "downloads": 21,
+   "downloads": 22,
    "name": "english-vietnamese.zip",
    "release": "en-vi-v1.0"
   },
@@ -1143,7 +1143,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 51,
+   "downloads": 52,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -1273,27 +1273,27 @@
    "release": "new-v1.6"
   },
   "942723061": {
-   "downloads": 10,
+   "downloads": 11,
    "name": "ncit-en.zip",
    "release": "new-v1.6"
   },
   "942859008": {
-   "downloads": 14,
+   "downloads": 15,
    "name": "anatomy-3d.zip",
    "release": "new-v1.7"
   },
   "943901460": {
-   "downloads": 17,
+   "downloads": 18,
    "name": "gray-1918-en.zip",
    "release": "new-v1.8"
   },
   "945066767": {
-   "downloads": 14,
+   "downloads": 15,
    "name": "skin-1909-en.zip",
    "release": "new-v1.9"
   },
   "946466957": {
-   "downloads": 12,
+   "downloads": 13,
    "name": "cdc-infection-pictures-en.zip",
    "release": "new-v1.10"
   },
@@ -1353,7 +1353,7 @@
    "release": "files-20261228-134242"
   },
   "958724807": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "english-japanese.zip",
    "release": "files-20261228-134242"
   },
@@ -1388,7 +1388,7 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 32,
+   "downloads": 33,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
@@ -1488,7 +1488,7 @@
    "release": "files-20261228-134242"
   },
   "969812066": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "medicinal-plants-en.zip",
    "release": "files-20261230-061348"
   },
@@ -1513,7 +1513,7 @@
    "release": "files-20261230-063111"
   },
   "969887972": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "astronomy-en.zip",
    "release": "files-20261230-063111"
   },
@@ -1523,12 +1523,12 @@
    "release": "files-20261230-063111"
   },
   "970269517": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "culpeper-herbal-en.zip",
    "release": "files-20261230-075410"
   },
   "970377017": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "kings-dispensatory-en.zip",
    "release": "files-20261230-081742"
   },
@@ -1688,42 +1688,42 @@
    "release": "files-20261231-071705"
   },
   "976665476": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "clinical-signs-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665477": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "histology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665478": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "embryology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665479": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "anatomy-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665483": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "microbiology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665539": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "neuroanatomy-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665550": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "physiology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665589": {
-   "downloads": 3,
+   "downloads": 4,
    "name": "pathology-students-en.zip",
    "release": "files-20261231-073612"
   }
