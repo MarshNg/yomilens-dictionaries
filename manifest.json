@@ -734,16 +734,6 @@
     "to": "dutch"
   },
   {
-    "id": "jmdict-hungarian",
-    "title": "JMdict Japanese–Hungarian",
-    "description": "57k words. Meanings were matched automatically, so some are wrong — JMdict, EDRDG; Hungarian meanings: compiled by István Varga",
-    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_hungarian.zip",
-    "size_mb": 2,
-    "lang": "ja",
-    "from": "ja",
-    "to": "hungarian"
-  },
-  {
     "id": "jmdict-spanish",
     "title": "JMdict Japanese–Spanish",
     "description": "47k words — JMdict, EDRDG; Spanish meanings: Hispadic and RUI",
@@ -764,19 +754,9 @@
     "to": "fr"
   },
   {
-    "id": "jmdict-swedish",
-    "title": "JMdict Japanese–Swedish",
-    "description": "19k words; some common ones are missing — JMdict, EDRDG; Swedish meanings: Japanska.se",
-    "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_swedish.zip",
-    "size_mb": 0.4,
-    "lang": "ja",
-    "from": "ja",
-    "to": "swedish"
-  },
-  {
     "id": "jmdict-slovenian",
     "title": "JMdict Japanese–Slovenian",
-    "description": "12k words, mostly common ones — JMdict, EDRDG; Slovenian meanings: jaSlo, Hmeljak Sangawa and Erjavec (CC BY-SA 4.0)",
+    "description": "Small: 12k words, about a third of common Japanese words — JMdict, EDRDG; Slovenian meanings: jaSlo, Hmeljak Sangawa and Erjavec (CC BY-SA 4.0)",
     "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_slovenian.zip",
     "size_mb": 0.3,
     "lang": "ja",
