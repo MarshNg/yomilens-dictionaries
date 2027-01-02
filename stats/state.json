@@ -998,7 +998,7 @@
    "release": "medical-v1.3"
   },
   "909441433": {
-   "downloads": 19,
+   "downloads": 20,
    "name": "medlineplus-en.zip",
    "release": "medical-v1.3"
   },
@@ -1143,7 +1143,7 @@
    "release": "layout-v1.0"
   },
   "927619435": {
-   "downloads": 52,
+   "downloads": 54,
    "name": "JMdict_english.zip",
    "release": "layout-v1.0"
   },
@@ -1153,12 +1153,12 @@
    "release": "layout-v1.0"
   },
   "927619439": {
-   "downloads": 31,
+   "downloads": 32,
    "name": "cedict-en.zip",
    "release": "layout-v1.0"
   },
   "927619565": {
-   "downloads": 13,
+   "downloads": 14,
    "name": "krdict-ko-en.zip",
    "release": "layout-v1.0"
   },
@@ -1258,7 +1258,7 @@
    "release": "medical-v1.4"
   },
   "941079706": {
-   "downloads": 27,
+   "downloads": 28,
    "name": "medical-en-illustrated.zip",
    "release": "medical-v1.5"
   },
@@ -1278,7 +1278,7 @@
    "release": "new-v1.6"
   },
   "942859008": {
-   "downloads": 15,
+   "downloads": 16,
    "name": "anatomy-3d.zip",
    "release": "new-v1.7"
   },
@@ -1313,12 +1313,12 @@
    "release": "files-20261228-134242"
   },
   "958724504": {
-   "downloads": 7,
+   "downloads": 9,
    "name": "JMnedict.zip",
    "release": "files-20261228-134242"
   },
   "958724505": {
-   "downloads": 10,
+   "downloads": 12,
    "name": "KANJIDIC_english.zip",
    "release": "files-20261228-134242"
   },
@@ -1388,12 +1388,12 @@
    "release": "files-20261228-134242"
   },
   "958725014": {
-   "downloads": 33,
+   "downloads": 38,
    "name": "jitendex.zip",
    "release": "files-20261228-134242"
   },
   "958725025": {
-   "downloads": 8,
+   "downloads": 10,
    "name": "kanjium_pitch_accents.zip",
    "release": "files-20261228-134242"
   },
@@ -1448,7 +1448,7 @@
    "release": "files-20261228-134242"
   },
   "958726030": {
-   "downloads": 2,
+   "downloads": 3,
    "name": "persian-english.zip",
    "release": "files-20261228-134242"
   },
@@ -1693,7 +1693,7 @@
    "release": "files-20261231-073612"
   },
   "976665477": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "histology-students-en.zip",
    "release": "files-20261231-073612"
   },
@@ -1713,17 +1713,17 @@
    "release": "files-20261231-073612"
   },
   "976665539": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "neuroanatomy-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665550": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "physiology-students-en.zip",
    "release": "files-20261231-073612"
   },
   "976665589": {
-   "downloads": 4,
+   "downloads": 5,
    "name": "pathology-students-en.zip",
    "release": "files-20261231-073612"
   }
